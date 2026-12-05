@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <title>*SC AI Centers — Enterprise Operating Manual v2.0 | *SC (SISTAR Company)</title>
-  <meta name="description" content="*SC Enterprise Operating Manual v2.0 (AI Centers Architecture) — Sistar Company (*SC / Signal Star Universe) MECE AI-Native Upgrade." />
+  <title>*SC AI Centers — Organization & Enterprise Operating Manual v2.0 | *SC (SISTAR Company)</title>
+  <meta name="description" content="*SC (Sistar Company) Organization & AI Centers Architecture and *SC Enterprise Operating Manual v2.0 (MECE AI-Native Upgrade)." />
   <script>
     (function() {
       var p = location.pathname.replace(/\\/g, "/");
@@ -25,7 +25,22 @@
       max-width: min(1320px, 95%);
       margin: 0 auto;
       padding: clamp(36px, 5vh, 68px) clamp(24px, 5vw, 76px) 120px;
+      text-align: left;
     }
+
+    /* Strict Left-Alignment Reset (Prevents hanging-indent / jagged line wraps) */
+    .sc-monograph h1,
+    .sc-monograph h2,
+    .sc-monograph h3,
+    .sc-monograph h4,
+    .sc-monograph p,
+    .sc-monograph div,
+    .sc-monograph ul,
+    .sc-monograph ol,
+    .sc-monograph li {
+      text-indent: 0 !important;
+    }
+
     .sc-top-bar {
       display: flex;
       align-items: center;
@@ -41,7 +56,7 @@
       font-size: 0.9rem;
       font-weight: 600;
       color: #475569;
-      margin: 0;
+      margin: 0 !important;
       letter-spacing: 0.03em;
       text-transform: lowercase;
     }
@@ -67,44 +82,53 @@
       transform: translateY(-1px);
       box-shadow: 0 6px 16px rgba(15, 23, 42, 0.1);
     }
+
     .sc-doc-h1 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(2rem, 3.4vw, 2.85rem);
+      font-size: clamp(1.95rem, 3.3vw, 2.75rem);
       font-weight: 700;
       color: #0f172a;
-      line-height: 1.15;
+      line-height: 1.18;
       letter-spacing: -0.03em;
-      margin: 0 0 12px 0;
+      margin: 0 0 18px 0 !important;
+      padding: 0 !important;
     }
     .sc-doc-meta {
       font-family: 'Inter', sans-serif;
       font-size: 0.96rem;
       color: #334155;
-      padding: 4px 0 22px 0;
-      margin: 0 0 36px 0;
+      padding: 4px 0 22px 0 !important;
+      margin: 0 0 36px 0 !important;
       border-bottom: 1px solid rgba(15, 23, 42, 0.14);
       line-height: 1.6;
     }
+    .sc-major-divider {
+      border: none;
+      border-top: 2.5px solid #0f172a;
+      margin: 64px 0 52px 0;
+    }
+
     .sc-chapter {
-      margin-bottom: 52px;
+      margin-bottom: 48px;
     }
     .sc-chapter-h2 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.48rem, 2.25vw, 1.92rem);
+      font-size: clamp(1.45rem, 2.2vw, 1.88rem);
       font-weight: 700;
       color: #0f172a;
-      line-height: 1.25;
+      line-height: 1.28;
       letter-spacing: -0.02em;
-      padding-bottom: 12px;
-      margin: 0 0 22px 0;
+      padding: 0 0 12px 0 !important;
+      margin: 0 0 22px 0 !important;
       border-bottom: 2px solid #0f172a;
     }
     .sc-sub-h3 {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: #0f172a;
-      margin: 28px 0 10px 0;
+      margin: 28px 0 12px 0 !important;
+      padding: 0 !important;
       line-height: 1.35;
     }
     .sc-sub-h4 {
@@ -112,44 +136,79 @@
       font-size: 1.08rem;
       font-weight: 700;
       color: #0f5132;
-      margin: 0 0 10px 0;
+      margin: 0 0 12px 0 !important;
+      padding: 0 !important;
       line-height: 1.35;
     }
     .sc-quote {
       font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.18rem;
+      font-size: 1.16rem;
       font-style: italic;
       font-weight: 600;
       color: #0f5132;
-      margin: 0 0 14px 0;
+      margin: 0 0 14px 0 !important;
+      padding: 0 !important;
     }
     .sc-p {
       font-family: 'Inter', sans-serif;
       font-size: 0.99rem;
       color: #1e293b;
-      line-height: 1.82;
-      margin: 0 0 16px 0;
+      line-height: 1.8;
+      margin: 0 0 16px 0 !important;
+      padding: 0 !important;
     }
-    .sc-list {
-      margin: 0 0 18px 0;
-      padding-left: 20px;
+
+    /* Clean Multi-Level Lists: Every wrapped line aligns strictly vertically */
+    .sc-monograph ul.sc-list,
+    .sc-monograph ul.sc-nested-list {
+      list-style: none !important;
+      margin: 0 0 18px 0 !important;
+      padding: 0 !important;
     }
-    .sc-list li {
+    .sc-monograph ul.sc-list > li {
+      position: relative !important;
+      list-style: none !important;
+      margin: 0 0 10px 0 !important;
+      padding: 0 0 0 20px !important;
       font-family: 'Inter', sans-serif;
       font-size: 0.97rem;
       color: #1e293b;
-      line-height: 1.8;
-      margin-bottom: 8px;
+      line-height: 1.78;
     }
-    .sc-nested-list {
-      margin: 8px 0 12px 0;
-      padding-left: 22px;
+    .sc-monograph ul.sc-list > li::before {
+      content: "•" !important;
+      position: absolute !important;
+      left: 2px !important;
+      top: 0 !important;
+      color: #0f5132 !important;
+      font-weight: 700 !important;
+      line-height: 1.78 !important;
     }
-    .sc-nested-list li {
-      margin-bottom: 7px;
+    .sc-monograph ul.sc-nested-list {
+      margin: 10px 0 4px 0 !important;
+      padding: 0 0 0 4px !important;
+    }
+    .sc-monograph ul.sc-nested-list > li {
+      position: relative !important;
+      list-style: none !important;
+      margin: 0 0 8px 0 !important;
+      padding: 0 0 0 20px !important;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.95rem;
+      color: #334155;
+      line-height: 1.76;
+    }
+    .sc-monograph ul.sc-nested-list > li::before {
+      content: "–" !important;
+      position: absolute !important;
+      left: 2px !important;
+      top: 0 !important;
+      color: #64748b !important;
+      font-weight: 600 !important;
+      line-height: 1.76 !important;
     }
 
-    /* Clean Box-Free Editorial Sections */
+    /* Team AI & Editorial Blocks: Indented child list under flush-left title */
     .sc-ed-block {
       padding: 18px 0 20px 0;
       border-bottom: 1px solid rgba(15, 23, 42, 0.12);
@@ -158,10 +217,14 @@
       border-bottom: none;
       padding-bottom: 0;
     }
+    .sc-ed-block > ul.sc-list {
+      margin-left: 16px !important;
+      margin-bottom: 0 !important;
+    }
     .sc-ed-accent {
       padding: 4px 0 4px 18px;
       border-left: 3px solid #0f5132;
-      margin: 18px 0 24px 0;
+      margin: 16px 0 24px 0;
     }
     .sc-ed-grid-2 {
       display: grid;
@@ -178,7 +241,130 @@
       border-bottom: 1px solid rgba(15, 23, 42, 0.12);
     }
 
-    /* MECE Matrix Table Only */
+    /* Architectural Org Hierarchy Tree (Crisp Vector Lines, Zero Misalignment) */
+    .sc-org-diagram {
+      margin: 24px 0 36px 0;
+      padding: 28px 24px;
+      border: 1.5px solid rgba(15, 23, 42, 0.22);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.42);
+    }
+    .sc-org-top-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .sc-org-node {
+      border: 1.5px solid #0f172a;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.82);
+      padding: 14px 20px;
+      box-sizing: border-box;
+    }
+    .sc-org-node.cockpit {
+      width: min(420px, 100%);
+      border-width: 2px;
+      background: #0f172a;
+      color: #ffffff;
+    }
+    .sc-org-node-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+    .sc-org-node.cockpit .sc-org-node-title {
+      text-align: center;
+      color: #4ade80;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .sc-org-node-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.86rem;
+      color: #334155;
+      margin-bottom: 4px;
+      line-height: 1.55;
+    }
+    .sc-org-node.cockpit .sc-org-node-sub {
+      color: #f1f5f9;
+    }
+    .sc-org-vline {
+      width: 2px;
+      height: 22px;
+      background: #0f172a;
+      margin: 0 auto;
+    }
+    .sc-org-branches {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      position: relative;
+      padding-top: 22px;
+    }
+    .sc-org-branches::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 25%;
+      right: 25%;
+      height: 2px;
+      background: #0f172a;
+    }
+    .sc-org-branch-col {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .sc-org-branch-col::before {
+      content: "▼";
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.78rem;
+      line-height: 22px;
+      color: #0f172a;
+    }
+    .sc-org-branch-col .sc-org-node {
+      width: 100%;
+    }
+    .sc-org-subbox {
+      width: 92% !important;
+      border-style: solid;
+      border-color: #0f5132;
+    }
+    .sc-org-divider {
+      border: none;
+      border-top: 1px solid rgba(15, 23, 42, 0.16);
+      margin: 10px 0;
+    }
+    .sc-org-row-list {
+      list-style: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    .sc-org-row-list li {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.87rem;
+      color: #1e293b;
+      line-height: 1.68;
+      padding: 1px 0 !important;
+      margin: 0 !important;
+      display: grid;
+      grid-template-columns: 175px 1fr;
+      gap: 8px;
+    }
+    @media (max-width: 920px) {
+      .sc-org-branches { grid-template-columns: 1fr; gap: 20px; padding-top: 0; }
+      .sc-org-branches::before, .sc-org-branch-col::before { display: none; }
+      .sc-org-row-list li { grid-template-columns: 1fr; gap: 2px; margin-bottom: 6px !important; }
+    }
+
+    /* MECE Matrix Table */
     .sc-table-wrap {
       width: 100%;
       overflow-x: auto;
@@ -230,14 +416,117 @@
       </div>
     </div>
 
+    <!-- ======================================================================
+         TOP SECTION: *SC ORGANIZATION & AI CENTERS ARCHITECTURE OVERVIEW
+         ====================================================================== -->
+    <section class="sc-chapter">
+      <h1 class="sc-doc-h1">*SC (Sistar Company) Organization &amp; AI Centers Architecture</h1>
+
+      <h2 class="sc-sub-h3" style="margin-top:16px !important;">1. Organizational Hierarchy (조직 편제 구조)</h2>
+      <p class="sc-p">*SC operates as an AI-Native Venture Builder, structured into 3 Tiers: Executive Control Towers (Heads), a Central Command &amp; Execution Hub (Center 1), and 8 Specialized Functional Centers (Centers 2&ndash;9).</p>
+
+      <div class="sc-org-diagram" aria-label="*SC Organizational Hierarchy Diagram">
+        <div class="sc-org-top-wrap">
+          <div class="sc-org-node cockpit">
+            <div class="sc-org-node-title">*SC EXECUTIVE COCKPIT</div>
+            <div class="sc-org-node-sub">&bull; Head 1: Mgnt Projects (전략·관제)</div>
+            <div class="sc-org-node-sub" style="margin-bottom:0;">&bull; Head 2: Money (현금·유동성 가계부)</div>
+          </div>
+          <div class="sc-org-vline"></div>
+        </div>
+
+        <div class="sc-org-branches">
+          <!-- Left Branch: Center 1 & 8 Team AIs -->
+          <div class="sc-org-branch-col">
+            <div class="sc-org-node">
+              <div class="sc-org-node-title">[AI Center 1] COMMAND CENTER</div>
+              <div class="sc-org-node-sub" style="margin-bottom:0;">전사 오케스트레이션 및 부서간 조율</div>
+            </div>
+            <div class="sc-org-vline"></div>
+            <div class="sc-org-node sc-org-subbox">
+              <div class="sc-org-node-title" style="color:#0f5132;">8 Functional Team AIs</div>
+              <hr class="sc-org-divider" />
+              <ul class="sc-org-row-list">
+                <li><strong>&bull; Sales &amp; Opr.</strong><span>(영업·CRM·수주)</span></li>
+                <li><strong>&bull; Biz Dvmp.</strong><span>(신사업·파트너십)</span></li>
+                <li><strong>&bull; Marketing</strong><span>(브랜드·캠페인)</span></li>
+                <li><strong>&bull; SCM</strong><span>(구매·물류·통관)</span></li>
+                <li><strong>&bull; Finance</strong><span>(회계·세무·결산)</span></li>
+                <li><strong>&bull; HR</strong><span>(인재·성과·보상)</span></li>
+                <li><strong>&bull; RA &amp; Legal</strong><span>(인허가·법무·지재권)</span></li>
+                <li><strong>&bull; IT</strong><span>(서버·보안·인프라)</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Branch: Specialized Centers 2-9 -->
+          <div class="sc-org-branch-col">
+            <div class="sc-org-node" style="height:100%;">
+              <div class="sc-org-node-title">[AI Centers 2&ndash;9] SPECIALIZED CENTERS</div>
+              <div class="sc-org-node-sub">전사 공통 전문 기술·제작·인프라 실행 조직</div>
+              <hr class="sc-org-divider" />
+              <ul class="sc-org-row-list">
+                <li><strong>2. Analysis Center</strong><span>(정량 분석·ROI 시뮬레이션)</span></li>
+                <li><strong>3. Media Center</strong><span>(콘텐츠·영상·디자인 제작)</span></li>
+                <li><strong>4. Learning Center</strong><span>(SOP 매뉴얼·교육 커리큘럼)</span></li>
+                <li><strong>5. Community Center</strong><span>(SNS·인플루언서·커뮤니티)</span></li>
+                <li><strong>6. Data Center</strong><span>(DB·ETL·RAG 데이터 관리)</span></li>
+                <li><strong>7. Web Work Center</strong><span>(이커머스·웹 스크래핑·SEO)</span></li>
+                <li><strong>8. Risk Center</strong><span>(위기 감지·환율·신용 방어)</span></li>
+                <li><strong>9. Automation Center</strong><span>(업무 자동화·AI 파이프라인)</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="sc-sub-h3">2. Tier 1: Executive Control Modules (최상위 의사결정 관제탑)</h2>
+      <ul class="sc-list">
+        <li><strong>Mgnt Projects (MOD_MGNT_PROJECTS):</strong> Designs macro project blueprints, assigns workflows across AI Centers, enforces operational guardrails, and manages CEO approval gates (Human-in-the-Loop).</li>
+        <li><strong>Money (MOD_MONEY_CASHBOOK):</strong> Manages real-time cash liquidity (&ldquo;CEO's Cashbook&rdquo;), tracking actual bank balances, True Free Cash, receivables, payment hold controls, and 30/60/90-day survival runways.</li>
+      </ul>
+
+      <h2 class="sc-sub-h3">3. Tier 2: Command Center &amp; 8 Functional Team AIs (사업 실행 조직)</h2>
+      <ul class="sc-list">
+        <li>
+          <span><strong>1. Command Center (CMD_CENTER):</strong> Orchestrates multi-department initiatives, aligns company-wide OKRs, and resolves cross-team bottlenecks.</span>
+          <ul class="sc-nested-list">
+            <li><strong>Sales &amp; Operations (TEAM_SALES_OPR):</strong> Drives direct revenue through CRM lead management, B2B/B2C quotations, order closing, and sales forecasting.</li>
+            <li><strong>Business Development (TEAM_DVMP):</strong> Leads pre-sales market entry, global distributor scouting, Joint Ventures (JV), and proprietary brand (ODM/OEM) structuring.</li>
+            <li><strong>Marketing (TEAM_MKT):</strong> Defines brand positioning, Go-To-Market (GTM) strategies, paid ad ROAS budgets, and commercial pitch decks.</li>
+            <li><strong>Supply Chain Management (TEAM_SCM):</strong> Executes vendor procurement (PO), Rolling Purchasing Forecasts (RPF), cross-border customs clearance, inventory control, and 3PL logistics.</li>
+            <li><strong>Finance (TEAM_FINANCE):</strong> Handles statutory accounting, tax/VAT compliance, international transfer pricing, invoice auditing, and P&amp;L reporting.</li>
+            <li><strong>Human Resources (TEAM_HR):</strong> Manages global fractional talent sourcing, TTP performance evaluations, algorithmic profit-sharing, and access governance.</li>
+            <li><strong>Regulatory Affairs &amp; Legal (TEAM_RA):</strong> Secures global product certifications (FDA, CE, KC), trademarks/patents, contract drafting (NDA/MSA), and regulatory compliance.</li>
+            <li><strong>IT Infrastructure (TEAM_IT):</strong> Maintains cloud servers, local hardware nodes, cybersecurity, access permissions (IAM), and system stability.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2 class="sc-sub-h3">4. Tier 3: Specialized AI Centers (전사 공통 전문 센터)</h2>
+      <ul class="sc-list" style="margin-bottom:0 !important;">
+        <li><strong>2. Analysis Center (ANALYSIS_CENTER):</strong> Performs quantitative feasibility studies, ROI/Break-Even Point (BEP) simulations, margin modeling, and post-mortem audits.</li>
+        <li><strong>3. Media Center (MEDIA_CENTER):</strong> Produces and localizes visual, video, 3D, and written creative assets based on commercial briefs.</li>
+        <li><strong>4. Learning Center (LEARN_CENTER):</strong> Captures institutional know-how into Standard Operating Procedures (SOPs), onboarding playbooks, and training curricula.</li>
+        <li><strong>5. Community Center (COMM_CENTER):</strong> Manages external social channels (Instagram, YouTube, TikTok, Discord), influencer (KOL) partnerships, and brand sentiment.</li>
+        <li><strong>6. Data Center (DATA_CENTER):</strong> Governs enterprise databases (SQL/NoSQL), ETL data pipelines, master data hygiene, and Vector DB (RAG) memory indexing.</li>
+        <li><strong>7. Web Work Center (WEB_CENTER):</strong> Executes live web operations including global marketplace storefronts (Amazon, Shopee, Coupang), web scraping, and technical SEO/CRO.</li>
+        <li><strong>8. Risk Management Center (RISK_CENTER):</strong> Monitors proactive threats including FX volatility, client credit defaults, supply chain disruptions, and Business Continuity Planning (BCP).</li>
+        <li><strong>9. Automation Center (AUTO_CENTER):</strong> Builds and maintains end-to-end automation workflows (GAS, n8n, Make, Python), API bridges, and AI prompt engineering.</li>
+      </ul>
+    </section>
+
+    <hr class="sc-major-divider" />
+
+    <!-- ======================================================================
+         EXISTING CONTENT: *SC ENTERPRISE OPERATING MANUAL v2.0
+         ====================================================================== -->
     <header>
-      <h1 class="sc-doc-h1">*SC ENTERPRISE OPERATING MANUAL v2.0 (AI CENTERS ARCHITECTURE)</h1>
+      <h2 class="sc-doc-h1">*SC ENTERPRISE OPERATING MANUAL v2.0 (AI CENTERS ARCHITECTURE)</h2>
       <p class="sc-doc-meta"><strong>Organization:</strong> Sistar Company (*SC / Signal Star Universe) &nbsp;|&nbsp; <strong>Version:</strong> 2.0 (MECE AI-Native Upgrade) &nbsp;|&nbsp; <strong>Effective Date:</strong> December 2026</p>
     </header>
 
-    <!-- ======================================================================
-         PART I. THE *SC MANIFESTO & CORE ARCHITECTURE
-         ====================================================================== -->
+    <!-- PART I. THE *SC MANIFESTO & CORE ARCHITECTURE -->
     <article class="sc-chapter">
       <h2 class="sc-chapter-h2">PART I. THE *SC MANIFESTO &amp; CORE ARCHITECTURE</h2>
       <p class="sc-quote">&ldquo;Beyond Linear Trade, Quantum Value Entanglement.&rdquo;</p>
@@ -245,7 +534,8 @@
 
       <ul class="sc-list">
         <li><strong>Vision &amp; Mission:</strong> To ignite a single high-density insight (<em>One Spark</em>) and seamlessly scale it into interconnected global ventures (<em>Infinite Galaxies</em>) via the <strong>COSMO SEED&trade;</strong> framework&mdash;operating with minimal fixed overhead and maximum velocity.</li>
-        <li><strong>The *SC Universe:</strong>
+        <li>
+          <span><strong>The *SC Universe:</strong></span>
           <ul class="sc-nested-list">
             <li><strong>The Command Hub (Signal Star Company):</strong> Strategic holding architecture orchestrating International (Int'l), Business Solutions (Biz), and Consumer Brands (Industry).</li>
             <li><strong>The Spaceship (SISTAR Vibe Working):</strong> Cloud-native, asynchronous operational infrastructure enabling borderless execution.</li>
@@ -253,7 +543,8 @@
             <li><strong>The Commander (Scarlet AI):</strong> Centralized AI orchestration layer routing intent, enforcing governance, and deploying automated workflows.</li>
           </ul>
         </li>
-        <li><strong>Core Execution Engines:</strong>
+        <li>
+          <span><strong>Core Execution Engines:</strong></span>
           <ul class="sc-nested-list">
             <li><strong>The Qubit Algorithm&trade;:</strong> One Spark Infinite Galaxifying (compounding outputs), Superpositioned Markets (simultaneous alignment of buyers, suppliers, logistics, and capital), and Quantum Tunneling Strategy (capturing demand before inventory lockup).</li>
             <li><strong>Vibe Working Ethos:</strong> (1) AI-First Mandate, (2) Radical Agility &amp; Prototyping, (3) Simple &amp; Minimal Footprints, (4) Asynchronous Documentation.</li>
@@ -264,9 +555,7 @@
       </ul>
     </article>
 
-    <!-- ======================================================================
-         PART II. SYSTEM TOPOLOGY & MECE BOUNDARY MATRIX
-         ====================================================================== -->
+    <!-- PART II. SYSTEM TOPOLOGY & MECE BOUNDARY MATRIX -->
     <article class="sc-chapter">
       <h2 class="sc-chapter-h2">PART II. SYSTEM TOPOLOGY &amp; MECE BOUNDARY MATRIX</h2>
       <p class="sc-p">To eliminate functional overlap across Dify RAG knowledge bases and AI intent routing, all corporate operations are strictly partitioned into <strong>2 Executive Control Modules (Heads)</strong> and <strong>9 AI Centers</strong> (comprising 1 Command Center with 8 Team AI sub-routes, plus 8 Specialized AI Centers).</p>
@@ -353,16 +642,14 @@
       </div>
     </article>
 
-    <!-- ======================================================================
-         PART III. INDEPENDENT EXECUTIVE CONTROL MODULES (HEADS)
-         ====================================================================== -->
+    <!-- PART III. INDEPENDENT EXECUTIVE CONTROL MODULES (HEADS) -->
     <article class="sc-chapter">
       <h2 class="sc-chapter-h2">PART III. INDEPENDENT EXECUTIVE CONTROL MODULES (HEADS)</h2>
 
       <div class="sc-ed-block">
-        <h3 class="sc-sub-h3" style="margin-top:0;">1. Mgnt Projects (ID: MOD_MGNT_PROJECTS)</h3>
+        <h3 class="sc-sub-h3" style="margin-top:0 !important;">1. Mgnt Projects (ID: MOD_MGNT_PROJECTS)</h3>
         <p class="sc-p"><strong>Positioning:</strong> Top-level CEO governance cockpit sitting above all AI Centers.</p>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Project Blueprint &amp; Workflow Mapping:</strong> Decomposes macro initiatives into sequential/parallel nodes and assigns exact intent_id handlers (e.g., <em>Phase 1: WEB_CENTER ➔ Phase 2: ANALYSIS_CENTER ➔ Phase 3: TEAM_MKT</em>). Publishes standardized governance files (prd.md, tech_stack.md, skills.md, roadmap.md).</li>
           <li><strong>AI Steering &amp; Guardrails:</strong> Defines project-specific boundaries, tone-of-manner, budget caps (linked to Money), and priority levels.</li>
           <li><strong>Human-in-the-Loop (HITL) Gates:</strong> Enforces mandatory CEO approval checkpoints (APPROVED / REJECTED) before high-impact execution or capital commitment.</li>
@@ -371,9 +658,9 @@
       </div>
 
       <div class="sc-ed-block">
-        <h3 class="sc-sub-h3" style="margin-top:4px;">2. Money (ID: MOD_MONEY_CASHBOOK)</h3>
+        <h3 class="sc-sub-h3" style="margin-top:4px !important;">2. Money (ID: MOD_MONEY_CASHBOOK)</h3>
         <p class="sc-p"><strong>Positioning:</strong> Founder-centric, cash-basis liquidity ledger (&ldquo;CEO's Business Checkbook&rdquo;).</p>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Real-Time Cash Position:</strong> Aggregates live spendable cash across corporate bank accounts and FX wallets, computing <strong>True Free Cash</strong> (Total Bank Balance - 7-Day Scheduled Payouts).</li>
           <li><strong>Receivables (&ldquo;Money to Get&rdquo;):</strong> Chronological inflow calendar tracking client deposits, marketplace settlements (Shopee, Amazon, Coupang), and overdue collection alerts synced from TEAM_SALES_OPR.</li>
           <li><strong>Payables &amp; Hold Control (&ldquo;Money to Give&rdquo;):</strong> Outflow queue synced from TEAM_SCM and TEAM_FINANCE, allowing the CEO to tag disbursements as MUST_PAY_ON_TIME, NEGOTIABLE_DELAY, or HOLD_PAYMENT.</li>
@@ -382,22 +669,20 @@
       </div>
     </article>
 
-    <!-- ======================================================================
-         PART IV. AI CENTER 1 — COMMAND CENTER & 8 FUNCTIONAL TEAM AIs
-         ====================================================================== -->
+    <!-- PART IV. AI CENTER 1 — COMMAND CENTER & 8 FUNCTIONAL TEAM AIs -->
     <article class="sc-chapter">
       <h2 class="sc-chapter-h2">PART IV. AI CENTER 1 &mdash; COMMAND CENTER &amp; 8 FUNCTIONAL TEAM AIs</h2>
 
       <div class="sc-ed-accent">
-        <h3 class="sc-sub-h3" style="margin-top:0;">1. Command Center (ID: CMD_CENTER)</h3>
-        <p class="sc-p" style="margin-bottom:0;"><strong>Mandate:</strong> Multi-department orchestration, company-wide OKR decomposition, cross-team bottleneck resolution, and executive status synthesis whenever a directive spans two or more Centers/Teams.</p>
+        <h3 class="sc-sub-h3" style="margin-top:0 !important;">1. Command Center (ID: CMD_CENTER)</h3>
+        <p class="sc-p" style="margin-bottom:0 !important;"><strong>Mandate:</strong> Multi-department orchestration, company-wide OKR decomposition, cross-team bottleneck resolution, and executive status synthesis whenever a directive spans two or more Centers/Teams.</p>
       </div>
 
       <h3 class="sc-sub-h3">2. Functional Execution Sub-Routes (Team AI)</h3>
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Sales &amp; Operations (ID: TEAM_SALES_OPR)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Direct customer revenue generation, CRM account management, quotation/offer generation, order closing, and short-term sales forecasting.</li>
           <li><strong>Daily Cadence:</strong> Omnichannel inquiry capture (WhatsApp/Instagram/Web); CRM lead scoring &amp; routing; 5-minute response SLA verification; B2B tiered proposal PDF verification; online/offline price list sync; advance payment (50% deposit) reminder triggers.</li>
           <li><strong>Weekly Cadence:</strong> 7-day stalled pipeline follow-up triggers; lead-scoring weight calibration; key distributor meeting logging; affiliate/reseller promo tracking; dynamic sales commission calculation.</li>
@@ -408,7 +693,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Business Development (ID: TEAM_DVMP)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Pre-sales business model (BM) architecture, new market entry (ASEAN/Global), strategic alliances, Joint Ventures (JV), ODM/OEM proprietary brand planning, and B2B distributor scouting.</li>
           <li><strong>Daily Cadence:</strong> Morning 30-min global BM trend extraction; partner pipeline logging (SC Biz Galaxy, PT. SISTAR Indonesia); micro-project heartbeat tracking; TTP task queue matching for external specialists.</li>
           <li><strong>Weekly Cadence:</strong> Project milestone velocity review; core partner alignment syncs; JV &amp; PB contract structure review (IP ownership, profit-share terms); cross-functional viability sync with Sales and SCM.</li>
@@ -419,7 +704,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Marketing (ID: TEAM_MKT)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Brand positioning, go-to-market (GTM) strategy, paid advertising budget &amp; ROAS planning, B2B/B2C pitch deck structuring, and lifecycle campaign architecture.</li>
           <li><strong>Daily Cadence:</strong> Paid ad spend burn-rate &amp; ROAS tracking (Google, Meta, TikTok); short-form hook 3-second retention split-test analysis; EDM newsletter deliverability &amp; domain health check; affiliate code activation sync.</li>
           <li><strong>Weekly Cadence:</strong> Multi-channel content calendar optimization; organic vs. paid traffic funnel breakdown; A/B conversion copywriting strategy; AI search visibility (AEO/GEO) audit; automated abandoned-cart trigger testing.</li>
@@ -430,7 +715,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Supply Chain Management (ID: TEAM_SCM)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Physical supply chain execution, Rolling Purchasing Forecasts (RPF), vendor procurement (PO), inbound/outbound logistics, customs clearance, inventory control, and 3PL warehousing.</li>
           <li><strong>Daily Cadence:</strong> Safety-stock automated PO trigger verification; computer-vision warehouse inventory sync; inbound container gate-entry &amp; customs clearance monitoring; outbound fulfillment error tracking; real-time freight tariff logging; cold-chain IoT temperature/humidity telemetry check.</li>
           <li><strong>Weekly Cadence:</strong> LTL freight pooling route optimization; 3-month RPF baseline update; supplier lead-time variance audit; 3PL SLA scorecard audit; dead-stock (30d+) vs. shortage triage; cross-docking pipeline scan; warehouse rack space utilization mapping.</li>
@@ -441,7 +726,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Finance (ID: TEAM_FINANCE)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Accrual accounting, bookkeeping, tax filing &amp; VAT compliance, international transfer pricing, AP/AR invoice auditing, cost accounting (COGS), and statutory financial statements (P&amp;L, Balance Sheet).</li>
           <li><strong>Daily Cadence:</strong> Automated QR/PG settlement reconciliation (Stripe, Toss); daily cloud/AI token burn audit (Google AI Studio, AWS, OpenAI); automated invoice-to-bank matching; corporate card ledger categorization; daily approximate Net Profit Margin (NPM) calculation.</li>
           <li><strong>Weekly Cadence:</strong> Closed-loop P&amp;L validation; vendor invoice audit prior to payment authorization; weekly tax/VAT accrual provisioning; zero-variance bank reconciliation; government subsidy &amp; R&amp;D tax credit tracking; delay-penalty Credit Note reconciliation.</li>
@@ -452,7 +737,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Human Resources (ID: TEAM_HR)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Fractional talent sourcing, recruiting, TTP performance evaluation, algorithmic profit-sharing &amp; payroll administration, onboarding/offboarding access governance, and corporate culture alignment.</li>
           <li><strong>Daily Cadence:</strong> Fractional micro-log verification; Upwork/Kmong/Fastwork task-block completion audit; workspace engagement tracking (Slack/Notion/GitHub); contractor dispute mediation; automated contractor onboarding credential check; TTP task queue replenishment.</li>
           <li><strong>Weekly Cadence:</strong> TTP task block allocation to gig pools; task unit-cost market calibration; freelancer output quality audit (whitelist/blacklist); core architect 1:1 alignment; cross-functional friction resolution; ATS resume screening.</li>
@@ -463,7 +748,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Regulatory Affairs &amp; Legal (ID: TEAM_RA)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Global product certifications (FDA, CE, KC, veterinary/import permits), trademark &amp; patent IP filings, contract drafting/redlining (NDA, MSA, JV), promotional legal compliance, and corporate governance.</li>
           <li><strong>Daily Cadence:</strong> Global regulatory press scraping (FSC, FTC, FDA, customs updates); smart-contract/credit ToS violation audit; regulatory dashboard integrity verification.</li>
           <li><strong>Weekly Cadence:</strong> GDPR/privacy policy compliance check; partner entity liability firewall review (isolating SC Biz Galaxy coupon liabilities from holding company); marketing copy &amp; packaging legal filtering; global trademark &amp; domain squatting survey; vendor SLA breach legal documentation.</li>
@@ -474,7 +759,7 @@
 
       <div class="sc-ed-block">
         <h4 class="sc-sub-h4">🔹 Team AI: Information Technology (ID: TEAM_IT)</h4>
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list">
           <li><strong>Mandate:</strong> Internal IT infrastructure, cloud servers (AWS/Firebase/Vercel), on-premise hardware nodes (64GB Mini PCs), cybersecurity, IAM access control, API key rotation, and runtime bug troubleshooting.</li>
           <li><strong>Daily Cadence:</strong> Local Mini PC (Ollama) thermal &amp; compute load check; frontend/backend runtime error log debugging; server firewall DDoS traffic cleanup; SSL certificate expiry tracking; DLP (Data Leakage Prevention) scan against public LLM leaks; gatekeeper access token audit.</li>
           <li><strong>Weekly Cadence:</strong> Cloud IAM least-privilege authorization audit; API token &amp; secret key rotation; hardware node stress testing; npm/Python dependency CVE vulnerability scan; sandbox backup restoration test; OWASP Top 10 penetration scan.</li>
@@ -484,72 +769,70 @@
       </div>
     </article>
 
-    <!-- ======================================================================
-         PART V. AI CENTERS 2–9 — SPECIALIZED EXECUTION CENTERS
-         ====================================================================== -->
+    <!-- PART V. AI CENTERS 2–9 — SPECIALIZED EXECUTION CENTERS -->
     <article class="sc-chapter">
       <h2 class="sc-chapter-h2">PART V. AI CENTERS 2&ndash;9 &mdash; SPECIALIZED EXECUTION CENTERS</h2>
 
       <div class="sc-ed-grid-2">
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">2. Analysis Center (ID: ANALYSIS_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">2. Analysis Center (ID: ANALYSIS_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> Pure mathematical evaluation, quantitative modeling, feasibility studies, ROI/Break-Even Point (BEP) simulations, pricing elasticity, and post-mortem audits.</li>
             <li><strong>Standard Operations:</strong> Business model stress-testing against price drops; project-level BEP &amp; unit-margin simulation; B2B vs. D2C LTV/CAC ratio modeling; lost-deal &amp; system-downtime Root Cause Analysis (RCA); warehouse/automation economic ROI quantification.</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">3. Media Center (ID: MEDIA_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">3. Media Center (ID: MEDIA_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> End-to-end production and localization of visual, audio, and written creative assets based on briefs from TEAM_MKT or TEAM_SALES_OPR.</li>
             <li><strong>Standard Operations:</strong> Daily multi-outcome shoppable content rendering (up to 10 shorts/newsletters); AI avatar &amp; visual asset generation (HeyGen/Canva/Adobe); high-fatigue ad creative refreshes; multilingual cultural localization &amp; script translation; AIGC editorial quality control; raw media archive compression &amp; Digital Asset Management (DAM).</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">4. Learning Center (ID: LEARN_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">4. Learning Center (ID: LEARN_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> Capturing institutional knowledge, documenting Standard Operating Procedures (SOPs), and building scalable training curricula for Challengers and partners.</li>
             <li><strong>Standard Operations:</strong> Weekly 5-minute Loom screen-share SOP updates; partner &amp; Challenger onboarding playbooks; post-update revisions of Sales, SCM, and Marketing SOP manuals; interactive competency quizzes; internal wiki link &amp; knowledge directory maintenance.</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">5. Community Center (ID: COMM_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">5. Community Center (ID: COMM_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> External community building, organic social media operations, influencer/KOL partnerships, and real-time social sentiment intelligence.</li>
             <li><strong>Standard Operations:</strong> Multi-channel social publishing &amp; scheduling (Instagram, YouTube, TikTok, LinkedIn, Discord, Telegram); comment &amp; DM engagement; LLM sentiment parsing of brand mentions; KOL/influencer outreach &amp; relationship management; community growth &amp; viral trend monitoring.</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">6. Data Center (ID: DATA_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">6. Data Center (ID: DATA_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> Central data engineering, database administration, ETL pipeline integrity, master data hygiene, and Vector DB / RAG memory management.</li>
             <li><strong>Standard Operations:</strong> Supabase/PostgreSQL read/write latency &amp; schema tuning; automated ETL data injection &amp; validation; CRM &amp; master data deduplication/cleansing; weekly Vector DB re-indexing &amp; Dify/NotebookLM knowledge resync; clearing transient RAG caches to prevent token bloat.</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">7. Web Work Center (ID: WEB_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">7. Web Work Center (ID: WEB_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> Live external web browser execution, e-commerce marketplace storefront operations, programmatic web scraping, and search visibility engineering.</li>
             <li><strong>Standard Operations:</strong> Amazon, Shopee, and Coupang product listings &amp; storefront ops; automated Browse AI / Apify scraping (competitor pricing, B2B distributor leads, trending keywords); technical SEO, AEO (AI Engine Optimization), and backlink health audits; landing page CRO &amp; CTA link integrity verification.</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">8. Risk Management Center (ID: RISK_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">8. Risk Management Center (ID: RISK_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> Proactive enterprise threat detection, early-warning telemetry, financial/credit/supply-chain stress defense, and Business Continuity Planning (BCP).</li>
             <li><strong>Standard Operations:</strong> Intra-day FX volatility alerts; B2B distributor credit-limit &amp; default risk monitoring; global shipping route &amp; port disruption early warnings; secondary/tertiary supplier redundancy verification; phishing &amp; dark-web brand spoofing detection; global sanction list (OFAC) screening; crisis TF emergency playbooks.</li>
           </ul>
         </div>
 
         <div class="sc-ed-col">
-          <h3 class="sc-sub-h3" style="margin-top:0;">9. Automation Center (ID: AUTO_CENTER)</h3>
-          <ul class="sc-list" style="margin-bottom:0;">
+          <h3 class="sc-sub-h3" style="margin-top:0 !important;">9. Automation Center (ID: AUTO_CENTER)</h3>
+          <ul class="sc-list" style="margin-bottom:0 !important;">
             <li><strong>Mandate:</strong> Architecting, coding, and maintaining end-to-end automation pipelines, API/webhook bridges, and AI prompt engineering systems across *SC.</li>
             <li><strong>Standard Operations:</strong> Building GAS, n8n, Make, Zapier, and Python automation workflows; daily heartbeat monitoring &amp; recovery of failed webhooks/triggers; weekly prompt-drift audits &amp; system prompt calibration; monthly conversion of manual departmental SOPs into zero-touch automated code pipelines; cross-model AI API cost-to-performance optimization.</li>
           </ul>
@@ -557,14 +840,12 @@
       </div>
     </article>
 
-    <!-- ======================================================================
-         PART VI. OPERATING RHYTHM GOVERNANCE (DAILY / WEEKLY / MONTHLY)
-         ====================================================================== -->
+    <!-- PART VI. OPERATING RHYTHM GOVERNANCE (DAILY / WEEKLY / MONTHLY) -->
     <article class="sc-chapter" style="margin-bottom:0;">
       <h2 class="sc-chapter-h2">PART VI. OPERATING RHYTHM GOVERNANCE (DAILY / WEEKLY / MONTHLY)</h2>
       <p class="sc-p">Every AI Center and Team AI executes its assigned tasks across three synchronized time horizons:</p>
       <div class="sc-ed-accent" style="margin-bottom:0;">
-        <ul class="sc-list" style="margin-bottom:0;">
+        <ul class="sc-list" style="margin-bottom:0 !important;">
           <li><strong>Daily Pulse (Zero-Friction Execution):</strong> Automated telemetry checks, SLA enforcement (5-min lead response), safety-stock &amp; cash-buffer alerts, content rendering, and webhook recovery.</li>
           <li><strong>Weekly Calibration (Optimization &amp; Hygiene):</strong> RPF baseline updates, pipeline velocity triggers, creative refreshes, Vector DB resyncs, prompt drift audits, and freelancer quality scoring.</li>
           <li><strong>Monthly Architecture (Strategic Realignment):</strong> End-to-end financial &amp; landed-cost reconciliations, portfolio pruning (sunsetting), transfer pricing &amp; IP audits, DR mock drills, and next-cycle OKR/budget allocation.</li>
