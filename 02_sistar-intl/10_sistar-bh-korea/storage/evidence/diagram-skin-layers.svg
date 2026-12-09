@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <rect width="960" height="360" fill="#F8FAFC"/>
+  <rect x="1" y="1" width="958" height="358" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="38" fill="#0B1F3A"/>
+  <text x="20" y="24" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600">FIG 01 // COMPARATIVE EPIDERMAL HISTOLOGY &amp; FOLLICULAR MICROBIOME VULNERABILITY</text>
+
+  <!-- Panel 1: Human Skin -->
+  <g transform="translate(24, 56)">
+    <rect width="288" height="282" fill="#FFFFFF" stroke="#DCE2EA"/>
+    <rect width="288" height="30" fill="#F1F5F9"/>
+    <text x="14" y="20" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">A. HUMAN EPIDERMIS (10-15 LAYERS)</text>
+    <!-- Thick Epidermal Layers -->
+    <rect x="20" y="54" width="248" height="72" fill="#E2A898" stroke="#B86B58" stroke-width="1"/>
+    <line x1="20" y1="68" x2="268" y2="68" stroke="#C97E6B" stroke-dasharray="4 2"/>
+    <line x1="20" y1="82" x2="268" y2="82" stroke="#C97E6B" stroke-dasharray="4 2"/>
+    <line x1="20" y1="96" x2="268" y2="96" stroke="#C97E6B" stroke-dasharray="4 2"/>
+    <line x1="20" y1="110" x2="268" y2="110" stroke="#C97E6B" stroke-dasharray="4 2"/>
+    <!-- Dermis -->
+    <rect x="20" y="126" width="248" height="82" fill="#F6DFD7" stroke="#D9B2A6"/>
+    <!-- Single Hair Shaft & Sweat Gland -->
+    <path d="M110 38 L102 182 C102 192 116 192 116 182 L114 38" fill="#475569"/>
+    <path d="M195 54 L195 162 C185 166 208 172 195 182 C184 188 206 194 196 198" stroke="#0F766E" stroke-width="2.2" fill="none"/>
+    <text x="30" y="94" fill="#451A14" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Thick Stratum Corneum</text>
+    <text x="140" y="155" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="10">Eccrine Sweat</text>
+    <text x="20" y="230" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="600">Surface pH: 4.5 - 5.5 (Acidic)</text>
+    <text x="20" y="248" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Robust 10-15 cell layer barrier tolerates</text>
+    <text x="20" y="264" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10.5">standard anionic human surfactants.</text>
+  </g>
+
+  <!-- Panel 2: Canine / Feline Healthy Skin -->
+  <g transform="translate(336, 56)">
+    <rect width="288" height="282" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+    <rect width="288" height="30" fill="#F0FDFA"/>
+    <text x="14" y="20" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">B. CANINE &amp; FELINE (ONLY 3-5 LAYERS)</text>
+    <!-- 3x Thinner Epidermis -->
+    <rect x="20" y="54" width="248" height="24" fill="#E2A898" stroke="#B86B58" stroke-width="1"/>
+    <line x1="20" y1="66" x2="268" y2="66" stroke="#C97E6B" stroke-dasharray="4 2"/>
+    <!-- Dermis -->
+    <rect x="20" y="78" width="248" height="130" fill="#F6DFD7" stroke="#D9B2A6"/>
+    <!-- Compound Hair Follicles (3 hairs per pore) -->
+    <path d="M88 35 L80 175 M94 33 L86 175 M100 36 L92 175" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="98" cy="112" rx="10" ry="7" fill="#FDE68A" stroke="#B45309"/>
+    <path d="M188 35 L180 175 M194 33 L186 175 M200 36 L192 175" stroke="#334155" stroke-width="2.5"/>
+    <ellipse cx="198" cy="112" rx="10" ry="7" fill="#FDE68A" stroke="#B45309"/>
+    <text x="115" y="70" fill="#7F1D1D" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">3x Thinner Epidermis!</text>
+    <text x="112" y="135" fill="#92400E" font-family="IBM Plex Mono, monospace" font-size="9.5">Compound Follicles</text>
+    <text x="20" y="230" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">Surface pH: 6.2 - 7.4 (Near-Neutral)</text>
+    <text x="20" y="248" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Harsh human/retail shampoos strip lipids,</text>
+    <text x="20" y="264" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.5">requiring PIC mild pH 5.8+-1.0 buffering.</text>
+  </g>
+
+  <!-- Panel 3: Bacterial Folliculitis & Epidermal Collarette -->
+  <g transform="translate(648, 56)">
+    <rect width="288" height="282" fill="#FFFFFF" stroke="#DCE2EA"/>
+    <rect width="288" height="30" fill="#FEF2F2"/>
+    <text x="14" y="20" fill="#991B1B" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">C. FOLLICULITIS &amp; MALASSEZIA FLARE</text>
+    <rect x="20" y="54" width="248" height="24" fill="#FCA5A5" stroke="#DC2626"/>
+    <rect x="20" y="78" width="248" height="130" fill="#FEE2E2" stroke="#F87171"/>
+    <!-- Inflamed Follicular Pustule -->
+    <ellipse cx="144" cy="122" rx="34" ry="58" fill="#F87171" opacity="0.55"/>
+    <ellipse cx="144" cy="54" rx="28" ry="9" fill="#FDE047" stroke="#CA8A04"/>
+    <path d="M138 34 L138 176 M144 32 L144 178 M150 34 L150 176" stroke="#1E293B" stroke-width="2.6"/>
+    <!-- Microbial Dots -->
+    <circle cx="132" cy="95" r="3" fill="#991B1B"/><circle cx="155" cy="104" r="3" fill="#991B1B"/>
+    <circle cx="136" cy="126" r="3" fill="#6B21A8"/><circle cx="153" cy="138" r="3" fill="#6B21A8"/>
+    <circle cx="80" cy="50" r="3" fill="#991B1B"/><circle cx="206" cy="50" r="3" fill="#6B21A8"/>
+    <text x="20" y="230" fill="#991B1B" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">S. pseudintermedius + M. pachydermatis</text>
+    <text x="20" y="248" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Targeted by Stabilized CHX + Azole (&lt;2 min</text>
+    <text x="20" y="264" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.5">kill) + Ceramide / 5% Oatmeal repair.</text>
+  </g>
+</svg>

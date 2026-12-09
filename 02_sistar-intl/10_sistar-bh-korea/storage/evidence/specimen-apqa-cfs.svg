@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 540" fill="none">
+  <rect width="420" height="540" fill="#FCFBF7" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="14" y="14" width="392" height="512" stroke="#0B1F3A" stroke-width="1.5"/>
+  <rect x="14" y="14" width="392" height="58" fill="#0B1F3A"/>
+  <text x="210" y="39" text-anchor="middle" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">REPUBLIC OF KOREA • MINISTRY EXPORT DOSSIER</text>
+  <text x="210" y="58" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">CERTIFICATE OF FREE SALES (CFS)</text>
+
+  <text x="34" y="102" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">CERTIFYING AUTHORITY: APQA (QUARANTINE AGENCY)</text>
+  <text x="34" y="120" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="9.5">Exporting Country: Republic of Korea</text>
+  <text x="34" y="136" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="9.5">Export Brand Line: SISTAR MedIX (*SC - SISTAR COMPANY)</text>
+  <line x1="34" y1="150" x2="386" y2="150" stroke="#CBD5E1"/>
+
+  <text x="34" y="172" fill="#1E293B" font-family="IBM Plex Sans, sans-serif" font-size="9.8">It is hereby certified that the veterinary dermatology,</text>
+  <text x="34" y="187" fill="#1E293B" font-family="IBM Plex Sans, sans-serif" font-size="9.8">otic, and pharmaceutical formulations listed below are</text>
+  <text x="34" y="202" fill="#1E293B" font-family="IBM Plex Sans, sans-serif" font-size="9.8">manufactured under Korean Pharmaceutical &amp; Animal</text>
+  <text x="34" y="217" fill="#1E293B" font-family="IBM Plex Sans, sans-serif" font-size="9.8">Health Regulations and permitted for free sale &amp; export.</text>
+
+  <rect x="34" y="238" width="352" height="164" fill="#FFFFFF" stroke="#B8C4D4"/>
+  <rect x="34" y="238" width="352" height="24" fill="#F1F5F9"/>
+  <text x="44" y="254" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700">LICENSED FORMULATION SCOPE         ACTIVE STANDARD</text>
+  <text x="44" y="280" fill="#334155" font-family="IBM Plex Mono, monospace" font-size="9">1. Clinical Edition; Chlodine 4%   Chlorhexidine KP</text>
+  <text x="44" y="302" fill="#334155" font-family="IBM Plex Mono, monospace" font-size="9">2. Clinical Edition; Micodine      MCZ 2% + CHX 2%</text>
+  <text x="44" y="324" fill="#334155" font-family="IBM Plex Mono, monospace" font-size="9">3. Clinical Edition; Ketodine      KTZ + CHX + Ceramide</text>
+  <text x="44" y="346" fill="#334155" font-family="IBM Plex Mono, monospace" font-size="9">4. Botanical &amp; Otic Care Range     EWG / Salicylic / EDTA</text>
+  <text x="44" y="368" fill="#334155" font-family="IBM Plex Mono, monospace" font-size="9">5. VetRx KVGMP Tablet Pipeline     Pimobendan / Meloxicam</text>
+  <text x="44" y="390" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="700">Status: Approved for Global Export Registration</text>
+
+  <g transform="translate(210, 315) rotate(-22)">
+    <text x="0" y="0" text-anchor="middle" fill="#0F766E" fill-opacity="0.13" font-family="IBM Plex Mono, monospace" font-size="30" font-weight="700">SISTAR MedIX SPECIMEN</text>
+  </g>
+
+  <circle cx="332" cy="462" r="34" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="332" y="459" text-anchor="middle" fill="#DC2626" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700">OFFICIAL</text>
+  <text x="332" y="472" text-anchor="middle" fill="#DC2626" font-family="IBM Plex Mono, monospace" font-size="8.5" font-weight="700">SEAL</text>
+  <text x="34" y="458" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700">Issued upon Distributor Pre-Order Allocation</text>
+  <text x="34" y="475" fill="#64748B" font-family="IBM Plex Mono, monospace" font-size="8.8">Original notarized/apostilled CFS supplied per country</text>
+</svg>

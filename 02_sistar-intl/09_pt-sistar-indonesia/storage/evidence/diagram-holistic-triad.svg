@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" fill="none">
+  <rect width="960" height="250" fill="#0B1F3A"/>
+  <rect x="1" y="1" width="958" height="248" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="36" fill="#071529"/>
+  <text x="20" y="23" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600">SISTAR MedIX 3-TRACK HOLISTIC CLINICAL ARCHITECTURE // 27 FLAGSHIP FORMULATIONS + TRADING</text>
+
+  <g transform="translate(20, 52)">
+    <rect x="0" y="0" width="292" height="178" fill="#0F2747" stroke="#0F766E" stroke-width="1.5"/>
+    <rect x="0" y="0" width="292" height="26" fill="#0F766E"/>
+    <text x="12" y="17" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">TRACK 01 // CLINICAL EDITION; (7)</text>
+    <text x="12" y="50" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">Acute Topical Pathogen Control</text>
+    <text x="12" y="72" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Korean KVGMP Rainbow 7-Way Medicated</text>
+    <text x="12" y="90" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Shampoos &amp; Waterless Paw Mousse.</text>
+    <text x="12" y="122" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="10">• Stabilized CHX + Ketoconazole/MCZ</text>
+    <text x="12" y="140" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="10">• Salicylic/Sulfur &amp; Piroctone Olamine</text>
+    <text x="12" y="158" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="10">• &lt;2 Min Microbial Elimination (1:25)</text>
+
+    <rect x="314" y="0" width="292" height="178" fill="#0F2747" stroke="#2E6455" stroke-width="1.5"/>
+    <rect x="314" y="0" width="292" height="26" fill="#2E6455"/>
+    <text x="326" y="17" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">TRACK 02 // BOTANICAL EDITION; (10)</text>
+    <text x="326" y="50" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">Herbal Epidermal Barrier Care</text>
+    <text x="326" y="72" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">EWG-Verified, 5-Free, Draize-Tested</text>
+    <text x="326" y="90" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Post-Rx Maintenance &amp; Clinic Grooming.</text>
+    <text x="326" y="122" fill="#A7F3D0" font-family="IBM Plex Mono, monospace" font-size="10">• Patented Pomegranate &amp; 5% Oatmeal</text>
+    <text x="326" y="140" fill="#A7F3D0" font-family="IBM Plex Mono, monospace" font-size="10">• Lick-Safe Feline Edible Surfactants</text>
+    <text x="326" y="158" fill="#A7F3D0" font-family="IBM Plex Mono, monospace" font-size="10">• 1:7 Dilutable 2-Way Cuticle Pack</text>
+
+    <rect x="628" y="0" width="292" height="178" fill="#0F2747" stroke="#B45309" stroke-width="1.5"/>
+    <rect x="628" y="0" width="292" height="26" fill="#8C5A1B"/>
+    <text x="640" y="17" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">TRACK 03 // AYURVEDIC THERAPY; (10)</text>
+    <text x="640" y="50" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">Systemic &amp; Topical Phytogenics</text>
+    <text x="640" y="72" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">70-Yr Standardized Oral Herbal Pet</text>
+    <text x="640" y="90" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">Syrups (7) &amp; Wound/Ecto Sprays (3).</text>
+    <text x="640" y="122" fill="#FDE68A" font-family="IBM Plex Mono, monospace" font-size="10">• Steroid-Free Skin, Liver &amp; Renal</text>
+    <text x="640" y="140" fill="#FDE68A" font-family="IBM Plex Mono, monospace" font-size="10">• Immunity, Gut, Organic Iron &amp; Bone</text>
+    <text x="640" y="158" fill="#FDE68A" font-family="IBM Plex Mono, monospace" font-size="10">• HPLC / HPTLC Fingerprinted &amp; Clean</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 540" fill="none">
+  <rect width="420" height="540" fill="#FCFBF7" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="14" y="14" width="392" height="512" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="14" y="14" width="392" height="58" fill="#0F766E"/>
+  <text x="210" y="39" text-anchor="middle" fill="#CCFBF1" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">KOREA VETERINARY GOOD MANUFACTURING PRACTICE</text>
+  <text x="210" y="58" text-anchor="middle" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="14" font-weight="700">CERTIFICATE OF KVGMP COMPLIANCE</text>
+
+  <text x="34" y="102" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">QUALITY ASSURANCE SYSTEM: KVGMP &amp; CGMP</text>
+  <text x="34" y="120" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="9.5">Manufacturing Lineage: SISTAR BH Korea Partner Plant</text>
+  <text x="34" y="136" fill="#475569" font-family="IBM Plex Mono, monospace" font-size="9.5">Origin of Manufacture: Republic of Korea</text>
+  <line x1="34" y1="150" x2="386" y2="150" stroke="#CBD5E1"/>
+
+  <rect x="34" y="168" width="352" height="218" fill="#FFFFFF" stroke="#B8C4D4"/>
+  <text x="46" y="194" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">APPROVED VETERINARY DOSAGE FORMS:</text>
+  <text x="46" y="218" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="9.8">• Medicated Liquids &amp; Shampoos for External Use</text>
+  <text x="46" y="240" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="9.8">• Non-Aerosol Antiseptic Micro-Foams &amp; Dermal Sprays</text>
+  <text x="46" y="262" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="9.8">• Otic Canal Cleansing &amp; Biofilm Chelating Solutions</text>
+  <text x="46" y="284" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="9.8">• Oral Veterinary Tablets &amp; Palatable Chewables</text>
+  <line x1="46" y1="304" x2="372" y2="304" stroke="#E2E8F0"/>
+  <text x="46" y="326" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.2" font-weight="700">AUDIT GOVERNANCE: SOP • MBR • IPC • CAPA • QRA</text>
+  <text x="46" y="346" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="9.2">Subject to periodic statutory inspections confirming full</text>
+  <text x="46" y="362" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="9.2">conformance to Korean Veterinary GMP regulations.</text>
+
+  <g transform="translate(210, 305) rotate(-22)">
+    <text x="0" y="0" text-anchor="middle" fill="#0B1F3A" fill-opacity="0.12" font-family="IBM Plex Mono, monospace" font-size="30" font-weight="700">KVGMP VERIFIED</text>
+  </g>
+
+  <circle cx="332" cy="458" r="34" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+  <text x="332" y="455" text-anchor="middle" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">KVGMP</text>
+  <text x="332" y="469" text-anchor="middle" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="8.5" font-weight="700">KOREA</text>
+  <text x="34" y="455" fill="#0B1F3A" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="700">Included in Distributor Registration Dossier</text>
+  <text x="34" y="472" fill="#64748B" font-family="IBM Plex Mono, monospace" font-size="8.8">Supports Ministry of Agriculture &amp; Customs audits</text>
+</svg>

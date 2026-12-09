@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" fill="none">
+  <rect width="680" height="380" fill="#F8FAFC"/>
+  <rect x="2" y="2" width="676" height="376" stroke="#B8C4D4" stroke-width="2"/>
+  <rect x="0" y="0" width="680" height="54" fill="#0B1F3A"/>
+  <rect x="0" y="54" width="680" height="7" fill="#1E4D3B"/>
+  <text x="24" y="34" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="13.5" font-weight="700">SISTAR BIO HEALTH // USDA &amp; AOAC CERTIFIED</text>
+  <text x="24" y="102" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="24" font-weight="700">Quantum &amp; Symmetric Safety Kits</text>
+  <text x="24" y="132" fill="#1E4D3B" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">USDA/FGIS Mycotoxin &amp; AOAC PTM #082502 Histamine</text>
+  <rect x="80" y="192" width="520" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><rect x="80" y="192" width="12" height="56" fill="#1E4D3B"/><text x="108" y="225" fill="#0B1F3A" font-family="monospace" font-size="14" font-weight="700">Aflatoxin &amp; DON Grain/Petfood QC</text><rect x="80" y="260" width="520" height="56" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><rect x="80" y="260" width="12" height="56" fill="#0B1F3A"/><text x="108" y="293" fill="#334155" font-family="monospace" font-size="13.5" font-weight="700">Milk Antibiotic Residue &amp; ATP Swab</text>
+  <text x="24" y="358" fill="#64748B" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600">Aflatoxin &amp; DON Grain/Petfood QC  |  Milk Antibiotic Residue &amp; ATP Swab</text>
+</svg>

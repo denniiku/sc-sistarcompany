@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" fill="none">
+  <rect width="960" height="220" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="218" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="34" fill="#0B1F3A"/>
+  <text x="18" y="22" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600">KVGMP / CGMP CLOSED-LOOP QUALITY MANAGEMENT &amp; DOCUMENTATION ARCHITECTURE (SOP • MBR • CAPA • QRA)</text>
+
+  <g transform="translate(18, 52)">
+    <rect x="0" y="0" width="172" height="146" fill="#F8FAFC" stroke="#B8C4D4"/>
+    <rect x="0" y="0" width="172" height="24" fill="#0F766E"/>
+    <text x="10" y="16" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">01. INCOMING QC</text>
+    <text x="10" y="46" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Raw &amp; Packaging Audit</text>
+    <text x="10" y="66" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• API &amp; Herb Identity</text>
+    <text x="10" y="83" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Heavy Metal / Bioburden</text>
+    <text x="10" y="100" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Container &amp; Label Spec</text>
+    <text x="10" y="128" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.5">Approved Supplier List</text>
+
+    <rect x="188" y="0" width="172" height="146" fill="#F8FAFC" stroke="#B8C4D4"/>
+    <rect x="188" y="0" width="172" height="24" fill="#0B1F3A"/>
+    <text x="198" y="16" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">02. SOP &amp; MBR</text>
+    <text x="198" y="46" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Documented Compounding</text>
+    <text x="198" y="66" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Master Batch Record</text>
+    <text x="198" y="83" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Validated 316L Reactors</text>
+    <text x="198" y="100" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• CHX Stabilization Lock</text>
+    <text x="198" y="128" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.5">Strict SOP Execution</text>
+
+    <rect x="376" y="0" width="172" height="146" fill="#F8FAFC" stroke="#B8C4D4"/>
+    <rect x="376" y="0" width="172" height="24" fill="#0B1F3A"/>
+    <text x="386" y="16" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">03. IN-PROCESS IPC</text>
+    <text x="386" y="46" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Intermediate Verification</text>
+    <text x="386" y="66" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• pH 5.80 +- 1.00 Check</text>
+    <text x="386" y="83" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Viscosity 8,000+-3,000</text>
+    <text x="386" y="100" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Cleanroom Fill Weight</text>
+    <text x="386" y="128" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.5">Zero Cross-Contamination</text>
+
+    <rect x="564" y="0" width="172" height="146" fill="#F8FAFC" stroke="#B8C4D4"/>
+    <rect x="564" y="0" width="172" height="24" fill="#0F766E"/>
+    <text x="574" y="16" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">04. RELEASE COA</text>
+    <text x="574" y="46" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Finished Lot Assay</text>
+    <text x="574" y="66" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• HPLC Assay NLT 90.0%</text>
+    <text x="574" y="83" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• Bacteria &lt;100 cfu/ml</text>
+    <text x="574" y="100" fill="#475569" font-family="IBM Plex Sans, sans-serif" font-size="10">• 4 Pathogens Negative</text>
+    <text x="574" y="128" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.5">APQA CFS Export Ready</text>
+
+    <rect x="752" y="0" width="172" height="146" fill="#F0FDFA" stroke="#0F766E"/>
+    <rect x="752" y="0" width="172" height="24" fill="#1E4D3B"/>
+    <text x="762" y="16" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">05. CAPA &amp; QRA</text>
+    <text x="762" y="46" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="700">Continuous QA Governance</text>
+    <text x="762" y="66" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10">• Corrective/Preventive CAPA</text>
+    <text x="762" y="83" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10">• Quality Risk Analysis (QRA)</text>
+    <text x="762" y="100" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10">• Retention Archive &amp; Audit</text>
+    <text x="762" y="128" fill="#1E4D3B" font-family="IBM Plex Mono, monospace" font-size="9.5">36-Mo Stability Tracking</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" fill="none">
+  <rect width="680" height="380" fill="#F8FAFC"/>
+  <rect x="2" y="2" width="676" height="376" stroke="#B8C4D4" stroke-width="2"/>
+  <rect x="0" y="0" width="680" height="54" fill="#0B1F3A"/>
+  <rect x="0" y="54" width="680" height="7" fill="#0B1F3A"/>
+  <text x="24" y="34" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="13.5" font-weight="700">SISTAR BIO HEALTH &amp; DFU // MEDICAL DEVICE</text>
+  <text x="24" y="102" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="24" font-weight="700">SafeCell Biopsy Specimen Containers</text>
+  <text x="24" y="132" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="700">Zero-Leak Pre-Filled Histopathology Medical Devices</text>
+  <rect x="195" y="205" width="118" height="122" rx="12" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2.5"/><rect x="201" y="258" width="106" height="63" fill="#CCFBF1"/><rect x="187" y="182" width="134" height="28" rx="6" fill="#0F766E"/><rect x="365" y="195" width="130" height="132" rx="12" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2.5"/><rect x="371" y="250" width="118" height="71" fill="#CCFBF1"/><rect x="357" y="170" width="146" height="30" rx="6" fill="#0B1F3A"/><text x="254" y="246" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="13" font-weight="700">SafeCell 40ml</text><text x="430" y="240" text-anchor="middle" fill="#0B1F3A" font-family="sans-serif" font-size="13" font-weight="700">SafeCell 60ml</text>
+  <text x="24" y="358" fill="#64748B" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600">IVD Class A/B/C/D Hospital Consumables  |  H. pylori Urease &amp; Lab Supplies</text>
+</svg>
