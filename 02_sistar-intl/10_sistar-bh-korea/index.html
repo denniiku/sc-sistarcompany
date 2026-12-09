@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="sc-solid-html">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  
-  <title>SISTAR BH Korea (SISTAR Bio Health Korea) | 25-Yr IVD, Medical Device & KVGMP Manufacturer | *SC (SISTAR Company)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>SISTAR Bio Health Korea (SISTAR BH Korea) | *SC (SISTAR Company)</title>
   <script>
     (function() {
       var p = location.pathname.replace(/\\/g, "/");
@@ -16,16 +16,99 @@
         var i = p.toLowerCase().indexOf("/sc_web/");
         base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "./common_assets/";
       }
-      document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.4\">");
-      document.write("<script src=\"" + base + "nav_new.js?v=2.4\" defer><\/script><script src=\"" + base + "sc_translator.js?v=5.0\" defer><\/script>");
+      document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.7\">");
+      document.write("<script src=\"" + base + "nav_new.js?v=2.7\" defer><\/script><script src=\"" + base + "sc_translator.js?v=5.0\" defer><\/script>");
     })();
   </script>
   <style>
-    /* Original Page Typography, Background & Component Styles */
-    /* Imported from assets/style.css */
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;
 
-:root {
+    /* html 과 body 양쪽 모두 파스텔 그라데이션 투과 100% 차단 (#sc-left-nav 는 그대로 유지) */
+    html.sc-solid-html,
+    body.sc-medix-bg {
+      background: #f8fafc !important;
+      background-color: #f8fafc !important;
+      background-image: none !important;
+    }
+    body.sc-medix-bg::before,
+    body.sc-medix-bg::after {
+      background-image: none !important;
+      display: none !important;
+    }
+
+    .sc-intl-shell-top {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: min(1380px, 95%);
+      margin: 0 auto;
+      padding: 28px clamp(20px, 4vw, 56px) 0;
+    }
+    .sc-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 16px;
+      margin-bottom: 12px;
+      border-bottom: 1.5px solid rgba(15, 23, 42, 0.14);
+    }
+    .sc-route {
+      font-family: 'Space Grotesk', sans-serif !important;
+      font-size: 0.9rem !important;
+      font-weight: 600 !important;
+      color: #475569 !important;
+      margin: 0 !important;
+      letter-spacing: 0.03em;
+      text-transform: lowercase;
+    }
+    .sc-action-btns {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .sc-btn-pdf {
+      font-family: 'Space Grotesk', sans-serif !important;
+      font-size: 0.84rem !important;
+      font-weight: 600 !important;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1.5px solid #0f172a;
+      background: #ffffff;
+      color: #0f172a !important;
+      cursor: pointer;
+      text-decoration: none !important;
+      transition: all 0.15s ease;
+    }
+    .sc-btn-pdf:hover {
+      background: #f1f5f9;
+      transform: translateY(-1px);
+    }
+    .sc-intl-shell-footer {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: min(1380px, 95%);
+      margin: 48px auto 0;
+      padding: 22px clamp(20px, 4vw, 56px) 56px;
+      border-top: 1px solid rgba(15, 23, 42, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.85rem;
+      color: #475569;
+    }
+    .sc-intl-shell-footer a {
+      color: #0f5132;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .sc-imported-stage {
+      
   --navy-primary: #0B1F3A;
   --navy-deep: #071529;
   --navy-ink: #162B49;
@@ -39,15 +122,78 @@
   --text-primary: #0F172A;
   --text-secondary: #334155;
   --text-muted: #64748B;
+
+      
+  --amber-ayurveda: #8C5A1B;
+  --amber-light: #FDF8F0;
+  --forest-phyto: #1E4D3B;
+
+      box-sizing: border-box;
+      width: 100%;
+      padding-top: 0 !important;
+      margin-top: 0 !important;
+    }
+    @scope (.sc-imported-stage) {
+      :where(:scope *) { box-sizing: border-box; }
+      :where(:scope a) { color: inherit; text-decoration: none; }
+      :where(:scope img, :scope svg) { max-width: 100%; }
+      .slide-stage-bg { background: #CBD5E1; padding: 22px 12px 68px; min-height: calc(100vh - 110px); }
+.deck-slide {
+  width: 100%; max-width: 1220px; min-height: 686px; margin: 0 auto 28px;
+  background: #FFFFFF; border: 1px solid #94A3B8;
+  box-shadow: 0 18px 42px rgba(11, 31, 58, 0.20);
+  display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
 }
+.slide-hdr {
+  background: #0B1F3A; color: #FFFFFF; padding: 12px 26px;
+  border-bottom: 4px solid var(--deck-accent, #0F766E);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.slide-body { flex: 1; padding: 16px 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+.slide-ftr {
+  background: #071529; color: #CBD5E1; padding: 7px 26px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+}
+.deck-pill {
+  padding: 6px 12px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 600;
+  color: #CBD5E1; background: #0F2747; border: 1px solid #1E3A5F;
+  text-decoration: none; white-space: nowrap; transition: all 0.15s;
+}
+.deck-pill:hover { color: #FFFFFF; border-color: #14B8A6; }
+.deck-pill.active { background: #0F766E; color: #FFFFFF; border-color: #2DD4BF; font-weight: 700; }
+
+body.present-mode #site-header-slot, body.present-mode #site-footer-slot, body.present-mode .floating-sample-dock { display: none !important; }
+body.present-mode { padding-top: 0 !important; background: #071529 !important; }
+body.present-mode #brochureSubBar { position: relative !important; top: 0 !important; left: 0; right: 0; z-index: 3000; }
+body.present-mode .slide-stage-bg { background: #071529; padding: 62px 16px 20px; min-height: 100vh; display: flex; align-items: center; }
+body.present-mode .deck-slide { display: none; margin: 0 auto; }
+body.present-mode .deck-slide.active-slide { display: flex; }
+
+@media (max-width: 1024px) { .deck-slide { min-height: auto; } }
+@page { size: 13.333in 7.5in; margin: 0; }
+@media print {
+  :scope { background: #FFFFFF !important; padding-top: 0 !important; margin: 0 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  #site-header-slot, #site-footer-slot, #brochureSubBar, .no-print, .floating-sample-dock { display: none !important; }
+  .slide-stage-bg { background: #FFFFFF !important; padding: 0 !important; min-height: 0 !important; }
+  .deck-slide {
+    display: flex !important; width: 13.333in !important; height: 7.5in !important; min-height: 7.5in !important;
+    max-width: none !important; margin: 0 !important; border: none !important; box-shadow: none !important;
+    page-break-after: always; break-after: page;
+  }
+  .deck-slide:last-child { page-break-after: auto; break-after: auto; }
+}
+500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+
+
 
 * { box-sizing: border-box; }
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 132px;
 }
-body {
-  
+:scope {
+  margin: 0;
   padding-top: 112px; /* Dynamically calibrated by ResizeObserver in layout.js */
   overflow-x: hidden;
   font-family: 'IBM Plex Sans', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans JP', -apple-system, sans-serif;
@@ -76,7 +222,7 @@ main { overflow-x: hidden; }
 
 /* PERMANENTLY FIXED 2-Tier Top Navigation Bar */
 #site-header-slot {
-  position: fixed;
+  position: relative;
   top: 0;
   left: 0;
   right: 0;
@@ -282,7 +428,7 @@ main { overflow-x: hidden; }
 
 @media print {
   #site-header-slot, .site-header, .no-print { display: none !important; }
-  body { padding-top: 0 !important; }
+  :scope { padding-top: 0 !important; }
 }
 /* Crisp Optical Bottle Presentation + Soft Studio Shadow Effect */
 .bottle-shadow-stage {
@@ -314,11 +460,7 @@ main { overflow-x: hidden; }
   box-shadow: 0 6px 16px rgba(11, 31, 58, 0.07);
 }
 /* Stage 1: Research & Ayurvedic Therapy Institutional Accents */
-:root {
-  --amber-ayurveda: #8C5A1B;
-  --amber-light: #FDF8F0;
-  --forest-phyto: #1E4D3B;
-}
+
 .badge-phyto {
   display: inline-block;
   padding: 3px 9px;
@@ -351,12 +493,12 @@ iframe.goog-te-banner-frame,
   visibility: hidden !important;
   height: 0 !important;
 }
-body { top: 0px !important; position: static !important; }
+:scope { top: 0px !important; position: static !important; }
 .goog-text-highlight { background: transparent !important; box-shadow: none !important; }
 
 /* Floating Executive Sample Box & PDF Brochure Quick Dock */
 .floating-sample-dock {
-  position: fixed;
+  position: relative;
   right: 16px;
   bottom: 16px;
   z-index: 950;
@@ -377,92 +519,54 @@ body { top: 0px !important; position: static !important; }
     justify-content: space-between;
   }
 }
+/* Top Utility Bar — Integrated Brochure 4-Menu Click & Hover Dropdown */
+.utility-bar { position: relative; z-index: 1200; }
+.top-brochure-wrap { position: relative; display: inline-block; }
+.top-brochure-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 600;
+  color: #CCFBF1; background: rgba(15, 118, 110, 0.28);
+  border: 1px solid #14B8A6; border-radius: 2px;
+  padding: 3px 10px; cursor: pointer; white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+.top-brochure-btn:hover, .top-brochure-wrap.open .top-brochure-btn {
+  background: #0F766E; color: #FFFFFF;
+}
+.top-brochure-menu {
+  position: absolute; top: calc(100% + 7px); right: 0;
+  min-width: 285px; background: #FFFFFF;
+  border: 1px solid #94A3B8; border-top: 3px solid #0F766E;
+  box-shadow: 0 16px 36px rgba(7, 21, 41, 0.28);
+  display: none; z-index: 2500; text-align: left;
+}
+.top-brochure-wrap.open .top-brochure-menu { display: block; }
+.top-brochure-item {
+  display: block; padding: 10px 14px; text-decoration: none;
+  border-bottom: 1px solid #EEF2F6; transition: background-color 0.12s;
+}
+.top-brochure-item:last-child { border-bottom: none; }
+.top-brochure-item:hover { background: #F0FDFA; }
+.top-brochure-kicker {
+  display: block; font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 2px;
+}
+.top-brochure-title {
+  display: block; font-size: 13px; font-weight: 700; color: #0B1F3A;
+}
+      :scope {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+      }
+    }
 
-
-    /* *SC Standard Top Header & Footer Frame Integration (Zero interference with #sc-left-nav) */
-    .sc-intl-shell-top {
-      box-sizing: border-box;
-      width: 100%;
-      max-width: min(1380px, 95%);
-      margin: 0 auto;
-      padding: 28px clamp(20px, 4vw, 56px) 0;
-    }
-    .sc-top-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-      padding-bottom: 16px;
-      margin-bottom: 12px;
-      border-bottom: 1.5px solid rgba(128, 128, 128, 0.25);
-    }
-    .sc-route {
-      font-family: 'Space Grotesk', sans-serif !important;
-      font-size: 0.9rem !important;
-      font-weight: 600 !important;
-      opacity: 0.82;
-      margin: 0 !important;
-      letter-spacing: 0.03em;
-      text-transform: lowercase;
-    }
-    .sc-action-btns {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .sc-btn-pdf {
-      font-family: 'Space Grotesk', sans-serif !important;
-      font-size: 0.84rem !important;
-      font-weight: 600 !important;
-      padding: 8px 16px;
-      border-radius: 8px;
-      border: 1.5px solid currentColor;
-      background: transparent;
-      color: inherit;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.15s ease;
-    }
-    .sc-btn-pdf:hover {
-      opacity: 0.8;
-      transform: translateY(-1px);
-    }
-    .sc-imported-stage {
-      box-sizing: border-box;
-      width: 100%;
-    }
-    .sc-intl-shell-footer {
-      box-sizing: border-box;
-      width: 100%;
-      max-width: min(1380px, 95%);
-      margin: 48px auto 0;
-      padding: 22px clamp(20px, 4vw, 56px) 56px;
-      border-top: 1px solid rgba(128, 128, 128, 0.22);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.85rem;
-      opacity: 0.78;
-    }
-    .sc-intl-shell-footer a {
-      color: inherit;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .sc-intl-shell-footer a:hover {
-      text-decoration: underline;
-    }
     @media print {
       #sc-left-nav, .sc-action-btns, .sc-nav-toggle, .sc-top-bar { display: none !important; }
       body.sc-nav-open, body.sc-nav-folded, body { padding-left: 0 !important; }
     }
   </style>
 </head>
-<body class="sc-nav-open bg-white">
+<body class="sc-nav-open sc-medix-bg">
   <div class="sc-intl-shell-top">
     <div class="sc-top-bar">
       <p class="sc-route">sistar company - sistar intl - sistar bh korea</p>
@@ -473,19 +577,14 @@ body { top: 0px !important; position: static !important; }
     </div>
   </div>
 
-  <div class="sc-imported-stage">
+  <main class="sc-imported-stage">
 
   <div id="site-header-slot"></div>
 
   <main>
     <!-- ================= HERO: SISTAR BIO HEALTH KOREA ================= -->
     <section class="bg-[#0B1F3A] text-white py-14 sm:py-20 border-b border-slate-800">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-7 space-y-5">
-            <div class="font-mono-tech text-xs text-teal-300">
-              <a href="./index.html" class="text-slate-400 hover:text-white no-underline">HOME</a> / <a href="./company.html" class="text-slate-400 hover:text-white no-underline">COMPANY</a> / MANUFACTURER: SISTAR BH KOREA
-            </div>
+      
             <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#0F2747] border border-teal-500 font-mono-tech text-[11px] text-teal-300 font-semibold">
               SISTAR BH KOREA = SISTAR BIO HEALTH KOREA • 25+ YEARS IVD &amp; MEDICAL DEVICE MANUFACTURING
             </div>
@@ -508,8 +607,8 @@ body { top: 0px !important; position: static !important; }
             <div class="border border-slate-700 bg-slate-900 p-2.5">
               <div class="grid grid-cols-2 gap-2">
                 <img src="./storage/corporate/hq-building-main.jpg?v=15" alt="SISTAR Bio Health Korea Headquarters" class="w-full h-40 object-cover">
-                <img src="./storage/manufacturer/kr-ivd-cleanroom.jpg?v=15" alt="SISTAR Bio Health Korea IVD & Medical Device Cleanroom" class="w-full h-40 object-cover">
-                <img src="./storage/manufacturer/vn-shtp-cleanroom.jpg?v=15" alt="DFU Vietnam Saigon Hi-Tech Park Class 10,000 Cleanroom" class="w-full h-36 object-cover">
+                <img src="./storage/manufacturer/kr-ivd-cleanroom.jpg?v=21" alt="SISTAR Bio Health Korea IVD & Medical Device Cleanroom" class="w-full h-40 object-cover">
+                <img src="./storage/manufacturer/vn-shtp-cleanroom.jpg?v=21" alt="DFU Vietnam Saigon Hi-Tech Park Class 10,000 Cleanroom" class="w-full h-36 object-cover">
                 <img src="./storage/manufacturer/kr-medical-device-line.jpg?v=15" alt="Automated Medical Device Production Line" class="w-full h-36 object-cover">
               </div>
               <div class="pt-2.5 px-1 flex items-center justify-between font-mono-tech text-[10.5px] text-teal-300">
@@ -570,7 +669,7 @@ body { top: 0px !important; position: static !important; }
             <div>
               <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#0F766E]">DIV 01 • VET RAPID POCT</div>
               <div class="p-3 h-44 flex items-center justify-center bg-white border-b border-slate-100">
-                <img src="./storage/manufacturer/prod-vet-poct-kit.png?v=15" alt="Veterinary Rapid POCT Diagnostic Kits" class="max-h-40 w-auto object-contain">
+                <img src="./storage/manufacturer/prod-vet-poct-kit.svg?v=21" alt="Veterinary Rapid POCT Diagnostic Kits" class="max-h-40 w-auto object-contain">
               </div>
               <div class="p-4 space-y-1.5">
                 <h3 class="text-sm font-bold text-[#0B1F3A] m-0">19 Vet &amp; Livestock POCT Kits</h3>
@@ -584,7 +683,7 @@ body { top: 0px !important; position: static !important; }
             <div>
               <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#0284C7]">DIV 02 • FIA ANALYZERS</div>
               <div class="p-3 h-44 flex items-center justify-center bg-white border-b border-slate-100">
-                <img src="./storage/manufacturer/prod-fia-analyzer.png?v=15" alt="OPTIBIO Fluorescence Immunoassay Analyzer" class="max-h-40 w-auto object-contain">
+                <img src="./storage/manufacturer/prod-fia-analyzer.svg?v=21" alt="OPTIBIO Fluorescence Immunoassay Analyzer" class="max-h-40 w-auto object-contain">
               </div>
               <div class="p-4 space-y-1.5">
                 <h3 class="text-sm font-bold text-[#0B1F3A] m-0">Fluorescence Readers</h3>
@@ -598,7 +697,7 @@ body { top: 0px !important; position: static !important; }
             <div>
               <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#1D4ED8]">DIV 03 • ELISA &amp; PCR</div>
               <div class="p-3 h-44 flex items-center justify-center bg-white border-b border-slate-100">
-                <img src="./storage/manufacturer/prod-elisa-pcr-kit.png?v=15" alt="ELISA & Real-Time PCR Kits" class="max-h-40 w-auto object-contain">
+                <img src="./storage/manufacturer/prod-elisa-pcr-kit.svg?v=21" alt="ELISA & Real-Time PCR Kits" class="max-h-40 w-auto object-contain">
               </div>
               <div class="p-4 space-y-1.5">
                 <h3 class="text-sm font-bold text-[#0B1F3A] m-0">ELISA &amp; Real-Time PCR</h3>
@@ -612,7 +711,7 @@ body { top: 0px !important; position: static !important; }
             <div>
               <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#0B1F3A]">DIV 04 • MEDICAL DEVICES</div>
               <div class="p-3 h-44 flex items-center justify-center bg-white border-b border-slate-100">
-                <img src="./storage/manufacturer/prod-safecell-device.png?v=15" alt="SafeCell Pathology Biopsy Medical Devices" class="max-h-40 w-auto object-contain">
+                <img src="./storage/manufacturer/prod-safecell-device.svg?v=21" alt="SafeCell Pathology Biopsy Medical Devices" class="max-h-40 w-auto object-contain">
               </div>
               <div class="p-4 space-y-1.5">
                 <h3 class="text-sm font-bold text-[#0B1F3A] m-0">Medical Devices &amp; SafeCell™</h3>
@@ -626,7 +725,7 @@ body { top: 0px !important; position: static !important; }
             <div>
               <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#1E4D3B]">DIV 05 • FOOD &amp; FEED SAFETY</div>
               <div class="p-3 h-44 flex items-center justify-center bg-white border-b border-slate-100">
-                <img src="./storage/manufacturer/prod-food-safety-kit.png?v=15" alt="USDA FGIS & AOAC Food Safety Kits" class="max-h-40 w-auto object-contain">
+                <img src="./storage/manufacturer/prod-food-safety-kit.svg?v=21" alt="USDA FGIS & AOAC Food Safety Kits" class="max-h-40 w-auto object-contain">
               </div>
               <div class="p-4 space-y-1.5">
                 <h3 class="text-sm font-bold text-[#0B1F3A] m-0">USDA &amp; AOAC Safety Kits</h3>
@@ -670,7 +769,7 @@ body { top: 0px !important; position: static !important; }
               </div>
             </div>
             <div class="bg-white border border-[#DCE2EA] p-2.5 facility-photo-card">
-              <img src="./storage/manufacturer/kr-ivd-cleanroom.jpg?v=15" alt="IVD Membrane Coating & Controlled Humidity Cleanroom" class="w-full h-44 object-cover">
+              <img src="./storage/manufacturer/kr-ivd-cleanroom.jpg?v=21" alt="IVD Membrane Coating & Controlled Humidity Cleanroom" class="w-full h-44 object-cover">
               <div class="pt-3 px-1">
                 <div class="font-mono-tech text-[10px] font-bold text-[#0F766E]">KR-PLANT 02 • LOW-RH CLEANROOM</div>
                 <h3 class="text-sm font-bold text-[#0B1F3A] mt-0.5 mb-1">IVD Conjugation &amp; Coating</h3>
@@ -762,7 +861,7 @@ body { top: 0px !important; position: static !important; }
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div class="border border-[#DCE2EA] bg-[#F8FAFC] p-2.5 facility-photo-card flex flex-col justify-between">
-              <img src="./storage/manufacturer/vn-shtp-cleanroom.jpg?v=15" alt="DFU Class 10,000 Cleanroom Saigon Hi-Tech Park" class="w-full h-48 object-cover">
+              <img src="./storage/manufacturer/vn-shtp-cleanroom.jpg?v=21" alt="DFU Class 10,000 Cleanroom Saigon Hi-Tech Park" class="w-full h-48 object-cover">
               <div class="pt-3 px-1">
                 <div class="font-mono-tech text-[10px] font-bold text-[#0284C7]">SHTP PLANT • 1,300 m²</div>
                 <h3 class="text-sm font-bold text-[#0B1F3A] mt-0.5 mb-1">Class 10,000 Cleanroom</h3>
@@ -966,25 +1065,27 @@ body { top: 0px !important; position: static !important; }
             <a href="./contact.html?sku=SISTAR%20Bio%20Health%20Korea%20%E2%80%94%20Vet%20Diagnostics%20%2B%20MedIX%20ODM#preorder" class="btn-primary-clinical !bg-[#0F766E] !border-[#0F766E] text-center">
               Inquire Manufacturer OEM / ODM -&gt;
             </a>
-            <a href="./brochure.html" class="btn-outline-clinical text-center !text-xs">
+            <a href="https://sistar-medix.sistarcompany.com/brochure.html" target="_blank" rel="noopener noreferrer" class="btn-outline-clinical text-center !text-xs">
               Download 14-Page Group Brochure (PDF)
             </a>
           </div>
         </div>
       </div>
     </section>
+  
   </main>
-
-  <div id="site-footer-slot"></div>
-  <script src="./assets/i18n.js?v=16"></script>
-  <script src="./assets/products.js?v=16"></script>
-  <script src="./assets/layout.js?v=16"></script>
-
-  </div>
 
   <footer class="sc-intl-shell-footer">
     <span>*SC (SISTAR Company) &bull; Global Operating Entity Network</span>
     <a href="https://sistarcompany.com">sistarcompany.com</a>
   </footer>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
 </body>
 </html>
