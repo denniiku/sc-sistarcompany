@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 350" fill="none">
+  <rect width="1080" height="350" fill="#F8FAFC"/>
+  <rect x="1" y="1" width="1078" height="348" stroke="#B8C4D4" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1080" height="38" fill="#0B1F3A"/>
+  <text x="20" y="24" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">ARCHITECTURAL DIAGRAM // PT. SISTAR INDONESIA [SC.ID] — 9 DIVISIONS &amp; 6 UNIFIED MARKETPLACES ON 1 AI/LOGISTICS BACKBONE</text>
+
+  <!-- Pillar 1: Biopharma & One Health -->
+  <g transform="translate(20, 54)">
+    <rect width="332" height="192" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
+    <rect width="332" height="28" fill="#0F766E"/>
+    <text x="12" y="18" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">CLUSTER 01 // BIOPHARMA &amp; ONE HEALTH</text>
+    <text x="14" y="50" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">Sistar Biopharm • Sispharm.id • MedIX</text>
+    <text x="14" y="74" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Companion Animal Dermatology, Otic &amp; VetRx</text>
+    <text x="14" y="94" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Vaccines &amp; 19 DFU Rapid POCT Diagnostics</text>
+    <text x="14" y="114" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Poultry, Cattle &amp; Aquaculture Biosecurity</text>
+    <text x="14" y="134" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Kementan PKH (DEPTAN RI) &amp; BPOM CDOB</text>
+    <rect x="14" y="148" width="304" height="30" fill="#F0FDFA" stroke="#99F6E4"/>
+    <text x="22" y="167" fill="#0F766E" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">Protected 45%–65% Clinic &amp; Vet Dealer GM</text>
+  </g>
+
+  <!-- Pillar 2: Pet Ecosystem, SaaS & Education -->
+  <g transform="translate(374, 54)">
+    <rect width="332" height="192" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8"/>
+    <rect width="332" height="28" fill="#0284C7"/>
+    <text x="12" y="18" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">CLUSTER 02 // PET ECOSYSTEM &amp; VET SaaS</text>
+    <text x="14" y="50" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">Petcentric • Iruka • Sistar Pet World</text>
+    <text x="14" y="74" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Petcentric, Petcentric Pro (Vet EMR) &amp; FarmCentric</text>
+    <text x="14" y="94" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Iruka Grooming School &amp; IPSA (ipsa.id) Cert</text>
+    <text x="14" y="114" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Iskhan.id Nutrition &amp; PetTravelIndonesia.com</text>
+    <text x="14" y="134" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Sistar Fair Nationwide Vet &amp; Breeder Expos</text>
+    <rect x="14" y="148" width="304" height="30" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="22" y="167" fill="#0284C7" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">Rp 1,320 (~$0.08) Localized Micro-Sachet Access</text>
+  </g>
+
+  <!-- Pillar 3: Digital Commerce, Live Media & Cold 3PL -->
+  <g transform="translate(728, 54)">
+    <rect width="332" height="192" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+    <rect width="332" height="28" fill="#B45309"/>
+    <text x="12" y="18" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">CLUSTER 03 // DIGITAL, MEDIA &amp; COLD 3PL</text>
+    <text x="14" y="50" fill="#0B1F3A" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="700">BiOnDi • SisCart • Studio Butter • S-Quick</text>
+    <text x="14" y="74" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• BiOnDi IT Sourcing, App Trading &amp; Platforms</text>
+    <text x="14" y="94" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Studio Butter Video &amp; mall.sisTV Live Commerce</text>
+    <text x="14" y="114" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• S-Quick Same-Day GPS Temperature Fleet</text>
+    <text x="14" y="134" fill="#334155" font-family="IBM Plex Sans, sans-serif" font-size="10.8">• Tokopedia / Shopee / Lazada Tier-2/3 Reach</text>
+    <rect x="14" y="148" width="304" height="30" fill="#FDF8F0" stroke="#FDE68A"/>
+    <text x="22" y="167" fill="#B45309" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">Powered by Scarlet.ai, Qubit ERP &amp; 70/30 QRIS</text>
+  </g>
+
+  <!-- Unified Bottom 6-Marketplace & Logistics Backbone Bar -->
+  <g transform="translate(20, 260)">
+    <rect width="1040" height="72" fill="#0B1F3A" stroke="#0F766E" stroke-width="1.5"/>
+    <text x="18" y="24" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">SHARED DIGITAL &amp; COLD-CHAIN BACKBONE // 6 SPECIALIZED MARKETPLACES + *SC QUBIT 4-STEP LOOP (SIGNAL -&gt; CONTEXT -&gt; EXECUTION -&gt; RETURN)</text>
+    <rect x="18" y="36" width="156" height="24" fill="#0F2747" stroke="#14B8A6"/><text x="96" y="52" text-anchor="middle" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">1. sisPet.id</text>
+    <rect x="186" y="36" width="172" height="24" fill="#0F2747" stroke="#14B8A6"/><text x="272" y="52" text-anchor="middle" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">2. sistarpetworld.id</text>
+    <rect x="370" y="36" width="156" height="24" fill="#0F2747" stroke="#38BDF8"/><text x="448" y="52" text-anchor="middle" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">3. Sispharm.id</text>
+    <rect x="538" y="36" width="156" height="24" fill="#0F2747" stroke="#38BDF8"/><text x="616" y="52" text-anchor="middle" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">4. sisMii.id / sisMall</text>
+    <rect x="706" y="36" width="156" height="24" fill="#0F2747" stroke="#F59E0B"/><text x="784" y="52" text-anchor="middle" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">5. sisMarket.id (B2B)</text>
+    <rect x="874" y="36" width="148" height="24" fill="#0F2747" stroke="#F59E0B"/><text x="948" y="52" text-anchor="middle" fill="#FFF" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="700">6. ebizmarket.com</text>
+  </g>
+</svg>

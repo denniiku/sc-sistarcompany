@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 330" fill="none">
+  <rect width="1040" height="330" fill="#0B1F3A"/>
+  <rect x="1" y="1" width="1038" height="328" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1040" height="38" fill="#071529"/>
+  <text x="20" y="24" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="700">SISTAR BIO HEALTH KOREA // DUAL-SHORE GMP MANUFACTURING &amp; 8-NODE INTERNATIONAL SUBSIDIARY MESH</text>
+
+  <!-- Node 1: KOREA MOTHER FACTORY & R&D -->
+  <g transform="translate(20, 56)">
+    <rect width="312" height="252" fill="#0F2747" stroke="#14B8A6" stroke-width="2"/>
+    <rect width="312" height="28" fill="#0F766E"/>
+    <text x="12" y="18" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">01 // KOREA MOTHER PLANT &amp; R&amp;D [SCK]</text>
+    <text x="12" y="52" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="700">SISTAR Bio Health Korea HQ</text>
+    <text x="12" y="74" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="10">25+ Yrs IVD, Medical Device &amp; Bio-Health</text>
+    <text x="12" y="100" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• Core IP, Antigen/Antibody &amp; FIA Optics R&amp;D</text>
+    <text x="12" y="120" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• KVGMP / CGMP Vet Dermatology &amp; Pharma</text>
+    <text x="12" y="140" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• High-Purity Master Concentrates &amp; Bulk</text>
+    <text x="12" y="160" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• USDA/FGIS &amp; AOAC Food Safety Assays</text>
+    <rect x="12" y="184" width="288" height="52" fill="#071529" stroke="#1E3A5F"/>
+    <text x="22" y="205" fill="#5EEAD4" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">EXPORT ADVANTAGE:</text>
+    <text x="22" y="223" fill="#94A3B8" font-family="IBM Plex Mono, monospace" font-size="9.5">KORUS FTA (US) • APQA CFS • K-SURE 90d</text>
+  </g>
+
+  <!-- Node 2: VIETNAM SHTP FACTORY (DFU) -->
+  <g transform="translate(364, 56)">
+    <rect width="312" height="252" fill="#0F2747" stroke="#38BDF8" stroke-width="1.8"/>
+    <rect width="312" height="28" fill="#0284C7"/>
+    <text x="12" y="18" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">02 // VIETNAM HI-TECH FACTORY [DFU]</text>
+    <text x="12" y="52" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="700">Diagnosis F (Saigon Hi-Tech Park)</text>
+    <text x="12" y="74" fill="#7DD3FC" font-family="IBM Plex Mono, monospace" font-size="10">1,300 m² • Class 10,000 Cleanroom (HCMC)</text>
+    <text x="12" y="100" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• Korean Tech-Transfer IVD Mass Production</text>
+    <text x="12" y="120" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• TUV Rheinland ISO 13485 • 9001 • 17025</text>
+    <text x="12" y="140" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• 19 Canine/Feline &amp; ASFV Rapid POCT Kits</text>
+    <text x="12" y="160" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• SafeCell Biopsy Medical Devices &amp; OEM</text>
+    <rect x="12" y="184" width="288" height="52" fill="#071529" stroke="#1E3A5F"/>
+    <text x="22" y="205" fill="#7DD3FC" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">DUAL-SHORE RESILIENCE:</text>
+    <text x="22" y="223" fill="#94A3B8" font-family="IBM Plex Mono, monospace" font-size="9.5">China+1 Cost Efficiency • MEDICA Exhibitor</text>
+  </g>
+
+  <!-- Node 3: DIRECT INTERNATIONAL BRANCHES -->
+  <g transform="translate(708, 56)">
+    <rect width="312" height="252" fill="#0F2747" stroke="#F59E0B" stroke-width="1.8"/>
+    <rect width="312" height="28" fill="#B45309"/>
+    <text x="12" y="18" fill="#FFFFFF" font-family="IBM Plex Mono, monospace" font-size="10.5" font-weight="700">03 // DIRECT GLOBAL SUBSIDIARIES</text>
+    <text x="12" y="52" fill="#FFFFFF" font-family="IBM Plex Sans, sans-serif" font-size="13.5" font-weight="700">Onshore Operating Corporations</text>
+    <text x="12" y="74" fill="#FDE68A" font-family="IBM Plex Mono, monospace" font-size="10">8 Entangled Global Bases (*SC Int'l)</text>
+    <text x="12" y="100" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• PT. SISTAR Indonesia (13+ Yrs, 5 Cold Hubs)</text>
+    <text x="12" y="120" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• SISTAR Vietnam (15+ Yrs, HCMC &amp; Hanoi)</text>
+    <text x="12" y="140" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• SC USA • SC Japan • SC China • SC Singapore</text>
+    <text x="12" y="160" fill="#CBD5E1" font-family="IBM Plex Sans, sans-serif" font-size="10.5">• SC India (Standardized Ayurvedic Sourcing)</text>
+    <rect x="12" y="184" width="288" height="52" fill="#071529" stroke="#1E3A5F"/>
+    <text x="22" y="205" fill="#FDE68A" font-family="IBM Plex Mono, monospace" font-size="9.8" font-weight="700">TURNKEY MARKET ACCESS:</text>
+    <text x="22" y="223" fill="#94A3B8" font-family="IBM Plex Mono, monospace" font-size="9.5">98% In-Stock • Cold-Chain • Local Licensing</text>
+  </g>
+
+  <!-- Connecting Arrows -->
+  <path d="M334 180 L362 180" stroke="#5EEAD4" stroke-width="3"/>
+  <path d="M678 180 L706 180" stroke="#7DD3FC" stroke-width="3"/>
+</svg>
