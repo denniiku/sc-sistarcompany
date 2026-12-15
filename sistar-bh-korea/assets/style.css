@@ -387,3 +387,85 @@ body { top: 0px !important; position: static !important; }
 .top-brochure-title {
   display: block; font-size: 13px; font-weight: 700; color: #0B1F3A;
 }
+
+/* SISTAR BH Korea Swiss Clinical Grid & Diagnostic Spec Helpers */
+.font-mono-tech { font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.02em; }
+.hairline-b { border-bottom: 1px solid #CFD8E3; }
+.section-kicker-sbh {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #0284C7;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.btn-sbh-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10.5px 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #FFFFFF !important;
+  background: #0284C7;
+  border: 1px solid #0284C7;
+  border-radius: 0px;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.btn-sbh-primary:hover { background: #0369A1; border-color: #0369A1; transform: translateY(-1px); }
+.btn-sbh-teal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10.5px 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #FFFFFF !important;
+  background: #0F766E;
+  border: 1px solid #0F766E;
+  border-radius: 0px;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.btn-sbh-teal:hover { background: #115E59; transform: translateY(-1px); }
+.btn-sbh-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10.5px 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #E0F2FE !important;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid #38BDF8;
+  border-radius: 0px;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.btn-sbh-outline:hover { background: rgba(56, 189, 248, 0.15); color: #FFFFFF !important; }
+.sbh-spec-table { width: 100%; border-collapse: collapse; text-align: left; background: #FFFFFF; }
+.sbh-spec-table th {
+  background: #EFF6FF;
+  color: #07263D;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11.3px;
+  font-weight: 700;
+  padding: 11px 15px;
+  border-bottom: 2px solid #BFDBFE;
+  border-right: 1px solid #DCE4EE;
+}
+.sbh-spec-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #E2E8F0;
+  border-right: 1px solid #E2E8F0;
+  color: #334155;
+  line-height: 1.55;
+  vertical-align: top;
+}
+.sbh-spec-table tr:nth-child(even) td { background: #F8FAFC; }

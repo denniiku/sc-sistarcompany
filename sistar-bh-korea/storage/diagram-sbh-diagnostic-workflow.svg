@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310">
+  <rect width="1200" height="310" fill="#07263D"/>
+  <text x="34" y="34" fill="#7DD3FC" font-family="monospace" font-size="12" font-weight="bold">SISTAR BH KOREA DIAGNOSTIC CONTINUUM // POINT-OF-CARE RAPID SCREENING TO QUANTITATIVE FIA &amp; MOLECULAR qPCR</text>
+  <line x1="34" y1="46" x2="1166" y2="46" stroke="#1E496B" stroke-width="1"/>
+
+  <rect x="34" y="68" width="256" height="212" fill="#0B3352" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="52" y="96" fill="#7DD3FC" font-family="monospace" font-size="11" font-weight="bold">TIER 01 // IN-CLINIC RAPID POCT</text>
+  <text x="52" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">EASY TEST™ Lateral Flow</text>
+  <text x="52" y="145" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• 19 Canine, Feline &amp; Swine Panels</text>
+  <text x="52" y="167" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Whole Blood / Serum / Swab</text>
+  <text x="52" y="189" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• 2°C–30°C Room-Temp Storage</text>
+  <rect x="52" y="210" width="220" height="50" fill="#07263D" stroke="#22D3EE"/>
+  <text x="64" y="232" fill="#67E8F9" font-family="monospace" font-size="11" font-weight="bold">10 – 15 MIN READOUT</text>
+  <text x="64" y="249" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">Zero Instrument Needed</text>
+
+  <line x1="290" y1="174" x2="332" y2="174" stroke="#38BDF8" stroke-width="2.5"/>
+  <polygon points="332,167 346,174 332,181" fill="#38BDF8"/>
+
+  <rect x="346" y="68" width="260" height="212" fill="#0B3352" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="364" y="96" fill="#5EEAD4" font-family="monospace" font-size="11" font-weight="bold">TIER 02 // QUANTITATIVE FIA</text>
+  <text x="364" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">OPTIBIO™ Optical Analyzer</text>
+  <text x="364" y="145" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Time-Resolved Immunofluorescence</text>
+  <text x="364" y="167" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Inflammation, Hormone &amp; Titer</text>
+  <text x="364" y="189" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Auto Barcode Lot Calibration</text>
+  <rect x="364" y="210" width="224" height="50" fill="#062825" stroke="#14B8A6"/>
+  <text x="376" y="232" fill="#5EEAD4" font-family="monospace" font-size="11" font-weight="bold">NUMERIC BIOMARKER DATA</text>
+  <text x="376" y="249" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">HL7 / Vet LIS EMR Sync</text>
+
+  <line x1="606" y1="174" x2="648" y2="174" stroke="#14B8A6" stroke-width="2.5"/>
+  <polygon points="648,167 662,174 648,181" fill="#14B8A6"/>
+
+  <rect x="662" y="68" width="256" height="212" fill="#0B3352" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="680" y="96" fill="#93C5FD" font-family="monospace" font-size="11" font-weight="bold">TIER 03 // REFERENCE MOLECULAR</text>
+  <text x="680" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">96-Well ELISA &amp; Real-Time PCR</text>
+  <text x="680" y="145" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• High-Throughput Herd Screening</text>
+  <text x="680" y="167" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Multiplex Viral Genotyping</text>
+  <text x="680" y="189" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• SafeCell™ Zero-Leak Biopsy</text>
+  <rect x="680" y="210" width="220" height="50" fill="#0F2747" stroke="#60A5FA"/>
+  <text x="692" y="232" fill="#93C5FD" font-family="monospace" font-size="11" font-weight="bold">CONFIRMATORY GOLD STD</text>
+  <text x="692" y="249" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">ISO 17025 Validated QC</text>
+
+  <line x1="918" y1="174" x2="958" y2="174" stroke="#F59E0B" stroke-width="2.5"/>
+  <polygon points="958,167 972,174 958,181" fill="#F59E0B"/>
+
+  <rect x="972" y="68" width="194" height="212" fill="#0B3352" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="988" y="96" fill="#FCD34D" font-family="monospace" font-size="11" font-weight="bold">TIER 04 // ONE HEALTH</text>
+  <text x="988" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Food Safety &amp; Rx</text>
+  <text x="988" y="145" fill="#CBD5E1" font-family="sans-serif" font-size="11">• USDA Mycotoxins</text>
+  <text x="988" y="167" fill="#CBD5E1" font-family="sans-serif" font-size="11">• AOAC #082502</text>
+  <text x="988" y="189" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Dx-to-MedIX Rx</text>
+  <rect x="988" y="210" width="162" height="50" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="998" y="232" fill="#FCD34D" font-family="monospace" font-size="10.5" font-weight="bold">CLOSED-LOOP CARE</text>
+  <text x="998" y="249" fill="#E2E8F0" font-family="sans-serif" font-size="10">Dx + KVGMP Therapy</text>
+</svg>

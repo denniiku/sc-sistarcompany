@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#07263D"/>
+  <text x="34" y="34" fill="#7DD3FC" font-family="monospace" font-size="12" font-weight="bold">SISTAR BH KOREA QUALITY GOVERNANCE // ZERO-DRIFT MBR, ISO/IEC 17025 &amp; 16-PARAMETER HPLC LOT RELEASE PIPELINE</text>
+  <line x1="34" y1="46" x2="1166" y2="46" stroke="#1E496B" stroke-width="1"/>
+
+  <rect x="34" y="68" width="206" height="202" fill="#0B3352" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="50" y="95" fill="#7DD3FC" font-family="monospace" font-size="10.5" font-weight="bold">GATE 01 • INCOMING QC</text>
+  <text x="50" y="118" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Biologics &amp; API Audit</text>
+  <text x="50" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Monoclonal Ab Affinity</text>
+  <text x="50" y="164" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Nitrocellulose Pore QC</text>
+  <text x="50" y="185" fill="#CBD5E1" font-family="sans-serif" font-size="11">• USP/EP Pharma Actives</text>
+  <text x="50" y="242" fill="#7DD3FC" font-family="monospace" font-size="10.5" font-weight="bold">QUARANTINE RELEASE</text>
+
+  <line x1="240" y1="169" x2="264" y2="169" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="264,163 276,169 264,175" fill="#38BDF8"/>
+
+  <rect x="276" y="68" width="206" height="202" fill="#0B3352" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="292" y="95" fill="#7DD3FC" font-family="monospace" font-size="10.5" font-weight="bold">GATE 02 • CLEANROOM IPC</text>
+  <text x="292" y="118" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Class 10K &amp; &lt;20% RH</text>
+  <text x="292" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Differential Pressure</text>
+  <text x="292" y="164" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Precision Line Dispense</text>
+  <text x="292" y="185" fill="#CBD5E1" font-family="sans-serif" font-size="11">• 316L Vacuum Reactors</text>
+  <text x="292" y="242" fill="#7DD3FC" font-family="monospace" font-size="10.5" font-weight="bold">MASTER BATCH RECORD</text>
+
+  <line x1="482" y1="169" x2="506" y2="169" stroke="#14B8A6" stroke-width="2"/>
+  <polygon points="506,163 518,169 506,175" fill="#14B8A6"/>
+
+  <rect x="518" y="68" width="206" height="202" fill="#0B3352" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="534" y="95" fill="#5EEAD4" font-family="monospace" font-size="10.5" font-weight="bold">GATE 03 • ISO 17025 LAB</text>
+  <text x="534" y="118" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Assay &amp; HPLC Testing</text>
+  <text x="534" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="11">• LOD &amp; Reference Sera</text>
+  <text x="534" y="164" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Inter-Lot CV &lt; 5.0%</text>
+  <text x="534" y="185" fill="#CBD5E1" font-family="sans-serif" font-size="11">• HPLC Active 95–105%</text>
+  <text x="534" y="242" fill="#5EEAD4" font-family="monospace" font-size="10.5" font-weight="bold">16-ITEM ANALYTICAL QC</text>
+
+  <line x1="724" y1="169" x2="748" y2="169" stroke="#14B8A6" stroke-width="2"/>
+  <polygon points="748,163 760,169 748,175" fill="#14B8A6"/>
+
+  <rect x="760" y="68" width="202" height="202" fill="#0B3352" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="776" y="95" fill="#FCD34D" font-family="monospace" font-size="10.5" font-weight="bold">GATE 04 • TROPICAL STRESS</text>
+  <text x="776" y="118" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Accelerated Stability</text>
+  <text x="776" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="11">• 45°C / 75% RH Stress</text>
+  <text x="776" y="164" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Desiccant Foil Integrity</text>
+  <text x="776" y="185" fill="#CBD5E1" font-family="sans-serif" font-size="11">• 24-Mo Shelf-Life Lock</text>
+  <text x="776" y="242" fill="#FCD34D" font-family="monospace" font-size="10.5" font-weight="bold">EQUATORIAL VALIDATED</text>
+
+  <line x1="962" y1="169" x2="986" y2="169" stroke="#10B981" stroke-width="2"/>
+  <polygon points="986,163 998,169 986,175" fill="#10B981"/>
+
+  <rect x="998" y="68" width="168" height="202" fill="#062825" stroke="#10B981" stroke-width="1.5"/>
+  <text x="1012" y="95" fill="#6EE7B7" font-family="monospace" font-size="10.5" font-weight="bold">GATE 05 • RELEASE</text>
+  <text x="1012" y="118" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">COA &amp; Export</text>
+  <text x="1012" y="143" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Signed Lot COA</text>
+  <text x="1012" y="164" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Retained Samples</text>
+  <text x="1012" y="185" fill="#CBD5E1" font-family="sans-serif" font-size="11">• APQA CFS Pairing</text>
+  <text x="1012" y="242" fill="#A7F3D0" font-family="monospace" font-size="10.5" font-weight="bold">GLOBAL DISPATCH</text>
+</svg>
