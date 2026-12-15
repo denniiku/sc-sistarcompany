@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" fill="#071529"/>
+  <text x="36" y="34" fill="#67E8F9" font-family="monospace" font-size="12" font-weight="bold">SISTAR KOREA TRADE CAPITAL // K-SURE EXPORT BNPL &amp; t = 0 SUPPLIER SETTLEMENT ARCHITECTURE</text>
+  <line x1="36" y1="46" x2="1164" y2="46" stroke="#1E3A5F" stroke-width="1"/>
+
+  <rect x="36" y="70" width="250" height="216" rx="6" fill="#0D1B30" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="54" y="98" fill="#7DD3FC" font-family="monospace" font-size="11" font-weight="bold">STEP 01 // ORIGINATION</text>
+  <text x="54" y="122" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">Korean Brand &amp; Factory</text>
+  <text x="54" y="148" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Ships FCL / Air Cargo</text>
+  <text x="54" y="170" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Presents Clean B/L &amp; COA</text>
+  <rect x="54" y="198" width="214" height="66" rx="4" fill="#062825" stroke="#10B981"/>
+  <text x="66" y="222" fill="#6EE7B7" font-family="monospace" font-size="11" font-weight="bold">100% UPFRONT PAYOUT</text>
+  <text x="66" y="242" fill="#E2E8F0" font-family="sans-serif" font-size="11">Zero 90-Day AR Delay</text>
+
+  <line x1="286" y1="178" x2="330" y2="178" stroke="#22D3EE" stroke-width="2.5"/>
+  <polygon points="330,171 344,178 330,185" fill="#22D3EE"/>
+
+  <rect x="344" y="70" width="255" height="216" rx="6" fill="#111C2E" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="362" y="98" fill="#FCD34D" font-family="monospace" font-size="11" font-weight="bold">STEP 02 // RISK SHIELD</text>
+  <text x="362" y="122" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">K-SURE &amp; AI Underwriting</text>
+  <text x="362" y="148" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• State Export Credit Guarantee</text>
+  <text x="362" y="170" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• Buy4Me 50% Deposit Lock</text>
+  <rect x="362" y="198" width="219" height="66" rx="4" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="374" y="222" fill="#FCD34D" font-family="monospace" font-size="11" font-weight="bold">RING-FENCED CREDIT</text>
+  <text x="374" y="242" fill="#E2E8F0" font-family="sans-serif" font-size="11">0% Balance-Sheet Default</text>
+
+  <line x1="599" y1="178" x2="643" y2="178" stroke="#F59E0B" stroke-width="2.5"/>
+  <polygon points="643,171 657,178 643,185" fill="#F59E0B"/>
+
+  <rect x="657" y="70" width="245" height="216" rx="6" fill="#0D1B30" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="675" y="98" fill="#5EEAD4" font-family="monospace" font-size="11" font-weight="bold">STEP 03 // ONSHORE BNPL</text>
+  <text x="675" y="122" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="bold">Overseas Buyer / Clinic</text>
+  <text x="675" y="148" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• 0%–5% RCEP / CEPA Customs</text>
+  <text x="675" y="170" fill="#CBD5E1" font-family="sans-serif" font-size="11.5">• 30-to-60-Day Credit Window</text>
+  <rect x="675" y="198" width="209" height="66" rx="4" fill="#0F2747" stroke="#14B8A6"/>
+  <text x="687" y="222" fill="#5EEAD4" font-family="monospace" font-size="11" font-weight="bold">SELL-THROUGH FIRST</text>
+  <text x="687" y="242" fill="#E2E8F0" font-family="sans-serif" font-size="11">2x–3x Order Volume Lift</text>
+
+  <line x1="902" y1="178" x2="946" y2="178" stroke="#10B981" stroke-width="2.5"/>
+  <polygon points="946,171 960,178 946,185" fill="#10B981"/>
+
+  <rect x="960" y="70" width="204" height="216" rx="6" fill="#062825" stroke="#10B981" stroke-width="1.5"/>
+  <text x="976" y="98" fill="#6EE7B7" font-family="monospace" font-size="11" font-weight="bold">STEP 04 // CLEARING</text>
+  <text x="976" y="122" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Qubit ERP &amp; PG Split</text>
+  <text x="976" y="148" fill="#CBD5E1" font-family="sans-serif" font-size="11">• 70/30 PG Cashback</text>
+  <text x="976" y="170" fill="#CBD5E1" font-family="sans-serif" font-size="11">• 4-Way Barter Offset</text>
+  <text x="976" y="192" fill="#CBD5E1" font-family="sans-serif" font-size="11">• Auto Reorder Trigger</text>
+  <text x="976" y="248" fill="#A7F3D0" font-family="monospace" font-size="11" font-weight="bold">CLOSED-LOOP ROI</text>
+</svg>
