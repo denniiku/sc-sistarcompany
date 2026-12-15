@@ -89,15 +89,36 @@
       padding: 0 0 0 24px !important;
       text-indent: 0 !important;
     }
-    .sc-fs-row {
-      display: flex;
-      flex-wrap: wrap;
+    .sc-fs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, max-content);
+      column-gap: 40px;
+      row-gap: 14px;
       align-items: center;
-      column-gap: 32px;
-      row-gap: 8px;
+      justify-items: start;
+      margin: 0 !important;
+      padding: 0 0 0 24px !important;
     }
-    .sc-fs-row-gap2 {
-      margin-top: 32px;
+    .sc-fs-row {
+      display: contents;
+    }
+    .sc-fs-row > .sc-fs-link:first-child {
+      grid-column-start: 1;
+    }
+    .sc-fs-row-gap2 > .sc-fs-link:first-child {
+      grid-column: 1 / -1;
+      margin-top: 28px;
+    }
+    @media (max-width: 1080px) {
+      .sc-fs-grid {
+        grid-template-columns: repeat(2, max-content);
+        column-gap: 32px;
+      }
+    }
+    @media (max-width: 580px) {
+      .sc-fs-grid {
+        grid-template-columns: 1fr;
+      }
     }
     .sc-fs-link {
       display: inline-flex;
@@ -124,7 +145,6 @@
       line-height: 1;
       flex-shrink: 0;
     }
-  
     .sc-fs-link-navy,
     .sc-fs-link-navy .sc-fs-arrow {
       color: #1e3a8a !important;
@@ -143,9 +163,9 @@
 
     <section class="sc-fs-sec">
       <h2 class="sc-fs-h2"><span class="sc-fs-sq notranslate">&#9643;</span><span>*sc family sites</span></h2>
-      <div class="sc-fs-items">
+      <div class="sc-fs-grid">
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sistarcompany.com/sc-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sc korea ltd.</span></a>
+          <a class="sc-fs-link" href="https://sistarcompany.com/sc-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sc korea co. ltd.</span></a>
           <a class="sc-fs-link" href="https://sistarcompany.com/sistar-bh-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar bh korea co. ltd.</span></a>
           <a class="sc-fs-link" href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>pt. sistar indonesia</span></a>
           <a class="sc-fs-link" href="https://sistar.com.vn/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar vietnam inc.</span></a>
