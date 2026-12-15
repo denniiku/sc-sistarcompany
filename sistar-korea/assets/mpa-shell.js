@@ -414,7 +414,16 @@
         var nk = el.getAttribute("data-mpa-norm");
         var ck = el.getAttribute("data-mpa-canon");
         var tr = exactMap[nk] || (ck ? canonMap[ck] : null);
-        if (tr) el.textContent = tr;
+        if (tr) {
+          if (/\bPT\.?\s+(?:SISTAR|Sistar)\s+Indonesia\b/.test(tr)) {
+            el.innerHTML = tr.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(
+              /\bPT\.?\s+(?:SISTAR|Sistar)\s+Indonesia\b/g,
+              '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener noreferrer" class="sc-pt-link notranslate" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">if (tr) el.textContent = tr;</a>'
+            );
+          } else {
+            el.textContent = tr;
+          }
+        }
       }
     }
 
