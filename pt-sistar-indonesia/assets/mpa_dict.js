@@ -279,5 +279,6 @@ window.SC_MPA_DICT = {
   "4. Kliring Marketplace QRIS, SaaS & Media": "4. QRIS, SaaS & Media Marketplace Clearing",
   "6 portal e-commerce spesialis, bagi hasil transaksi PG 70/30, dan siaran belanja langsung mall.sisTV.": "6 specialist e-commerce portals, PG 70/30 transaction profit sharing, and mall.sisTV live shopping broadcasts.",
   "Margin Bersih Platform & Retensi": "Platform Net Margin & Retention",
-  "Cashback reorder 70% menciptakan pembelian berulang otomatis tanpa ketergantungan biaya iklan berbayar.": "70% reorder cashback creates automatic repeat purchases without dependency on paid advertising costs."
+  "Cashback reorder 70% menciptakan pembelian berulang otomatis tanpa ketergantungan biaya iklan berbayar.": "70% reorder cashback creates automatic repeat purchases without dependency on paid advertising costs.",
+  "Jalur Cepat Berbasis Izin API-U Aktif": "API-U Permission Based Fast Track Active"
 };
