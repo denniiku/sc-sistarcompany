@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 305">
+  <rect width="1200" height="305" fill="#052920"/>
+  <text x="34" y="34" fill="#FCD34D" font-family="monospace" font-size="12" font-weight="bold">PT SISTAR INDONESIA [SC.ID] // ARSITEKTUR KEPABEANAN IK-CEPA, RANTAI DINGIN CDOB &amp; ARMADA GPS S-QUICK</text>
+  <line x1="34" y1="46" x2="1166" y2="46" stroke="#115E59" stroke-width="1"/>
+
+  <rect x="34" y="68" width="255" height="206" rx="5" fill="#07362A" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="52" y="96" fill="#FCD34D" font-family="monospace" font-size="10.8" font-weight="bold">TAHAP 01 // IMPOR RESMI MAH</text>
+  <text x="52" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="13.8" font-weight="bold">Pelabuhan &amp; Bea Cukai</text>
+  <text x="52" y="145" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Lisensi API-U &amp; KBLI 46444–46</text>
+  <text x="52" y="166" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Izin Kementan PKH &amp; SKI BPOM</text>
+  <text x="52" y="187" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Form IKCOO (Tarif CEPA 0%–5%)</text>
+  <rect x="52" y="208" width="219" height="48" rx="3" fill="#052920" stroke="#F59E0B"/>
+  <text x="64" y="229" fill="#FCD34D" font-family="monospace" font-size="10.8" font-weight="bold">BEBAS HAMBATAN LARTAS</text>
+  <text x="64" y="246" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">Tanjung Priok &amp; Tanjung Perak</text>
+
+  <line x1="289" y1="171" x2="331" y2="171" stroke="#F59E0B" stroke-width="2.5"/>
+  <polygon points="331,164 345,171 331,178" fill="#F59E0B"/>
+
+  <rect x="345" y="68" width="258" height="206" rx="5" fill="#07362A" stroke="#2DD4BF" stroke-width="1.5"/>
+  <text x="363" y="96" fill="#5EEAD4" font-family="monospace" font-size="10.8" font-weight="bold">TAHAP 02 // 5 HUB CDOB</text>
+  <text x="363" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="13.8" font-weight="bold">Gudang Berpendingin</text>
+  <text x="363" y="145" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Zona CCP +2°C s/d +8°C (Vaksin)</text>
+  <text x="363" y="166" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Zona Terkontrol 15°C – 25°C</text>
+  <text x="363" y="187" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• CCTV Vision AI Stock Opname</text>
+  <rect x="363" y="208" width="222" height="48" rx="3" fill="#052920" stroke="#2DD4BF"/>
+  <text x="375" y="229" fill="#5EEAD4" font-family="monospace" font-size="10.8" font-weight="bold">98% STOK TERSEDIA (SLA)</text>
+  <text x="375" y="246" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">Jakarta, Bandung, SBY, MDN, Bali</text>
+
+  <line x1="603" y1="171" x2="645" y2="171" stroke="#2DD4BF" stroke-width="2.5"/>
+  <polygon points="645,164 659,171 645,178" fill="#2DD4BF"/>
+
+  <rect x="659" y="68" width="255" height="206" rx="5" fill="#07362A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="677" y="96" fill="#7DD3FC" font-family="monospace" font-size="10.8" font-weight="bold">TAHAP 03 // ARMADA S-QUICK</text>
+  <text x="677" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="13.8" font-weight="bold">Ekspres Termal &amp; GPS</text>
+  <text x="677" y="145" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Same-Day Metro (2 – 6 Jam)</text>
+  <text x="677" y="166" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Data-Logger Suhu Real-Time</text>
+  <text x="677" y="187" fill="#D1FAE5" font-family="sans-serif" font-size="11.2">• Kargo Udara Termal Nusantara</text>
+  <rect x="677" y="208" width="219" height="48" rx="3" fill="#052920" stroke="#38BDF8"/>
+  <text x="689" y="229" fill="#7DD3FC" font-family="monospace" font-size="10.8" font-weight="bold">PROTEKSI TROPIS 32°C+</text>
+  <text x="689" y="246" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">Nol Degradasi Potensi Klinis</text>
+
+  <line x1="914" y1="171" x2="954" y2="171" stroke="#10B981" stroke-width="2.5"/>
+  <polygon points="954,164 968,171 954,178" fill="#10B981"/>
+
+  <rect x="968" y="68" width="198" height="206" rx="5" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+  <text x="984" y="96" fill="#6EE7B7" font-family="monospace" font-size="10.8" font-weight="bold">TAHAP 04 // 38 PROVINSI</text>
+  <text x="984" y="120" fill="#FFFFFF" font-family="sans-serif" font-size="13.5" font-weight="bold">Omnichannel &amp; QRIS</text>
+  <text x="984" y="145" fill="#D1FAE5" font-family="sans-serif" font-size="11">• RS &amp; Klinik Hewan PDHI</text>
+  <text x="984" y="166" fill="#D1FAE5" font-family="sans-serif" font-size="11">• Pet Shop &amp; Peternakan</text>
+  <text x="984" y="187" fill="#D1FAE5" font-family="sans-serif" font-size="11">• Sachet Rp 1.320 &amp; QRIS</text>
+  <rect x="984" y="208" width="166" height="48" rx="3" fill="#052920" stroke="#10B981"/>
+  <text x="994" y="229" fill="#A7F3D0" font-family="monospace" font-size="10.5" font-weight="bold">TELEMETRI QUBIT ERP</text>
+  <text x="994" y="246" fill="#E2E8F0" font-family="sans-serif" font-size="10">Auto Re-Order ke Korea</text>
+</svg>

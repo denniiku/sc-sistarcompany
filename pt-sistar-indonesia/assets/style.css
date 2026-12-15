@@ -387,3 +387,85 @@ body { top: 0px !important; position: static !important; }
 .top-brochure-title {
   display: block; font-size: 13px; font-weight: 700; color: #0B1F3A;
 }
+
+/* PT SISTAR Indonesia Equatorial Forest Emerald & Archipelago Gold Theme Helpers */
+.font-mono-tech { font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.02em; }
+.hairline-b-sci { border-bottom: 1px solid #D6DFD9; }
+.section-kicker-sci {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #0F766E;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.btn-sci-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10.5px 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #052920 !important;
+  background: #F59E0B;
+  border: 1px solid #F59E0B;
+  border-radius: 5px;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.btn-sci-gold:hover { background: #FBBF24; border-color: #FBBF24; transform: translateY(-1px); }
+.btn-sci-emerald {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10.5px 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #FFFFFF !important;
+  background: #0F766E;
+  border: 1px solid #0F766E;
+  border-radius: 5px;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.btn-sci-emerald:hover { background: #115E59; transform: translateY(-1px); }
+.btn-sci-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10.5px 18px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #FEF3C7 !important;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(245, 158, 11, 0.55);
+  border-radius: 5px;
+  text-decoration: none !important;
+  transition: all 0.16s ease;
+}
+.btn-sci-outline:hover { background: rgba(245, 158, 11, 0.18); color: #FFFFFF !important; }
+.sci-spec-table { width: 100%; border-collapse: collapse; text-align: left; background: #FFFFFF; }
+.sci-spec-table th {
+  background: #ECFDF5;
+  color: #052920;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11.3px;
+  font-weight: 700;
+  padding: 12px 15px;
+  border-bottom: 2px solid #A7F3D0;
+  border-right: 1px solid #DCE5E0;
+}
+.sci-spec-table td {
+  padding: 12.5px 15px;
+  border-bottom: 1px solid #E2E8F0;
+  border-right: 1px solid #E2E8F0;
+  color: #334155;
+  line-height: 1.58;
+  vertical-align: top;
+}
+.sci-spec-table tr:nth-child(even) td { background: #FAFDFB; }
