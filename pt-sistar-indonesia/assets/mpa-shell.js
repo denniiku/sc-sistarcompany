@@ -422,6 +422,30 @@
     document.documentElement.setAttribute("lang", htmlLang);
   }
 
+  
+  var _hdrResizeObs = null;
+  function syncFixedHeaderHeight(hSlot) {
+    var hdr = hSlot && hSlot.querySelector(".mpa-sticky-wrap");
+    if (!hdr) return;
+    var update = function() {
+      var h = Math.ceil(hdr.getBoundingClientRect().height || hdr.offsetHeight || 88);
+      hSlot.style.height = h + "px";
+      hSlot.style.minHeight = h + "px";
+      document.documentElement.style.scrollPaddingTop = (h + 14) + "px";
+    };
+    update();
+    window.removeEventListener("resize", update);
+    window.addEventListener("resize", update);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(update).catch(function(){});
+    }
+    if (window.ResizeObserver) {
+      if (_hdrResizeObs) _hdrResizeObs.disconnect();
+      _hdrResizeObs = new ResizeObserver(update);
+      _hdrResizeObs.observe(hdr);
+    }
+  }
+
   function mountShell() {
     var hSlot = document.getElementById("sc-mpa-header");
     var fSlot = document.getElementById("sc-mpa-footer");
@@ -440,6 +464,7 @@
     function renderAll(activeLang) {
       hSlot.innerHTML = renderHeader(cfg, currFile, activeLang);
       bindHeaderInteractions(hSlot, cfg, currFile);
+      syncFixedHeaderHeight(hSlot);
       if (fSlot) fSlot.innerHTML = renderFooter(cfg, activeLang);
       translateMainBody(cfg, activeLang);
     }
