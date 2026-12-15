@@ -1,0 +1,389 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+
+:root {
+  --navy-primary: #0B1F3A;
+  --navy-deep: #071529;
+  --navy-ink: #162B49;
+  --teal-clinical: #0F766E;
+  --teal-light: #F0FDFA;
+  --sage-botanical: #2E6455;
+  --surface-white: #FFFFFF;
+  --surface-lab: #F4F6F9;
+  --border-hairline: #DCE2EA;
+  --border-strong: #B8C4D4;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+}
+
+* { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 132px;
+}
+body {
+  margin: 0;
+  padding-top: 112px; /* Dynamically calibrated by ResizeObserver in layout.js */
+  overflow-x: hidden;
+  font-family: 'IBM Plex Sans', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans JP', -apple-system, sans-serif;
+  color: var(--text-primary);
+  background-color: var(--surface-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+main { overflow-x: hidden; }
+
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+.hairline-b { border-bottom: 1px solid var(--border-hairline); }
+.hairline-t { border-top: 1px solid var(--border-hairline); }
+.hairline-border { border: 1px solid var(--border-hairline); }
+
+/* Crisp High-DPI Bottle Rendering */
+.crisp-bottle {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: high-quality;
+}
+
+/* PERMANENTLY FIXED 2-Tier Top Navigation Bar */
+#site-header-slot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.site-header {
+  width: 100%;
+  background: var(--surface-white);
+  border-bottom: 1px solid var(--border-hairline);
+  box-shadow: 0 3px 14px rgba(11, 31, 58, 0.07);
+}
+.utility-bar {
+  background: var(--navy-primary);
+  color: #CBD5E1;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.lang-btn {
+  padding: 2px 6px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: #94A3B8;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: transparent;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+}
+.lang-btn:hover { color: #FFFFFF; }
+.lang-btn.active {
+  color: #FFFFFF;
+  background: var(--teal-clinical);
+  border-color: var(--teal-clinical);
+}
+
+/* Desktop Dropdown Navigation */
+.nav-item { position: relative; }
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 22px 7.5px; font-size: 12px; white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--navy-ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--teal-clinical);
+  border-bottom-color: var(--teal-clinical);
+}
+.dropdown-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 270px;
+  background: var(--surface-white);
+  border: 1px solid var(--border-strong);
+  border-top: 2px solid var(--navy-primary);
+  box-shadow: 0 12px 28px rgba(11, 31, 58, 0.09);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  z-index: 1050;
+}
+.nav-item:hover .dropdown-panel,
+.nav-item:focus-within .dropdown-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.dropdown-link {
+  display: block;
+  padding: 11px 16px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-bottom: 1px solid var(--surface-lab);
+  transition: background-color 0.12s, color 0.12s;
+}
+.dropdown-link:last-child { border-bottom: none; }
+.dropdown-link:hover {
+  background-color: var(--surface-lab);
+  color: var(--navy-primary);
+}
+.dropdown-code {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.btn-primary-clinical {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  background: var(--navy-primary);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--navy-primary);
+  border-radius: 2px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+.btn-primary-clinical:hover { background: var(--teal-clinical); border-color: var(--teal-clinical); }
+
+.btn-outline-clinical {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  background: var(--surface-white);
+  color: var(--navy-primary);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--border-strong);
+  border-radius: 2px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.btn-outline-clinical:hover {
+  border-color: var(--navy-primary);
+  background: var(--surface-lab);
+}
+
+.section-kicker {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--teal-clinical);
+  margin-bottom: 8px;
+}
+
+.tab-btn {
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface-lab);
+  border: 1px solid var(--border-hairline);
+  border-bottom: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+.tab-btn.active {
+  background: var(--surface-white);
+  color: var(--navy-primary);
+  border-top: 2px solid var(--teal-clinical);
+}
+
+.sku-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 2px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.sku-card:hover {
+  border-color: var(--navy-primary);
+  box-shadow: 0 8px 20px rgba(11, 31, 58, 0.06);
+}
+
+.clinical-table {
+  width: 100%;
+  min-width: 660px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.clinical-table th {
+  background: var(--surface-lab);
+  color: var(--navy-ink);
+  font-weight: 600;
+  text-align: left;
+  padding: 11px 14px;
+  border: 1px solid var(--border-hairline);
+}
+.clinical-table td {
+  padding: 12px 14px;
+  border: 1px solid var(--border-hairline);
+  vertical-align: top;
+}
+
+/* Hide scrollbars cleanly on mobile horizontal pills */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@media print {
+  #site-header-slot, .site-header, .no-print { display: none !important; }
+  body { padding-top: 0 !important; }
+}
+/* Crisp Optical Bottle Presentation + Soft Studio Shadow Effect */
+.bottle-shadow-stage {
+  position: relative;
+  background: radial-gradient(circle at 50% 58%, #FFFFFF 0%, #FFFFFF 62%, #F8FAFC 100%);
+}
+.bottle-shadow-stage::after {
+  content: "";
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 96px;
+  height: 12px;
+  background: radial-gradient(ellipse at center, rgba(11, 31, 58, 0.16) 0%, rgba(11, 31, 58, 0.0) 72%);
+  pointer-events: none;
+}
+.bottle-img-shadow {
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 10px 16px rgba(11, 31, 58, 0.15)) drop-shadow(0 3px 6px rgba(11, 31, 58, 0.08));
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.sku-card:hover .bottle-img-shadow {
+  transform: translateY(-3px);
+  filter: drop-shadow(0 14px 20px rgba(11, 31, 58, 0.20)) drop-shadow(0 4px 8px rgba(11, 31, 58, 0.10));
+}
+.facility-photo-card {
+  box-shadow: 0 6px 16px rgba(11, 31, 58, 0.07);
+}
+/* Stage 1: Research & Ayurvedic Therapy Institutional Accents */
+:root {
+  --amber-ayurveda: #8C5A1B;
+  --amber-light: #FDF8F0;
+  --forest-phyto: #1E4D3B;
+}
+.badge-phyto {
+  display: inline-block;
+  padding: 3px 9px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 600;
+  background: var(--forest-phyto);
+  color: #FFFFFF;
+  letter-spacing: 0.04em;
+}
+.dept-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  border-top: 3px solid var(--navy-primary);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.dept-card:hover {
+  border-color: var(--teal-clinical);
+  border-top-color: var(--teal-clinical);
+  box-shadow: 0 10px 24px rgba(11, 31, 58, 0.07);
+}
+/* Suppress Google Translate Top Banner Chrome Completely (100% Clean Swiss UI) */
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+#goog-gt-tt,
+.goog-te-balloon-frame {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+}
+body { top: 0px !important; position: static !important; }
+.goog-text-highlight { background: transparent !important; box-shadow: none !important; }
+
+/* Floating Executive Sample Box & PDF Brochure Quick Dock */
+.floating-sample-dock {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 950;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(11, 31, 58, 0.96);
+  border: 1px solid #0F766E;
+  padding: 8px 10px;
+  box-shadow: 0 12px 28px rgba(7, 21, 41, 0.28);
+  border-radius: 2px;
+}
+@media (max-width: 640px) {
+  .floating-sample-dock {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    justify-content: space-between;
+  }
+}
+/* Top Utility Bar — Integrated Brochure 4-Menu Click & Hover Dropdown */
+.utility-bar { position: relative; z-index: 1200; }
+.top-brochure-wrap { position: relative; display: inline-block; }
+.top-brochure-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 600;
+  color: #CCFBF1; background: rgba(15, 118, 110, 0.28);
+  border: 1px solid #14B8A6; border-radius: 2px;
+  padding: 3px 10px; cursor: pointer; white-space: nowrap;
+  transition: background-color 0.15s, color 0.15s;
+}
+.top-brochure-btn:hover, .top-brochure-wrap.open .top-brochure-btn {
+  background: #0F766E; color: #FFFFFF;
+}
+.top-brochure-menu {
+  position: absolute; top: calc(100% + 7px); right: 0;
+  min-width: 285px; background: #FFFFFF;
+  border: 1px solid #94A3B8; border-top: 3px solid #0F766E;
+  box-shadow: 0 16px 36px rgba(7, 21, 41, 0.28);
+  display: none; z-index: 2500; text-align: left;
+}
+.top-brochure-wrap.open .top-brochure-menu { display: block; }
+.top-brochure-item {
+  display: block; padding: 10px 14px; text-decoration: none;
+  border-bottom: 1px solid #EEF2F6; transition: background-color 0.12s;
+}
+.top-brochure-item:last-child { border-bottom: none; }
+.top-brochure-item:hover { background: #F0FDFA; }
+.top-brochure-kicker {
+  display: block; font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 2px;
+}
+.top-brochure-title {
+  display: block; font-size: 13px; font-weight: 700; color: #0B1F3A;
+}

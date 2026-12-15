@@ -1,65 +1,502 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <title>SC Korea Ltd. — Korea Headquarters &amp; Global Trade Origination | *SC</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SISTAR Korea Co., Ltd. [SC.KR] | AI-Driven International Trading &amp; Korea Flagship Base — *SC</title>
+  <meta name="description" content="SISTAR Korea Co., Ltd. ([SC.KR]) — The Korean flagship international trading and AI commerce origination corporation of *SC (SISTAR Company), operating Qubit Algorithm™, 24/7 Intelligence-Core, Scarlet AI global trade, K-SURE export BNPL, and 8-country B2B supply corridors.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=3.0">
+  <link rel="alternate icon" href="../favicon.ico?v=3.0">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SISTAR Korea Co., Ltd. — *SC - SISTAR COMPANY">
+  <meta property="og:title" content="SISTAR Korea Co., Ltd. | AI-Driven International Trading &amp; *SC Korea Base">
+  <meta property="og:description" content="One Spark, Infinite Galaxifying — Korea AI Trade Origination, K-SURE Export Finance, Korean Brand Alliances &amp; 8-Hub Global Execution.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SISTAR Korea Co., Ltd.",
+    "url": "https://sistarcompany.com/sistar-korea/",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "SISTAR Company (*SC)",
+      "url": "https://sistarcompany.com/"
+    },
+    "description": "AI-driven international trading, K-SURE export trade finance origination, Korean brand sourcing, and 24/7 Intelligence-Core headquarters of *SC in South Korea."
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/style.css?v=19">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.7; }
-    .topbar { background: #0f172a; color: #fff; padding: 16px 5vw; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .brand { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.02em; }
-    .brand span { color: #4ade80; }
-    .nav-links a { color: #cbd5e1; text-decoration: none; font-size: 0.9rem; font-weight: 600; margin-left: 20px; }
-    .nav-links a:hover { color: #4ade80; }
-    .wrap { max-width: 1180px; margin: 0 auto; padding: 64px 24px 96px; }
-    .kicker { font-family: 'Space Grotesk', sans-serif; font-size: 0.8rem; font-weight: 700; color: #0f5132; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 12px; }
-    h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.1rem, 3.8vw, 3.1rem); line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 18px; }
-    .lead { font-size: 1.08rem; color: #334155; max-width: 860px; margin-bottom: 40px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-bottom: 44px; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid #10b981; border-radius: 14px; padding: 26px; box-shadow: 0 8px 24px rgba(15,23,42,0.04); }
-    .card h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.18rem; margin-bottom: 10px; }
-    .card p { font-size: 0.95rem; color: #475569; }
-    .banner { background: linear-gradient(135deg, #090d16, #064e3b); color: #fff; border-radius: 16px; padding: 30px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px; }
-    .btn { display: inline-block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.92rem; background: #10b981; color: #052e16; padding: 12px 22px; border-radius: 9px; text-decoration: none; }
-    footer { border-top: 1px solid #e2e8f0; padding: 24px 5vw; text-align: center; font-size: 0.85rem; color: #64748b; }
+    body { font-family: 'IBM Plex Sans', 'Inter', sans-serif; color: #0B1F3A; }
+    .font-mono-tech { font-family: 'IBM Plex Mono', monospace; letter-spacing: 0.02em; }
+    .hairline-b { border-bottom: 1px solid #DCE2EA; }
+    .section-kicker { display: block; font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: #0F766E; text-transform: uppercase; margin-bottom: 8px; }
+    .btn-primary-clinical { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; font-weight: 700; color: #FFFFFF !important; background: #0F766E; border: 1px solid #0F766E; text-decoration: none !important; transition: all 0.16s ease; }
+    .btn-primary-clinical:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-outline-clinical { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; font-weight: 600; color: #E2E8F0 !important; background: transparent; border: 1px solid #475569; text-decoration: none !important; transition: all 0.16s ease; }
+    .btn-outline-clinical:hover { border-color: #5EEAD4; color: #5EEAD4 !important; }
+    .facility-photo-card { box-shadow: 0 2px 8px rgba(11, 31, 58, 0.04); }
+    .dept-card { background: #FFFFFF; border: 1px solid #DCE2EA; box-shadow: 0 2px 8px rgba(11, 31, 58, 0.03); }
+    .clinical-table { width: 100%; border-collapse: collapse; text-align: left; background: #FFFFFF; }
+    .clinical-table th { background: #F8FAFC; color: #0B1F3A; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; font-weight: 700; padding: 12px 16px; border-bottom: 1px solid #DCE2EA; border-right: 1px solid #DCE2EA; }
+    .clinical-table td { padding: 13px 16px; border-bottom: 1px solid #DCE2EA; border-right: 1px solid #DCE2EA; color: #334155; line-height: 1.55; }
+    .clinical-table tr:nth-child(even) td { background: #FAFCFF; }
   </style>
 </head>
-<body>
-  <header class="topbar">
-    <div class="brand">SC KOREA LTD. <span>&bull; *SC KOREA HQ</span></div>
-    <nav class="nav-links">
-      <a href="https://sistarcompany.com/sistar-bh-korea/">SISTAR BH Korea &rarr;</a>
-      <a href="https://sistarcompany.com/">*SC Flagship Portal &rarr;</a>
-    </nav>
-  </header>
-  <main class="wrap">
-    <div class="kicker">PRIMARY KOREAN OPERATING CORPORATION &bull; [SC.KR / SCK]</div>
-    <h1>SC Korea Ltd.</h1>
-    <p class="lead">SC Korea Ltd. is the Korean headquarters for AI engineering, Qubit Algorithm&trade; software architecture, K-SURE backed export trade finance origination, and premium Korean OEM/ODM sourcing across the *SC global network.</p>
-    <section class="grid">
-      <article class="card">
-        <h2>AI &amp; Enterprise OS Engineering</h2>
-        <p>Central R&amp;D anchor powering Scarlet-AI commerce engines, Qubit ERP, Company RAG, and 24/7 autonomous trade intelligence.</p>
-      </article>
-      <article class="card">
-        <h2>Export Origination &amp; K-SURE Trade</h2>
-        <p>Structuring cross-border B2B volume supply, export credit insurance, and direct factory alliances across veterinary, bio-health, K-beauty, and consumer verticals.</p>
-      </article>
-      <article class="card">
-        <h2>Dual-Engine Synergy in Korea</h2>
-        <p>Operates alongside SISTAR BH Korea Co., Ltd. (dedicated IVD, medical device &amp; veterinary GMP manufacturing) to unite software intelligence with physical production.</p>
-      </article>
-    </section>
-    <section class="banner">
-      <div>
-        <strong style="font-family:'Space Grotesk',sans-serif; font-size:1.15rem;">Explore Manufacturing Partner: SISTAR BH Korea Co., Ltd.</strong>
-        <p style="color:#cbd5e1; font-size:0.93rem; margin-top:4px;">25+ years of IVD diagnostics, medical devices, and veterinary GMP manufacturing.</p>
+<body class="bg-white">
+  <!-- ================= STANDALONE *SC CORPORATE TOP BAR ================= -->
+  <header class="bg-[#071529] text-white border-b border-slate-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <a href="https://sistarcompany.com/" class="font-mono-tech text-xs font-bold text-[#FF6B00] hover:text-amber-300 no-underline whitespace-nowrap">*SC - SISTAR COMPANY</a>
+        <span class="text-slate-600">|</span>
+        <span class="font-mono-tech text-xs font-semibold text-slate-200 truncate">SISTAR Korea Co., Ltd. (AI-Driven International Trade HQ)</span>
       </div>
-      <a class="btn" href="https://sistarcompany.com/sistar-bh-korea/">Visit SISTAR BH Korea &rarr;</a>
+      <nav class="hidden md:flex items-center gap-5 font-mono-tech text-[11px]">
+        <a href="#trade-divisions" class="text-slate-300 hover:text-teal-300 no-underline">5 AI Trade Pillars</a>
+        <a href="#ai-engine" class="text-slate-300 hover:text-teal-300 no-underline">24/7 Intelligence-Core</a>
+        <a href="#trade-finance" class="text-slate-300 hover:text-teal-300 no-underline">K-SURE &amp; Verticals</a>
+        <a href="#global-branches" class="text-slate-300 hover:text-teal-300 no-underline">8-Hub Network</a>
+        <a href="https://sistarcompany.com/" class="px-2.5 py-1 bg-[#0F2747] border border-teal-500/60 text-teal-300 hover:bg-teal-900/50 no-underline font-semibold">*SC Flagship Portal -&gt;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO: SISTAR KOREA CO., LTD. ================= -->
+    <section class="bg-[#0B1F3A] text-white py-14 sm:py-20 border-b border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <div class="font-mono-tech text-xs text-teal-300">
+              <a href="https://sistarcompany.com/" class="text-slate-400 hover:text-white no-underline">*SC - SISTAR COMPANY</a> / <span class="text-slate-400">OPERATING CORPORATIONS</span> / SISTAR KOREA CO., LTD.
+            </div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 bg-[#0F2747] border border-teal-500 font-mono-tech text-[11px] text-teal-300 font-semibold">
+              KOREA FLAGSHIP BASE • [SC.KR / SCK] • AI-DRIVEN INTERNATIONAL TRADING &amp; ORIGINATION HQ
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-bold text-white tracking-tight leading-[1.16] m-0">
+              <span class="notranslate">SISTAR Korea Co., Ltd.</span><br>
+              <span class="text-teal-300">Reborn as an AI-Driven Global Trading &amp; Quantum Commerce Command Base.</span>
+            </h1>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed m-0">
+              Embodying the full vision of <strong>*SC - SISTAR COMPANY</strong> (<em>Signal Star Universe — &ldquo;One Spark, Infinite Galaxifying&rdquo;</em>) in the Republic of Korea, <strong>SISTAR Korea Co., Ltd.</strong> operates strictly as an <strong>asset-light, AI-native international trading, Korean brand sourcing, and cross-border trade finance corporation</strong>. Separated from factory hardware and heavy manufacturing, we unite <strong>20+ years of lived global BD mastery</strong> with our proprietary <strong>Qubit Algorithm™</strong>, <strong>24/7 Intelligence-Core</strong>, and <strong>Scarlet AI</strong> marketplaces to clear cross-border B2B trade across 8 international hubs at <span class="font-mono-tech text-teal-300">t = 0</span>.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="#trade-divisions" class="btn-primary-clinical !bg-[#0F766E] !border-[#0F766E]">01. 5 AI Trade Pillars</a>
+              <a href="#ai-engine" class="btn-primary-clinical !bg-[#0284C7] !border-[#0284C7]">02. 24/7 Intelligence-Core</a>
+              <a href="#global-branches" class="btn-outline-clinical !text-xs">03. 8-Hub Global Corridors -&gt;</a>
+            </div>
+          </div>
+
+          <!-- Korea HQ & AI Trade Visual Collage -->
+          <div class="lg:col-span-5 space-y-3">
+            <div class="border border-slate-700 bg-slate-900 p-2.5">
+              <div class="grid grid-cols-2 gap-2">
+                <img src="./storage/hq-korea-base.jpg" alt="SISTAR Korea Co., Ltd. Corporate Base" class="w-full h-40 object-cover bg-slate-800">
+                <img src="./storage/card-sk-qubit-trade.svg" alt="Scarlet AI & Qubit Algorithm Trade Clearing" class="w-full h-40 object-cover">
+                <img src="./storage/card-sk-intelligence-core.svg" alt="24/7 Unmanned Intelligence-Core OS" class="w-full h-36 object-cover">
+                <img src="./storage/card-sk-ksure-fintech.svg" alt="K-SURE Export BNPL & Fintech Clearing" class="w-full h-36 object-cover">
+              </div>
+              <div class="pt-2.5 px-1 flex items-center justify-between font-mono-tech text-[10.5px] text-teal-300">
+                <span>KOREA AI TRADE COMMAND [SC.KR]</span>
+                <span>QUBIT ALGORITHM™ • SCARLET AI • K-SURE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 Institutional AI & International Trade Metrics -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-5 mt-12 pt-8 border-t border-slate-800">
+          <div>
+            <div class="font-mono-tech text-2xl sm:text-3xl font-bold text-teal-300 tabular-nums">20+ <span class="text-xs text-white">YRS</span></div>
+            <div class="text-xs text-slate-400 mt-1">Lived Overseas Residency, B2B Trade &amp; Regulatory Mastery</div>
+          </div>
+          <div>
+            <div class="font-mono-tech text-2xl sm:text-3xl font-bold text-white tabular-nums">t = 0 <span class="text-xs text-teal-300">CLEAR</span></div>
+            <div class="text-xs text-slate-400 mt-1">Qubit Algorithm™ Simultaneous Demand, Supply &amp; Settlement</div>
+          </div>
+          <div>
+            <div class="font-mono-tech text-2xl sm:text-3xl font-bold text-white tabular-nums">24/7 <span class="text-xs text-sky-300">AI OS</span></div>
+            <div class="text-xs text-slate-400 mt-1">Unmanned Intelligence-Core, Data Factory &amp; Qubit ERP</div>
+          </div>
+          <div>
+            <div class="font-mono-tech text-2xl sm:text-3xl font-bold text-amber-300 tabular-nums">K-SURE</div>
+            <div class="text-xs text-slate-400 mt-1">Export Credit BNPL, Buy4Me 50% Deposit &amp; 4-Way Offsetting</div>
+          </div>
+          <div>
+            <div class="font-mono-tech text-2xl sm:text-3xl font-bold text-white tabular-nums">8 <span class="text-xs text-teal-300">BASES</span></div>
+            <div class="text-xs text-slate-400 mt-1">KR Origination Linking ID, VN, SG, CN, JP, US &amp; IN Hubs</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEC 01: PARADIGM SHIFT & 5 AI-DRIVEN INTERNATIONAL TRADE DIVISIONS ================= -->
+    <section id="trade-divisions" class="py-16 lg:py-20 bg-white hairline-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="max-w-3xl">
+          <span class="section-kicker">SK-01 // KOREA AI-DRIVEN INTERNATIONAL TRADE &amp; ORIGINATION ARCHITECTURE</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] m-0 leading-snug">
+            Replacing Sequential Export Friction with Quantum Simultaneity &amp; Asset-Light Korean Brand Origination.
+          </h2>
+          <p class="text-sm text-slate-600 mt-3 mb-0 leading-relaxed">
+            Traditional trading companies get trapped in Newtonian delays (<em>Sourcing &rarr; Inventory Lock-Up &rarr; Customs &rarr; 90-Day Payment Risk</em>). Reborn under the <strong>*SC Signal Star</strong> doctrine (<em>One Task, Multi Outcomes</em>), <strong>SISTAR Korea Co., Ltd.</strong> orchestrates verified Korean innovations across global markets without owning heavy factories—operating five specialized AI trade divisions:
+          </p>
+        </div>
+
+        <!-- Global AI Trade Origination Topology Diagram -->
+        <div class="border border-[#0B1F3A] bg-[#071529] p-2 sm:p-3 facility-photo-card">
+          <img src="./storage/diagram-sk-ai-trade-topology.svg" alt="SISTAR Korea Co., Ltd. Global AI Trade Origination Topology" class="w-full h-auto">
+        </div>
+
+        <!-- 5 Core AI & International Trading Divisions -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+          <article class="border border-[#DCE2EA] bg-white flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#0F766E]">DIV 01 • SCARLET AI TRADE</div>
+              <div class="p-4 space-y-2">
+                <h3 class="text-sm font-bold text-[#0B1F3A] m-0">Autonomous B2B Export Desk</h3>
+                <p class="text-xs text-slate-600 m-0 leading-relaxed">24/7 multilingual B2B negotiation via <em>Ms. Scarlet</em>, automated HS-code &amp; landed-cost quoting, and container-scale Volume-Wise Deals on <span class="notranslate">scarlet-ai.sistarcompany.com</span>.</p>
+              </div>
+            </div>
+            <div class="px-4 py-2 bg-[#FAFCFF] border-t border-slate-100 font-mono-tech text-[10px] text-[#0F766E] font-semibold">45%–65% Target Trade GM</div>
+          </article>
+
+          <article class="border border-[#DCE2EA] bg-white flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#0284C7]">DIV 02 • BRAND SOURCING</div>
+              <div class="p-4 space-y-2">
+                <h3 class="text-sm font-bold text-[#0B1F3A] m-0">Korean Alliance Origination</h3>
+                <p class="text-xs text-slate-600 m-0 leading-relaxed">Curates and exports category-leading Korean products (<span class="notranslate">CHD Medics, Prunus, Dazzle Petfood, Sismii</span> &amp; green-bio innovators) through exclusive ASEAN/global distribution mandates.</p>
+              </div>
+            </div>
+            <div class="px-4 py-2 bg-[#FAFCFF] border-t border-slate-100 font-mono-tech text-[10px] text-[#0284C7] font-semibold">Zero Factory CapEx Burden</div>
+          </article>
+
+          <article class="border border-[#DCE2EA] bg-white flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#B45309]">DIV 03 • TRADE FINTECH</div>
+              <div class="p-4 space-y-2">
+                <h3 class="text-sm font-bold text-[#0B1F3A] m-0">K-SURE BNPL &amp; Offsetting</h3>
+                <p class="text-xs text-slate-600 m-0 leading-relaxed">Structures Korean export credit guarantees (K-SURE) with regional B2B BNPL and 4-Way <em>Qubit Offsetting</em>—paying Korean suppliers upfront at B/L while granting buyers 30–60d terms.</p>
+              </div>
+            </div>
+            <div class="px-4 py-2 bg-[#FAFCFF] border-t border-slate-100 font-mono-tech text-[10px] text-[#B45309] font-semibold">Zero Balance-Sheet Default</div>
+          </article>
+
+          <article class="border border-[#DCE2EA] bg-white flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#1D4ED8]">DIV 04 • BUY4ME DEMAND</div>
+              <div class="p-4 space-y-2">
+                <h3 class="text-sm font-bold text-[#0B1F3A] m-0">Pre-Order &amp; Resell Engine</h3>
+                <p class="text-xs text-slate-600 m-0 leading-relaxed">Aggregates cross-border distributor and clinic demand via <em>Buy4Me</em> (50% advance deposit tunneling), <em>SisCart</em> zero-wastage resell, and 70/30 PG fee cashback splits.</p>
+              </div>
+            </div>
+            <div class="px-4 py-2 bg-[#FAFCFF] border-t border-slate-100 font-mono-tech text-[10px] text-[#1D4ED8] font-semibold">Pre-Funded Export Runs</div>
+          </article>
+
+          <article class="border border-[#DCE2EA] bg-white flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="px-3 py-2 bg-[#F8FAFC] border-b border-slate-100 font-mono-tech text-[10.5px] font-bold text-[#0B1F3A]">DIV 05 • AI ENTERPRISE OS</div>
+              <div class="p-4 space-y-2">
+                <h3 class="text-sm font-bold text-[#0B1F3A] m-0">Intelligence-Core &amp; SaaS</h3>
+                <p class="text-xs text-slate-600 m-0 leading-relaxed">Korea AI engineering command operating <em>Company RAG</em>, <em>Qubit ERP</em>, <em>Overnight Data Factory</em>, and commercializing <em>Cosmo Seed™</em> B2B models via <span class="notranslate">qubit-biz.sistarcompany.com</span>.</p>
+              </div>
+            </div>
+            <div class="px-4 py-2 bg-[#FAFCFF] border-t border-slate-100 font-mono-tech text-[10px] text-slate-600 font-semibold">75%–85% SaaS / OS Margin</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEC 02: 24/7 INTELLIGENCE-CORE & KOREA CORPORATE SEPARATION ================= -->
+    <section id="ai-engine" class="py-16 lg:py-20 bg-[#F4F6F9] hairline-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-8">
+            <span class="section-kicker">SK-02 // 24/7 UNMANNED AI ENGINE ROOM &amp; DUAL-ENTITY GOVERNANCE IN KOREA</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] m-0 leading-snug">
+              Vibe Working in Action: Humans Focus on Strategic Insight (&ldquo;One Spark&rdquo;); Autonomous AI Executes Global Trade Operations 24/7.
+            </h2>
+          </div>
+          <div class="lg:col-span-4 lg:text-right font-mono-tech text-xs text-slate-600">
+            POWERED BY INTELLIGENCE-CORE // ZERO FIXED ADMIN OVERHEAD
+          </div>
+        </div>
+
+        <!-- A. 4-Pillar Unmanned AI Trade Operating System -->
+        <div>
+          <div class="font-mono-tech text-xs font-bold text-[#0B1F3A] uppercase mb-3 flex items-center justify-between">
+            <span>A. 24/7 AUTONOMOUS OPERATING PIPELINE (SENSE &rarr; THINK &rarr; GOVERN &rarr; CREATE)</span>
+            <a href="https://intelligence-core.sistarcompany.com/" target="_blank" rel="noopener" class="text-[#0284C7] underline">intelligence-core.sistarcompany.com -&gt;</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-white border border-[#DCE2EA] p-5 facility-photo-card space-y-2">
+              <div class="font-mono-tech text-[10.5px] font-bold text-[#0F766E]">ENGINE 01 • 22:00 – 08:00 KST</div>
+              <h3 class="text-base font-bold text-[#0B1F3A] m-0">Overnight Data Factory</h3>
+              <p class="text-xs text-slate-600 m-0 leading-relaxed">Unmanned nocturnal crawlers harvest global B2B buyer leads, regional competitor SKUs, FX spreads, and tariff shifts across 8 countries before morning stand-up.</p>
+            </div>
+            <div class="bg-white border border-[#DCE2EA] p-5 facility-photo-card space-y-2">
+              <div class="font-mono-tech text-[10.5px] font-bold text-[#0284C7]">ENGINE 02 • ZERO HALLUCINATION</div>
+              <h3 class="text-base font-bold text-[#0B1F3A] m-0">Exo-Brain &amp; Company RAG</h3>
+              <p class="text-xs text-slate-600 m-0 leading-relaxed">Codifies 20+ years of cross-border customs, RCEP / IK-CEPA / AKFTA origin rules, APQA/BPOM dossiers, and pricing formulas into an auditable corporate brain.</p>
+            </div>
+            <div class="bg-white border border-[#DCE2EA] p-5 facility-photo-card space-y-2">
+              <div class="font-mono-tech text-[10.5px] font-bold text-[#B45309]">ENGINE 03 • AUTONOMOUS LEDGER</div>
+              <h3 class="text-base font-bold text-[#0B1F3A] m-0">c.a.n. &amp; Qubit ERP</h3>
+              <p class="text-xs text-slate-600 m-0 leading-relaxed">A single executive directive in <em>CEO ActionNote (c.a.n.)</em> triggers automated proforma invoicing, split PG settlements, and 30% net-profit sharing for <em>SISTAR Challengers</em>.</p>
+            </div>
+            <div class="bg-white border border-[#DCE2EA] p-5 facility-photo-card space-y-2">
+              <div class="font-mono-tech text-[10.5px] font-bold text-[#1D4ED8]">ENGINE 04 • MULTILINGUAL FORGE</div>
+              <h3 class="text-base font-bold text-[#0B1F3A] m-0">SISTAR Studio &amp; Web Builder</h3>
+              <p class="text-xs text-slate-600 m-0 leading-relaxed">Automatically generates 10 daily multilingual B2B marketing packages per vertical and clones 6-language semantic export portals (EN/KR/ID/VN/CN/JP) within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- B. Strict Corporate Role Separation in South Korea -->
+        <div class="border-2 border-[#0B1F3A] bg-white p-6 sm:p-7">
+          <div class="font-mono-tech text-xs font-bold text-[#0F766E] mb-2">B. CLEAR GOVERNANCE SEPARATION IN KOREA // TRADING INTELLIGENCE VS. PHYSICAL MANUFACTURING</div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-2">
+            <div class="p-5 bg-[#F0FDFA] border-l-4 border-[#0F766E] space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-mono-tech text-[11px] font-bold text-[#0F766E]">THIS ENTITY • ASSET-LIGHT AI &amp; GLOBAL TRADE HQ</span>
+                <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-[#0B1F3A] text-teal-300 font-bold">sistarcompany.com/sistar-korea</span>
+              </div>
+              <h3 class="text-lg font-bold text-[#0B1F3A] m-0">SISTAR Korea Co., Ltd.</h3>
+              <p class="text-xs text-slate-700 m-0 leading-relaxed">
+                Dedicated 100% to <strong>international B2B trading, third-party Korean brand origination, K-SURE export trade finance, and *SC AI platform operations</strong>. Zero factory ownership allows agile multi-industry scaling across pet nutrition, veterinary clinical imports, K-beauty, ag-tech, and enterprise AI SaaS.
+              </p>
+            </div>
+            <div class="p-5 bg-[#F8FAFC] border-l-4 border-slate-400 space-y-2 flex flex-col justify-between">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono-tech text-[11px] font-bold text-slate-600">SEPARATE SISTER ENTITY • DEDICATED GMP / IVD PLANTS</span>
+                  <span class="font-mono-tech text-[10px] px-2 py-0.5 bg-slate-200 text-slate-700 font-bold">sistarcompany.com/sistar-bh-korea</span>
+                </div>
+                <h3 class="text-lg font-bold text-[#0B1F3A] m-0">SISTAR BH Korea Co., Ltd.</h3>
+                <p class="text-xs text-slate-600 m-0 leading-relaxed">
+                  Independently operates 25+ year In-Vitro Diagnostics (IVD), medical device cleanrooms, KVGMP veterinary manufacturing, and the Vietnam SHTP factory (<span class="notranslate">DFU</span>)—acting as a specialized manufacturing supplier alongside external Korean alliance partners.
+                </p>
+              </div>
+              <div class="pt-2">
+                <a href="https://sistarcompany.com/sistar-bh-korea/" class="font-mono-tech text-[11px] font-bold text-[#0B1F3A] underline hover:text-[#0F766E]">View Manufacturing Sister Entity (SISTAR BH Korea) -&gt;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEC 03: EXPORT VERTICALS & K-SURE TRADE EXECUTION MATRIX ================= -->
+    <section id="trade-finance" class="py-16 lg:py-20 bg-white hairline-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl">
+          <span class="section-kicker !text-[#0284C7]">SK-03 // KOREAN EXPORT VERTICALS &amp; QUANTUM TRADE CLEARING MATRIX</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] m-0 leading-snug">
+            One AI Trading Engine Originating Five High-Margin Korean Export Verticals Worldwide.
+          </h2>
+          <p class="text-sm text-slate-600 mt-3 mb-0 leading-relaxed">
+            By pairing preferential Korean FTA treaties (<strong>RCEP, IK-CEPA, AKFTA, KORUS</strong>) with pre-aggregated overseas buyer deposits and K-SURE credit insurance, <strong>SISTAR Korea Co., Ltd.</strong> exports proven Korean products directly to onshore distribution hubs:
+          </p>
+        </div>
+
+        <div class="overflow-x-auto border border-[#DCE2EA]">
+          <div class="bg-[#0B1F3A] text-white px-5 py-3 flex flex-wrap items-center justify-between gap-2">
+            <span class="font-mono-tech text-xs font-semibold">ACTIVE KOREAN EXPORT ORIGINATION &amp; AI TRADE PORTFOLIO (SISTAR KOREA CO., LTD.)</span>
+            <span class="font-mono-tech text-[11px] text-teal-300">RCEP / IK-CEPA TARIFF TUNNELING • t = 0 SETTLEMENT</span>
+          </div>
+          <table class="clinical-table">
+            <thead>
+              <tr>
+                <th>Export Vertical &amp; *SC Arena</th>
+                <th>Korean Brand &amp; Sourcing Scope</th>
+                <th>AI &amp; Trade Finance Mechanism</th>
+                <th>Primary Overseas Channels</th>
+              </tr>
+            </thead>
+            <tbody class="text-xs">
+              <tr>
+                <td class="font-bold text-[#0F766E]">01. Veterinary Hospital Specialties<br><span class="font-mono-tech text-[10px] text-slate-500">SISTAR MedIX • CHD Medics</span></td>
+                <td>Hospital-exclusive Korean prescription diets (<span class="notranslate">Dr. Healmedix, ACAN, Anoredix</span>), <span class="notranslate">Prunus</span> dermatology, and <span class="notranslate">SISTAR MedIX</span> clinical lines.</td>
+                <td>APQA CFS export dossier alignment + K-SURE B2B BNPL + <em>Scarlet Vet CDSS</em> recurring clinic reorder lock-in.</td>
+                <td>Licensed veterinary hospitals &amp; regional vet distributors (45%–65% protected clinic margin).</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#0284C7]">02. Companion Pet Nutrition<br><span class="font-mono-tech text-[10px] text-slate-500">SISPet Inc. • Dazzle Petfood</span></td>
+                <td>100% Korean HACCP real-meat nutrition (<span class="notranslate">Dazzle</span> 2nd-Gen low-temp soft food, Lamb &amp; Rice dry diets, functional treats &amp; localized micro-sachets).</td>
+                <td>Authorized RCEP Exporter 0%–5% tariff tunneling + <em>Buy4Me</em> container volume pooling + tropical sub-pack preservation.</td>
+                <td><span class="notranslate">sispet.sistarcompany.com</span>, modern pet retail chains, grooming academies &amp; ASEAN e-commerce.</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#1D4ED8]">03. K-Beauty, Derma &amp; Bio-Wellness<br><span class="font-mono-tech text-[10px] text-slate-500">Sismii • SisProteins</span></td>
+                <td>Korean clinical dermo-cosmetics, bioactive peptide/protein formulations, and standardized functional wellness SKUs.</td>
+                <td><em>SISTAR Studio</em> automated live-commerce content + BPOM/international regulatory registration &amp; 70/30 PG split settlement.</td>
+                <td>Cross-border D2C/B2B marketplaces, <span class="notranslate">mall.sisTV</span> live commerce &amp; specialty retail franchises.</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#2E6455]">04. Agentic Ag-Tech &amp; Bio-Inputs<br><span class="font-mono-tech text-[10px] text-slate-500">CosmoSeed Inc. • scarlet.ai</span></td>
+                <td>Origin-verified Korean specialty crops (<span class="notranslate">sisFarm Verify</span> Yield-Lock QR), Spirulina green-bio materials, RaaS robotics &amp; 5-Tier 3D spatial displays.</td>
+                <td>Two-track separation: <span class="notranslate">CosmoSeed</span> runs Agentic OS while <span class="notranslate">SISTAR Korea / scarlet.ai</span> clears global B2B off-take &amp; hardware export.</td>
+                <td>Global food/cosmetic/pet bio-material buyers, B2G smart-farm venues &amp; RaaS venture partners.</td>
+              </tr>
+              <tr>
+                <td class="font-bold text-[#B45309]">05. Enterprise AI SaaS &amp; Fintech<br><span class="font-mono-tech text-[10px] text-slate-500">Qubit-Biz • Challengers</span></td>
+                <td>Commercial licensing of <em>Qubit ERP</em>, <em>Exo-Brain RAG</em>, 24h Venture Cloning Web Builder, and <em>Cosmo Seed™</em> business models.</td>
+                <td>Zero-CapEx SaaS subscriptions + 4-Way <em>Qubit Offsetting</em> barter clearing + S1–S6 <em>SISTAR Challengers</em> profit-sharing franchises.</td>
+                <td>Global SMEs, trade alliances (IATA &amp; IADA), and cross-border venture operators across 8 hubs.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEC 04: DIRECT INTERNATIONAL SUBSIDIARIES & 8-BASE GLOBAL NETWORK ================= -->
+    <section id="global-branches" class="py-16 lg:py-20 bg-[#F4F6F9] hairline-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl">
+          <span class="section-kicker !text-[#B45309]">SK-04 // DIRECT INTERNATIONAL SUBSIDIARIES &amp; 8-BASE GLOBAL CORRIDORS</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#0B1F3A] m-0 leading-snug">
+            Korean Export Origination Connected Directly to Our Licensed Onshore Distribution Corporations.
+          </h2>
+          <p class="text-sm text-slate-600 mt-3 mb-0 leading-relaxed">
+            Unlike export brokers who lose visibility at the port of Busan, <strong>SISTAR Korea Co., Ltd.</strong> ships directly into <strong>*SC - SISTAR COMPANY</strong>'s own licensed onshore subsidiaries and international nodes—controlling customs clearance, cold-chain logistics, and last-mile B2B collection end to end:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Corridor 1: PT. SISTAR Indonesia -->
+          <article class="bg-white border-2 border-[#0F766E] flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="relative h-52 overflow-hidden bg-slate-900">
+                <img src="./storage/branch-indonesia-hub.jpg" alt="PT. SISTAR Indonesia Operations" class="w-full h-full object-cover">
+                <div class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B1F3A]/90 text-teal-300 font-mono-tech text-[10.5px] font-bold">INDONESIA ONSHORE ANCHOR • 13+ YRS</div>
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="font-mono-tech text-[11px] font-bold text-[#0F766E]">KOREA &rarr; INDONESIA CORRIDOR // [SC.ID]</div>
+                <h3 class="text-xl font-bold text-[#0B1F3A] m-0 notranslate">PT. SISTAR Indonesia</h3>
+                <p class="text-xs text-slate-600 leading-relaxed m-0">
+                  Direct IK-CEPA &amp; RCEP export destination serving 270M+ ASEAN consumers through <strong>5 nationwide CDOB distribution hubs</strong>, <strong>S-Quick cold-chain fleet</strong>, <strong>9 business divisions</strong>, and <strong>6 unified digital marketplaces</strong>.
+                </p>
+                <ul class="text-xs text-slate-700 space-y-1 pl-4 m-0 pt-1">
+                  <li><strong>Licensed MAH Importer:</strong> Kementan (Ditjen PKH), BPOM &amp; Halal registration.</li>
+                  <li><strong>Omnichannel Reach:</strong> PDHI veterinary hospitals, modern pet retail &amp; QRIS PG clearing.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="p-5 bg-[#F0FDFA] border-t border-[#DCE2EA]">
+              <a href="https://sistarcompany.com/pt-sistar-indonesia/" class="btn-primary-clinical !bg-[#0F766E] !border-[#0F766E] w-full text-center !text-xs">
+                Open PT. SISTAR Indonesia Dossier -&gt;
+              </a>
+            </div>
+          </article>
+
+          <!-- Corridor 2: SISTAR Vietnam Inc. -->
+          <article class="bg-white border-2 border-[#0284C7] flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="relative h-52 overflow-hidden bg-slate-900">
+                <img src="./storage/branch-vietnam-hq.jpg" alt="SISTAR Vietnam Ho Chi Minh City & Hanoi" class="w-full h-full object-cover">
+                <div class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B1F3A]/90 text-sky-300 font-mono-tech text-[10.5px] font-bold">VIETNAM HCMC &amp; HANOI • 15+ YRS</div>
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="font-mono-tech text-[11px] font-bold text-[#0284C7]">KOREA &rarr; INDOCHINA CORRIDOR // [SC.VN]</div>
+                <h3 class="text-xl font-bold text-[#0B1F3A] m-0 notranslate">SISTAR Vietnam Inc.</h3>
+                <p class="text-xs text-slate-600 leading-relaxed m-0">
+                  15+ year nationwide distribution powerhouse covering all 63 Vietnamese provinces from dual offices in <strong>Ho Chi Minh City</strong> and <strong>Hanoi</strong>, paired with agile AI/software challenger cohorts.
+                </p>
+                <ul class="text-xs text-slate-700 space-y-1 pl-4 m-0 pt-1">
+                  <li><strong>High-Velocity B2B Rails:</strong> Veterinary clinics, hospital networks &amp; food-safety export QA.</li>
+                  <li><strong>AKFTA / VKFTA Advantage:</strong> Streamlined Korea-to-Vietnam bilateral customs execution.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="p-5 bg-[#F0F9FF] border-t border-[#DCE2EA]">
+              <a href="https://sistar.com.vn/" target="_blank" rel="noopener" class="btn-primary-clinical !bg-[#0284C7] !border-[#0284C7] w-full text-center !text-xs">
+                Open Official SISTAR Vietnam (sistar.com.vn) -&gt;
+              </a>
+            </div>
+          </article>
+
+          <!-- Corridor 3: *SC 8-Base Global Command -->
+          <article class="bg-white border-2 border-[#B45309] flex flex-col justify-between facility-photo-card">
+            <div>
+              <div class="relative h-52 overflow-hidden bg-slate-900">
+                <img src="./storage/branch-global-intl.jpg" alt="SISTAR International 8-Node Network" class="w-full h-full object-cover">
+                <div class="absolute top-3 left-3 px-2.5 py-1 bg-[#0B1F3A]/90 text-amber-300 font-mono-tech text-[10.5px] font-bold">8 GLOBAL BASES • IATA &amp; IADA</div>
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="font-mono-tech text-[11px] font-bold text-[#B45309]">BORDERLESS 8-HUB SPACESHIP // [*SC INT'L]</div>
+                <h3 class="text-xl font-bold text-[#0B1F3A] m-0 notranslate">*SC 8-Node Trade Matrix</h3>
+                <p class="text-xs text-slate-600 leading-relaxed m-0">
+                  <strong>SISTAR Korea Co., Ltd.</strong> serves as Node 01 (<span class="font-mono-tech">SC.KR</span>), synchronizing cross-border trade, AI SaaS, and federated alliances across all eight international bases:
+                </p>
+                <div class="grid grid-cols-2 gap-1.5 font-mono-tech text-[11px] pt-1 text-slate-800">
+                  <div class="p-1.5 bg-[#F0FDFA] border border-teal-400"><strong>01 SC Korea</strong> (AI Trade)</div>
+                  <div class="p-1.5 bg-[#F8FAFC] border border-slate-200"><strong>02 SC Indonesia</strong> (+PT)</div>
+                  <div class="p-1.5 bg-[#F8FAFC] border border-slate-200"><strong>03 SC Vietnam</strong> (+Inc)</div>
+                  <div class="p-1.5 bg-[#F8FAFC] border border-slate-200"><strong>04 SC Singapore</strong> (Fin)</div>
+                  <div class="p-1.5 bg-[#F8FAFC] border border-slate-200"><strong>05 SC China</strong> (Supply)</div>
+                  <div class="p-1.5 bg-[#F8FAFC] border border-slate-200"><strong>06 SC Japan</strong> (Brand)</div>
+                  <div class="p-1.5 bg-[#FDF8F0] border border-amber-300"><strong>07 SC USA</strong> (Global B2B)</div>
+                  <div class="p-1.5 bg-[#F8FAFC] border border-slate-200"><strong>08 SC India</strong> (Bio/Herb)</div>
+                </div>
+              </div>
+            </div>
+            <div class="p-5 bg-[#FDF8F0] border-t border-[#DCE2EA]">
+              <a href="https://sistarcompany.com/02_sistar-intl/" target="_blank" rel="noopener" class="btn-primary-clinical !bg-[#B45309] !border-[#B45309] w-full text-center !text-xs">
+                Open *SC Int'l 8-Base Command -&gt;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEC 05: EXECUTIVE PARTNERSHIP CTA ================= -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-[#0B1F3A] text-white p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-2.5">
+            <div class="font-mono-tech text-xs text-teal-300">EXPORT KOREAN INNOVATION OR SOURCE VIA AI // SISTAR KOREA CO., LTD. [SC.KR]</div>
+            <h2 class="text-2xl sm:text-3xl font-bold m-0">Scale Across 8 Global Markets with *SC's AI-Driven Korean Trading Headquarters.</h2>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed m-0">
+              Whether you are a <strong>Korean brand/manufacturer</strong> seeking turnkey ASEAN &amp; global B2B export with upfront settlement, or an <strong>overseas importer/distributor</strong> sourcing verified Korean healthcare, pet nutrition, K-beauty, and ag-tech via <strong>Scarlet AI</strong>, connect directly with <strong>SISTAR Korea Co., Ltd.</strong>
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+            <a href="https://proposal.sistarcompany.com/" target="_blank" rel="noopener" class="btn-primary-clinical !bg-[#0F766E] !border-[#0F766E] text-center">
+              View Proposals for Partnership -&gt;
+            </a>
+            <a href="https://partnership.sistarcompany.com/" target="_blank" rel="noopener" class="btn-outline-clinical text-center !text-xs">
+              Connect with *SC Global Trade Desk -&gt;
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer>&copy; SC Korea Ltd. &bull; Official Operating Entity of *SC (SISTAR Company) &bull; sc@sistarcompany.com</footer>
+
+  <!-- ================= STANDALONE *SC CORPORATE FOOTER ================= -->
+  <footer class="bg-[#071529] text-slate-400 border-t border-slate-800 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 text-xs">
+      <div class="space-y-1.5">
+        <div class="font-mono-tech font-bold text-white text-sm">SISTAR Korea Co., Ltd. <span class="text-teal-300">[SC.KR / AI-Driven International Trade HQ]</span></div>
+        <div>Official Korean Flagship Trading &amp; AI Origination Corporation of <a href="https://sistarcompany.com/" class="text-slate-200 underline hover:text-teal-300">*SC - SISTAR COMPANY</a></div>
+        <div class="font-mono-tech text-[11px] text-slate-500">Contact: sc@sistarcompany.com | Qubit Algorithm™ • Intelligence-Core • Scarlet AI • K-SURE Export Finance</div>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 font-mono-tech text-[11px]">
+        <a href="https://sistarcompany.com/sistar-bh-korea/" class="text-slate-300 hover:text-white no-underline">SISTAR BH Korea Co., Ltd.</a>
+        <span class="text-slate-700">•</span>
+        <a href="https://sistarcompany.com/pt-sistar-indonesia/" class="text-slate-300 hover:text-white no-underline">PT. SISTAR Indonesia</a>
+        <span class="text-slate-700">•</span>
+        <a href="https://sistar.com.vn/" target="_blank" rel="noopener" class="text-slate-300 hover:text-white no-underline">SISTAR Vietnam Inc.</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
