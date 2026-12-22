@@ -92,7 +92,7 @@
           </div>
           <div class="pt-2 border-t border-slate-300 flex justify-between items-center font-mono-tech text-[10px]">
             <div><strong class="text-[#0B1F3A] text-xs font-sans">Dennii Ku</strong> | CEO, SISTAR MedIX (*SC)</div>
-            <span class="text-[#0F766E]">denniiku@sistarcompany.com</span>
+            <span class="text-[#0F766E]">sc@sistarcompany.com</span>
           </div>
         </div>
         <div class="lg:col-span-6 flex flex-col justify-between gap-2.5">

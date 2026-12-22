@@ -383,7 +383,7 @@
           <div class="bg-[#0B1F3A] text-white p-4 space-y-2 flex-1 flex flex-col justify-between">
             <div class="flex items-center justify-between border-b border-slate-700 pb-2"><div><div class="text-lg font-bold notranslate">SISTAR <span class="text-teal-400">MedIX</span> &amp; SISPET</div><div class="font-mono-tech text-[10px] text-teal-300 notranslate">*SC - SISTAR COMPANY | SISTAR Bio Health Korea</div></div><span class="font-mono-tech text-[10px] px-2.5 py-1 bg-[#0F766E] font-bold">5–7d DHL/FedEx Samples</span></div>
             <div class="grid grid-cols-2 gap-3 font-mono-tech text-[11px]">
-              <div><div class="text-[9.5px] text-slate-400">CEO</div><div class="text-sm font-bold font-sans notranslate">Dennii Ku</div><div>denniiku@sistarcompany.com</div><div>+82 10 2840 0485</div></div>
+              <div><div class="text-[9.5px] text-slate-400">CEO</div><div class="text-sm font-bold font-sans notranslate">Dennii Ku</div><div>sc@sistarcompany.com</div><div>+82 10 2840 0485</div></div>
               <div><div class="text-[9.5px] text-slate-400">EXPORT DESKS</div><div class="text-teal-300">sistar-medix@sistarcompany.com</div><div class="text-emerald-300">sispet@sistarcompany.com</div><div>sistar-medix.sistarcompany.com</div></div>
             </div>
           </div>

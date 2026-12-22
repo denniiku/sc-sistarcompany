@@ -206,7 +206,7 @@
           <div class="font-mono-tech text-[11px] font-semibold text-white uppercase tracking-wider mb-2.5">Global B2B Export Desk</div>
           <div class="text-slate-300 font-semibold notranslate" translate="no">CEO: Dennii Ku</div>
           <div class="font-mono-tech text-slate-400 notranslate" translate="no">MedIX: <a href="mailto:sistar-medix@sistarcompany.com" class="text-teal-300 hover:underline">sistar-medix@sistarcompany.com</a></div>
-          <div class="font-mono-tech text-slate-400 notranslate" translate="no">CEO: <a href="mailto:denniiku@sistarcompany.com" class="text-slate-200 hover:underline">denniiku@sistarcompany.com</a></div>
+          <div class="font-mono-tech text-slate-400 notranslate" translate="no">CEO: <a href="mailto:sc@sistarcompany.com" class="text-slate-200 hover:underline">sc@sistarcompany.com</a></div>
           <div class="font-mono-tech text-slate-400 notranslate" translate="no">WhatsApp: <a href="tel:+821028400485" class="text-slate-200 hover:underline">+82 10 2840 0485</a></div>
         </div>
       </div>

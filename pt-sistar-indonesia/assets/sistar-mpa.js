@@ -240,7 +240,7 @@
                 '<h4><span class="lang-id">Kantor &amp; Kontak Eksekutif</span><span class="lang-en">Offices &amp; Executive Contact</span></h4>' +
                 '<p style="margin:0 0 8px;line-height:1.55;"><strong><span class="lang-id">Hub Greater Jakarta / BSD:</span><span class="lang-en">Greater Jakarta / BSD Hub:</span></strong><br>Sunburst CBD Lot 1.8 &amp; Roseville SOHO #S0707, Serpong, Tangerang Selatan, Banten</p>' +
                 '<p style="margin:0 0 10px;line-height:1.55;"><strong><span class="lang-id">Kantor Bandung (Jawa Barat):</span><span class="lang-en">Bandung West Java Office:</span></strong><br>Jl. Setrasari Kulon 1 No. 3, Bandung 40152</p>' +
-                '<p style="margin:0;line-height:1.6;">Email: <a href="mailto:denny@sistarcompany.com" style="color:#FCD34D;">denny@sistarcompany.com</a><br>WhatsApp ID: +62 813-9441-1002<br>Korea Desk: +82 10-2840-0485</p>' +
+                '<p style="margin:0;line-height:1.6;">Email: <a href="mailto:sc@sistarcompany.com" style="color:#FCD34D;">sc@sistarcompany.com</a><br>WhatsApp ID: +62 813-9441-1002<br>Korea Desk: +82 10-2840-0485</p>' +
               '</div>' +
             '</div>' +
             '<div class="sc-footer-bottom">' +
