@@ -19,8 +19,8 @@
       en: 'Integrated 6-Division Business Ecosystem (One Health, Pet Care & AI Commerce) | PT. SISTAR Indonesia'
     },
     'bisnis-digital.html': {
-      id: 'Biondi Indonesia, *SC Intelligence-Core & Qubit Algorithm™ — Solusi Pengembangan IT & AI Enterprise | PT. SISTAR Indonesia',
-      en: 'Biondi Indonesia, *SC Intelligence-Core & Qubit Algorithm™ — Enterprise IT & AI Development Services | PT. SISTAR Indonesia'
+      id: 'Biondi Indonesia, *SC Intelligence-Core & Platform Otak AI Nasional — Solusi Pengembangan IT & AI | PT. SISTAR Indonesia',
+      en: 'Biondi Indonesia, *SC Intelligence-Core & Nationwide AI Brain Platform — Enterprise IT & AI Services | PT. SISTAR Indonesia'
     },
     'bisnis-sispharm.html': {
       id: 'SISPharm — Kesehatan Ternak, Vaksin Biologis & Biosekuriti | PT. SISTAR Indonesia',

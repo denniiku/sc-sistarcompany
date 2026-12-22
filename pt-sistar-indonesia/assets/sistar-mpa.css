@@ -1928,3 +1928,276 @@ section[id], article[id], div[id] {
     grid-template-columns: 1fr;
   }
 }
+/* =====================================================================
+   [ENTERPRISE_AI_PORTAL_V14] Biondi x Intelligence-Core x Brain Platform
+   ===================================================================== */
+.sc-ai-catbar {
+  background: var(--sc-emerald-950);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.28);
+  padding: 11px 0;
+}
+.sc-ai-catlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.sc-ai-catlink {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.sc-ai-catlink:hover {
+  background: var(--sc-gold-500);
+  color: #FFFFFF;
+  border-color: var(--sc-gold-400);
+}
+.sc-ai-catlink.highlight-pill {
+  background: rgba(217, 119, 6, 0.22);
+  border-color: rgba(251, 191, 36, 0.55);
+  color: #FDE68A;
+}
+
+.sc-formula-ribbon {
+  background: linear-gradient(90deg, rgba(217, 119, 6, 0.22), rgba(19, 117, 93, 0.28));
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-radius: 14px;
+  padding: 18px 24px;
+  margin-top: 26px;
+  font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.94rem;
+  color: #FEF3C7;
+  line-height: 1.65;
+}
+.sc-arch-board {
+  background: linear-gradient(155deg, #031B15 0%, #072F25 60%, #0A3E30 100%);
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  border-radius: var(--sc-radius-lg);
+  padding: 36px;
+  color: #FFFFFF;
+  box-shadow: var(--sc-shadow-lg);
+  margin: 34px 0;
+}
+.sc-arch-vs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 24px;
+  margin-top: 20px;
+}
+.sc-arch-panel {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 24px;
+}
+.sc-arch-panel.quantum-active {
+  background: linear-gradient(145deg, rgba(19, 117, 93, 0.28), rgba(217, 119, 6, 0.16));
+  border: 1.5px solid rgba(245, 158, 11, 0.55);
+}
+.sc-arch-panel h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 800;
+  margin: 0 0 12px;
+  color: #FDE68A;
+}
+.sc-flow-chain {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 14px 0;
+}
+.sc-flow-node {
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.79rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #E2E8F0;
+}
+.sc-flow-node.gold-node {
+  background: rgba(217, 119, 6, 0.26);
+  border-color: rgba(251, 191, 36, 0.65);
+  color: #FEF3C7;
+}
+
+/* Nationwide AI Brain Platform 3-Visual Showcase Cards */
+.sc-brain-trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 32px 0;
+}
+.sc-brain-card {
+  background: var(--sc-white);
+  border: 1px solid var(--sc-border);
+  border-top: 4px solid var(--sc-gold-500);
+  border-radius: var(--sc-radius-md);
+  overflow: hidden;
+  box-shadow: var(--sc-shadow-md);
+  display: flex;
+  flex-direction: column;
+}
+.sc-brain-card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.sc-brain-body {
+  padding: 24px;
+  flex: 1;
+}
+.sc-brain-body h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: var(--sc-emerald-900);
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
+.sc-brain-body p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--sc-slate-700);
+  line-height: 1.72;
+}
+
+/* 4-Pillar Intelligence-Core Deep Cards */
+.sc-pillar-4-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+.sc-ic-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--sc-radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.sc-ic-card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-bottom: 2px solid rgba(245, 158, 11, 0.45);
+}
+.sc-ic-body {
+  padding: 26px 28px;
+  flex: 1;
+}
+.sc-ic-kicker {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #FBBF24;
+  margin-bottom: 6px;
+  display: block;
+}
+.sc-ic-body h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.24rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 12px;
+}
+.sc-ic-body p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.86);
+  line-height: 1.75;
+  margin: 0 0 14px;
+}
+.sc-ic-modules {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 12px;
+}
+.sc-ic-tag {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(167, 243, 208, 0.13);
+  border: 1px solid rgba(167, 243, 208, 0.35);
+  color: #A7F3D0;
+}
+
+/* 6 Enterprise IT & AI Service Cards */
+.sc-service-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.sc-service-card {
+  background: var(--sc-white);
+  border: 1px solid var(--sc-border);
+  border-top: 5px solid var(--sc-emerald-800);
+  border-radius: var(--sc-radius-md);
+  padding: 28px 26px;
+  box-shadow: var(--sc-shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+.sc-service-card.featured-srv {
+  border-top-color: var(--sc-gold-500);
+  background: linear-gradient(155deg, #FFFFFF 0%, #FFFDF7 100%);
+}
+.sc-srv-code {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--sc-gold-600);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.sc-service-card h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.16rem;
+  font-weight: 800;
+  color: var(--sc-emerald-900);
+  margin: 0 0 12px;
+  line-height: 1.34;
+}
+.sc-service-card p {
+  font-size: 0.94rem;
+  color: var(--sc-slate-700);
+  line-height: 1.74;
+  margin: 0 0 16px;
+  flex-grow: 1;
+}
+.sc-srv-stack {
+  padding-top: 14px;
+  border-top: 1px solid var(--sc-border);
+  font-size: 0.82rem;
+  color: var(--sc-emerald-800);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.sc-gallery-light-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 14px;
+}
+
+@media (max-width: 1100px) {
+  .sc-arch-vs-grid, .sc-brain-trio, .sc-pillar-4-grid, .sc-service-grid-3, .sc-gallery-light-3 {
+    grid-template-columns: 1fr;
+  }
+}
