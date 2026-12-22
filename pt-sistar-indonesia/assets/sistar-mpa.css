@@ -2201,3 +2201,166 @@ section[id], article[id], div[id] {
     grid-template-columns: 1fr;
   }
 }
+/* =====================================================================
+   [BIONDI_PAGE_SCOPED_NAV_AND_SRV_IMG_V15]
+   1) Scope 3rd-tier fixed navigation ONLY to bisnis-digital.html
+   2) Upgraded Visual Service Cards (SERVICE 01..06 with 16:9 Real-Use Photos)
+   ===================================================================== */
+body:not(.page-biondi-ai) .sc-subnav-bar {
+  position: relative !important;
+  top: auto !important;
+  box-shadow: none;
+}
+
+body.page-biondi-ai .sc-biondi-sticky-subheaders {
+  position: fixed;
+  top: var(--sc-fixed-nav-h, 115px);
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 9850;
+  box-shadow: 0 10px 26px rgba(3, 27, 21, 0.18);
+}
+body.page-biondi-ai .sc-subnav-bar {
+  position: relative !important;
+  top: auto !important;
+  padding: 8px 0;
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: none;
+}
+body.page-biondi-ai .sc-subnav-pill {
+  padding: 5px 12px;
+  font-size: 0.78rem;
+}
+body.page-biondi-ai .sc-ai-catbar {
+  background: var(--sc-emerald-950);
+  border-bottom: 1.5px solid rgba(245, 158, 11, 0.38);
+  padding: 8px 0;
+}
+body.page-biondi-ai .sc-ai-catlinks {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  align-items: center;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+body.page-biondi-ai .sc-ai-catlinks::-webkit-scrollbar {
+  display: none;
+}
+body.page-biondi-ai .sc-ai-catlink {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 5px 11px;
+  border-radius: 7px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.84);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: all 0.18s ease;
+}
+body.page-biondi-ai .sc-ai-catlink:hover,
+body.page-biondi-ai .sc-ai-catlink.active-sec {
+  background: var(--sc-gold-500);
+  color: #FFFFFF;
+  border-color: #FBBF24;
+  box-shadow: 0 2px 10px rgba(217, 119, 6, 0.35);
+}
+body.page-biondi-ai .sc-ai-catlink.highlight-pill {
+  border-color: rgba(251, 191, 36, 0.55);
+  color: #FDE68A;
+}
+body.page-biondi-ai .sc-ai-catlink.highlight-pill.active-sec {
+  color: #FFFFFF;
+}
+body.page-biondi-ai {
+  padding-top: var(--sc-total-top-offset, 204px) !important;
+}
+body.page-biondi-ai section[id],
+body.page-biondi-ai article[id],
+body.page-biondi-ai div[id] {
+  scroll-margin-top: calc(var(--sc-total-top-offset, 204px) + 18px) !important;
+}
+
+.sc-brain-trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 32px 0;
+}
+.sc-brain-card {
+  background: var(--sc-white);
+  border: 1px solid var(--sc-border);
+  border-top: 4px solid var(--sc-gold-500);
+  border-radius: var(--sc-radius-md);
+  overflow: hidden;
+  box-shadow: var(--sc-shadow-md);
+  display: flex;
+  flex-direction: column;
+}
+.sc-brain-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.sc-brain-body { padding: 24px; flex: 1; }
+.sc-brain-body h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: var(--sc-emerald-900);
+  margin: 0 0 10px;
+  line-height: 1.35;
+}
+.sc-brain-body p { margin: 0; font-size: 0.94rem; color: var(--sc-slate-700); line-height: 1.72; }
+.sc-gallery-light-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.sc-service-card.has-visual {
+  padding: 0;
+  overflow: hidden;
+}
+.sc-srv-visual {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-bottom: 1px solid var(--sc-border);
+  background: var(--sc-emerald-950);
+}
+.sc-srv-visual img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.sc-service-card.has-visual:hover .sc-srv-visual img {
+  transform: scale(1.03);
+}
+.sc-srv-badge-overlay {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(3, 27, 21, 0.88);
+  color: #FDE68A;
+  border: 1px solid rgba(245, 158, 11, 0.5);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+.sc-srv-content {
+  padding: 24px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+@media (max-width: 1100px) {
+  .sc-brain-trio, .sc-gallery-light-3 { grid-template-columns: 1fr; }
+}

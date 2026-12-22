@@ -102,13 +102,14 @@
   // Apply immediately before DOM paint
   applyLang(getSavedLang());
 
-  function syncFixedNavOffset() {
+    function syncFixedNavOffset() {
     var hm = document.getElementById('sc-shared-header');
-    if (hm) {
-      var h = hm.offsetHeight;
-      if (h > 40) {
-        document.documentElement.style.setProperty('--sc-fixed-nav-h', h + 'px');
-      }
+    var sub = document.getElementById('sc-biondi-subheaders');
+    var h1 = hm ? hm.offsetHeight : 0;
+    var h2 = sub ? sub.offsetHeight : 0;
+    if (h1 > 40) {
+      document.documentElement.style.setProperty('--sc-fixed-nav-h', h1 + 'px');
+      document.documentElement.style.setProperty('--sc-total-top-offset', (h1 + h2) + 'px');
     }
   }
 
@@ -255,8 +256,11 @@
     syncFixedNavOffset();
     window.addEventListener('resize', syncFixedNavOffset);
     window.addEventListener('load', syncFixedNavOffset);
-    if (window.ResizeObserver && headerMount) {
-      new ResizeObserver(syncFixedNavOffset).observe(headerMount);
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(syncFixedNavOffset);
+      if (headerMount) ro.observe(headerMount);
+      var subMount = document.getElementById('sc-biondi-subheaders');
+      if (subMount) ro.observe(subMount);
     }
 
     document.querySelectorAll('.sc-lang-btn').forEach(function (btn) {
