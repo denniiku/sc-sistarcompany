@@ -196,12 +196,8 @@
                 '</div>' +
               '</li>' +
               '<li class="sc-nav-item"><a href="logistik-cdob.html" class="sc-nav-link ' + (cur === 'logistik-cdob.html' ? 'active' : '') + '"><span class="lang-id">Logistik &amp; CDOB</span><span class="lang-en">Logistics &amp; CDOB</span></a></li>' +
-              '<li class="sc-nav-item"><a href="kemitraan.html" class="sc-nav-link ' + (cur === 'kemitraan.html' ? 'active' : '') + '"><span class="lang-id">Kemitraan B2B</span><span class="lang-en">B2B Partnership</span></a></li>' +
+              '<li class="sc-nav-item"><a href="kemitraan.html" class="sc-nav-link ' + (cur === 'kemitraan.html' ? 'active' : '') + '"><span class="lang-id">Kemitraan</span><span class="lang-en">Partnership</span></a></li>' +
             '</ul>' +
-            '<a href="kemitraan.html" class="sc-nav-cta">' +
-              '<span class="lang-id">Jajaki Kemitraan →</span>' +
-              '<span class="lang-en">Partner With Us →</span>' +
-            '</a>' +
           '</div>' +
         '</header>';
     }
