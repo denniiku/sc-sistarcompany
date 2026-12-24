@@ -3,857 +3,342 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <title>*SC | SISTAR CRM — Autonomous Data Factory, RAG &amp; Multi-Agent Conversion Engine</title>
-  <meta name="description" content="*SC - FOUNDER PROJECTS: In-Depth Business Plan (01-09). Dual-Return Execution across Track I (AI Infrastructure) and Track II (High-Margin Commercial Verticals)." />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Report",
-    "name": "*SC | SISTAR CRM",
-    "description": "*SC - FOUNDER PROJECTS: In-Depth Business Plan (01-09). Dual-Return Execution across Track I (AI Infrastructure) and Track II (High-Margin Commercial Verticals).",
-    "publisher": {
-      "@type": "Organization",
-      "name": "*SC | SISTAR CRM",
-      "url": "https://sistarcompany.com"
-    }
-  }
-  </script>
-    <script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>SISTAR CRM & Partner Ledger | Closed-Loop B2B, Clinic & Cold-Chain Reorder Intelligence — *SC</title>
+  <meta name="description" content="SISTAR CRM connects veterinary clinic POS/EMR terminals, cold-chain lot data loggers, 3-channel price governance, and 70/30 PG reorder cashback credits directly to Qubit ERP." />
+  <link rel="canonical" href="https://sistarcompany.com/01_sc/11_sistar-crm/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"SISTAR CRM — Closed-Loop Veterinary Clinic, Wholesale & Cold-Chain Reorder Orchestration","url":"https://sistarcompany.com/01_sc/11_sistar-crm/","publisher":{"@type":"Organization","name":"*SC (SISTAR Company)","url":"https://sistarcompany.com/"}}</script>
+  <script>
     (function() {
       var p = location.pathname.replace(/\\/g, "/");
       var base = "/common_assets/";
       if (location.protocol === "file:") {
         var i = p.toLowerCase().indexOf("/sc_web/");
-        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "./common_assets/";
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../../common_assets/";
       }
-      document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.3\">");
-      document.write("<script src=\"" + base + "nav_new.js?v=2.3\" defer><\/script><script src=\"" + base + "sc_translator.js?v=5.0\" defer><\/script>");
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
     })();
   </script>
-<style>@media(max-width:768px){body.sc-nav-open,}    /* === SPACIOUS 2-COLUMN EDITORIAL & PURE WHITE PDF OVERRIDE === */
-    .sc-sec {
-      padding: 68px 0 !important;
-      border-bottom: 1.5px solid rgba(15, 23, 42, 0.14) !important;
-    }
-    .sc-lead {
-      margin-bottom: 36px !important;
-      line-height: 1.85 !important;
-    }
-    .sc-p {
-      line-height: 1.82 !important;
-      margin-bottom: 16px !important;
-    }
-    /* 모든 3열, 4열, 5열을 여유로운 2열(한 줄에 2단락, 아래에 2단락)로 통일 */
-    .sc-grid-3,
-    .sc-grid-4,
-    .sc-grid-5 {
-      display: grid !important;
-      grid-template-columns: repeat(2, 1fr) !important;
-      column-gap: 48px !important;
-      row-gap: 38px !important;
-      margin-top: 32px !important;
-      margin-bottom: 24px !important;
-    }
-    .sc-grid-2 {
-      display: grid !important;
-      grid-template-columns: repeat(2, 1fr) !important;
-      column-gap: 48px !important;
-      row-gap: 38px !important;
-      margin-top: 32px !important;
-      margin-bottom: 24px !important;
-    }
-    @media (max-width: 760px) {
-      .sc-grid-2, .sc-grid-3, .sc-grid-4, .sc-grid-5 {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    .sc-card-line,
-    .sc-card-emerald {
-      padding-top: 22px !important;
-      padding-bottom: 10px !important;
-    }
-    .sc-h2 {
-      margin-top: 12px !important;
-      margin-bottom: 20px !important;
-    }
-    /* 프로젝트 블록 간 간격 대폭 확대 */
-    h2.sc-h2[style*="margin-top:40px"] {
-      margin-top: 76px !important;
-      padding-top: 44px !important;
-      border-top: 1px solid rgba(15, 23, 42, 0.14) !important;
-    }
-    .sc-svg-frame {
-      margin: 40px 0 !important;
-      padding: 30px !important;
-    }
-    .sc-callout {
-      margin-top: 40px !important;
-      padding: 22px 26px !important;
-    }
-
-    /* === PDF / PRINT: 100% PURE WHITE BACKGROUND & GENEROUS MULTI-PAGE PAGINATION === */
-    @page {
-      size: A4 portrait;
-      margin: 18mm 16mm;
-    }
-    @media print {
-      
-      #sc-left-nav, .sc-action-btns, .sc-nav-toggle, .sc-top-bar {
-        display: none !important;
-      }
-      body.sc-nav-open, body.sc-nav-folded, body {
-        padding-left: 0 !important;
-        margin: 0 !important;
-        background: #ffffff !important;
-      }
-      main, .sc-prd-page {
-        opacity: 1 !important;
-        max-width: 100% !important;
-        width: 100% !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        background: #ffffff !important;
-      }
-      .sc-svg-frame {
-        background: #f8fafc !important;
-        border: 1.5px solid #cbd5e1 !important;
-        margin: 28px 0 !important;
-      }
-      .sc-callout {
-        background: #f8fafc !important;
-      }
-      .sc-phrase-pill {
-        background: #f1f5f9 !important;
-      }
-      /* 각 대섹션(.sc-sec)과 짝수/홀수 프로젝트 단위로 넉넉하게 새 페이지 시작 */
-      .sc-sec {
-        padding: 28px 0 !important;
-        border-bottom: none !important;
-        page-break-after: always !important;
-        break-after: page !important;
-      }
-      .sc-sec:last-of-type {
-        page-break-after: auto !important;
-        break-after: auto !important;
-      }
-      .sc-page-break {
-        page-break-before: always !important;
-        break-before: page !important;
-        margin-top: 0 !important;
-        padding-top: 16px !important;
-        border-top: none !important;
-      }
-      .sc-grid-2, .sc-grid-3, .sc-grid-4, .sc-grid-5 {
-        grid-template-columns: repeat(2, 1fr) !important;
-        column-gap: 32px !important;
-        row-gap: 28px !important;
-        margin-top: 22px !important;
-      }
-      .sc-card-line, .sc-card-emerald, .sc-svg-frame, .sc-callout, .sc-table tr {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-      }
-      h1, h2, h3, h4, .sc-kicker {
-        break-after: avoid !important;
-        page-break-after: avoid !important;
-      }
-    }
-  
-    .sc-monograph, .sc-chapter { background: transparent !important; border: none !important; box-shadow: none !important; backdrop-filter: none !important; padding-left: 0 !important; padding-right: 0 !important; }
-  
-    .sc-kpi-strip { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-    .sc-kpi-cell, .sc-exec-hero > * { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
-    @media (max-width: 640px) { .sc-kpi-strip { grid-template-columns: 1fr; } }
-  </style>
-  
   <style>
-    .sc-prd-page {
-      box-sizing: border-box;
-      width: 100%;
-      max-width: min(1400px, 95%);
-      padding: clamp(36px, 4.5vh, 64px) clamp(24px, 4vw, 68px) 120px;
-      font-family: "Inter", sans-serif;
-      color: #0f172a;
-    }
-    main h1, main h2, main h3, main h4,
-    main p, main .sc-lead, main .sc-p,
-    main .sc-route, main .sc-sec,
-    main .sc-card-line, main .sc-card-emerald {
-      margin-left: 0 !important;
-      padding-left: 0 !important;
-      text-indent: 0 !important;
-      text-align: left !important;
-    }
-    .sc-top-bar {
+    .s6-top-bar {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 20px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid rgba(15, 23, 42, 0.15);
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
     }
-    .sc-route {
-      font-family: "Space Grotesk", sans-serif;
+    .s6-top-bar .sc-route { margin-bottom: 0 !important; }
+    .s6-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #0f766e;
+      background: rgba(22, 135, 101, 0.08);
+      border: 1px solid rgba(22, 135, 101, 0.22);
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .s6-h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.08rem, 3.6vw, 3rem);
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.16 !important;
+      letter-spacing: -0.03em;
+      margin: 0 0 18px 0 !important;
+    }
+    .s6-accent { color: #0f766e; }
+    .s6-lead {
+      font-size: 1.04rem;
+      line-height: 1.82 !important;
+      color: #334155;
+      max-width: 80ch;
+      margin: 0 0 24px 0 !important;
+    }
+    .s6-sec {
+      margin-top: 68px !important;
+      padding-top: 52px !important;
+      border-top: 1px solid #e2e8f0;
+    }
+    .s6-kicker {
+      display: block;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #168765;
+      margin-bottom: 10px;
+    }
+    .s6-h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.5rem, 2.4vw, 2.02rem);
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.25 !important;
+      letter-spacing: -0.022em;
+      margin: 0 0 16px 0 !important;
+    }
+    .s6-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      background: #0f172a;
+      color: #ffffff !important;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none !important;
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+    .s6-btn-primary:hover { background: #168765; transform: translateY(-1px); }
+    .s6-btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: #ffffff;
+      color: #0f172a !important;
+      border: 1px solid #cbd5e1;
+      font-family: 'Space Grotesk', sans-serif;
       font-size: 0.88rem;
       font-weight: 600;
-      color: #475569;
-      letter-spacing: 0.04em;
-      margin: 0;
+      border-radius: 10px;
+      text-decoration: none !important;
+      transition: border-color 0.18s ease, color 0.18s ease;
     }
-    .sc-action-btns { display: flex; gap: 10px; }
-    .sc-btn-pdf {
-      display: inline-flex;
-      align-items: center;
+    .s6-btn-outline:hover { border-color: #168765; color: #0f766e !important; }
+
+    /* Heritage Timeline Cards */
+    .s6-era-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 1100px) {
+      .s6-era-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .s6-era-grid { grid-template-columns: 1fr; }
+    }
+    .s6-era-card {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid #168765;
+      border-radius: 13px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
       gap: 8px;
-      padding: 9px 18px;
-      background: #0f172a;
-      color: #ffffff !important;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.85rem;
-      font-weight: 600;
-      border-radius: 6px;
-      text-decoration: none;
-      cursor: pointer;
-      border: none;
     }
-    .sc-btn-pdf.emerald { background: #0f5132; }
-    .sc-sec {
-      padding: 44px 0;
-      border-bottom: 1.5px solid rgba(15, 23, 42, 0.16);
-    }
-    .sc-sec:last-of-type { border-bottom: none; }
-    .sc-kicker {
-      display: inline-block;
-      font-family: "Space Grotesk", sans-serif;
+    .s6-era-card.navy { border-top-color: #0f172a; }
+    .s6-era-year {
+      font-family: 'Space Grotesk', monospace;
       font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #0f5132;
-      background: rgba(22, 135, 101, 0.15);
-      padding: 5px 12px;
-      border-radius: 4px;
-      margin: 0 0 14px 0;
+      color: #0f766e;
     }
-    .sc-hero-singleline {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(1.5rem, 2.65vw, 2.65rem);
-      font-weight: 700;
-      color: #0f172a;
-      letter-spacing: -0.025em;
-      line-height: 1.15;
-      margin: 0 0 16px 0;
-      white-space: nowrap;
-    }
-    @media (max-width: 900px) { .sc-hero-singleline { white-space: normal; } }
-    .sc-key-phrases {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 0 0 24px 0;
-    }
-    .sc-phrase-pill {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #0f172a;
-      background: rgba(255, 255, 255, 0.45);
-      border: 1px solid rgba(15, 23, 42, 0.2);
-      padding: 4px 11px;
-      border-radius: 4px;
-    }
-    .sc-h2 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: clamp(1.5rem, 2.25vw, 2.0rem);
-      font-weight: 700;
-      color: #0f172a;
-      letter-spacing: -0.02em;
-      line-height: 1.22;
-      margin: 0 0 14px 0;
-    }
-    .sc-h3 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.12rem;
-      font-weight: 700;
-      color: #0f172a;
-      margin: 0 0 8px 0;
-      line-height: 1.35;
-    }
-    .sc-lead {
-      font-size: clamp(1.04rem, 1.22vw, 1.15rem);
-      line-height: 1.75;
-      color: #1e293b;
-      margin: 0 0 24px 0;
-      max-width: 100%;
-    }
-    .sc-p {
-      font-size: 0.96rem;
-      line-height: 1.75;
-      color: #334155;
-      margin: 0 0 12px 0;
-    }
-    .sc-p:last-child { margin-bottom: 0; }
-    .sc-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 22px; }
-    .sc-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 22px; }
-    .sc-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 22px; }
-    .sc-grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 22px; }
-    @media (max-width: 1100px) {
-      .sc-grid-5 { grid-template-columns: repeat(3, 1fr); }
-      .sc-grid-4 { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 760px) {
-      .sc-grid-2, .sc-grid-3, .sc-grid-4, .sc-grid-5 { grid-template-columns: 1fr; }
-    }
-    .sc-card-line {
-      padding-top: 16px !important;
-      border-top: 2px solid rgba(15, 23, 42, 0.25) !important;
-    }
-    .sc-card-emerald {
-      padding-top: 16px !important;
-      border-top: 3px solid #168765 !important;
-    }
-    .sc-num-label {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: #0f5132;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 6px;
-    }
-    .sc-callout {
-      margin-top: 24px;
-      margin-left: 0 !important;
-      padding: 16px 22px 16px 18px !important;
-      border-left: 4px solid #0f5132;
-      background: rgba(255, 255, 255, 0.34);
+    .s6-era-title {
+      font-family: 'Space Grotesk', sans-serif;
       font-size: 0.98rem;
-      font-weight: 500;
-      color: #0f172a;
-      line-height: 1.68;
-    }
-    .sc-list {
-      margin: 8px 0 0 0 !important;
-      padding-left: 1.2rem !important;
-      line-height: 1.75;
-      color: #334155;
-      font-size: 0.95rem;
-    }
-    .sc-list li { margin-bottom: 6px; }
-    .sc-svg-frame {
-      width: 100%;
-      margin: 26px 0;
-      padding: 22px;
-      box-sizing: border-box;
-      border-top: 2.5px solid #0f172a;
-      border-bottom: 1px solid rgba(15, 23, 42, 0.2);
-      background: rgba(255, 255, 255, 0.35);
-      border-radius: 6px;
-    }
-    .sc-svg-frame svg { width: 100%; height: auto; display: block; }
-    .sc-table-wrap { width: 100%; overflow-x: auto; margin-top: 20px; }
-    .sc-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.93rem; }
-    .sc-table th {
-      font-family: "Space Grotesk", sans-serif;
       font-weight: 700;
       color: #0f172a;
-      padding: 12px 14px 12px 0;
-      border-bottom: 2px solid #0f172a;
-      background: rgba(255, 255, 255, 0.25);
+      line-height: 1.3;
     }
-    .sc-table td {
-      padding: 12px 14px 12px 0;
-      border-bottom: 1px solid rgba(15, 23, 42, 0.15);
-      color: #1e293b;
-      vertical-align: top;
-      line-height: 1.55;
-    }
-    .sc-table tr.highlight-row td {
-      font-weight: 600;
-      color: #0f5132;
-      background: rgba(22, 135, 101, 0.08);
-    }
-    @page { size: A4 portrait; margin: 12mm 14mm; }
-    @media print {
-      html, body {
-        background: linear-gradient(to right, #f0acf7, #acf7f0, #f7f0ac) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-      #sc-left-nav, .sc-action-btns, .sc-nav-toggle { display: none !important; }
-      body.sc-nav-open, body.sc-nav-folded, body { padding-left: 0 !important; margin: 0 !important; }
-      main, .sc-prd-page { opacity: 1 !important; max-width: 100% !important; width: 100% !important; padding: 0 !important; margin: 0 !important; }
-      .sc-hero-singleline { font-size: 18.5pt !important; white-space: nowrap !important; }
-      .sc-sec { padding: 20px 0 !important; }
-      .sc-card-line, .sc-card-emerald, .sc-svg-frame, .sc-callout, .sc-table tr {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-      }
-      h1, h2, h3, h4, .sc-kicker {
-        break-after: avoid !important;
-        page-break-after: avoid !important;
-      }
-    }
-      /* === SPACIOUS 2-COLUMN EDITORIAL & PURE WHITE PDF OVERRIDE === */
-    .sc-sec {
-      padding: 68px 0 !important;
-      border-bottom: 1.5px solid rgba(15, 23, 42, 0.14) !important;
-    }
-    .sc-lead {
-      margin-bottom: 36px !important;
-      line-height: 1.85 !important;
-    }
-    .sc-p {
-      line-height: 1.82 !important;
-      margin-bottom: 16px !important;
-    }
-    /* 모든 3열, 4열, 5열을 여유로운 2열(한 줄에 2단락, 아래에 2단락)로 통일 */
-    .sc-grid-3,
-    .sc-grid-4,
-    .sc-grid-5 {
-      display: grid !important;
-      grid-template-columns: repeat(2, 1fr) !important;
-      column-gap: 48px !important;
-      row-gap: 38px !important;
-      margin-top: 32px !important;
-      margin-bottom: 24px !important;
-    }
-    .sc-grid-2 {
-      display: grid !important;
-      grid-template-columns: repeat(2, 1fr) !important;
-      column-gap: 48px !important;
-      row-gap: 38px !important;
-      margin-top: 32px !important;
-      margin-bottom: 24px !important;
-    }
-    @media (max-width: 760px) {
-      .sc-grid-2, .sc-grid-3, .sc-grid-4, .sc-grid-5 {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    .sc-card-line,
-    .sc-card-emerald {
-      padding-top: 22px !important;
-      padding-bottom: 10px !important;
-    }
-    .sc-h2 {
-      margin-top: 12px !important;
-      margin-bottom: 20px !important;
-    }
-    /* 프로젝트 블록 간 간격 대폭 확대 */
-    h2.sc-h2[style*="margin-top:40px"] {
-      margin-top: 76px !important;
-      padding-top: 44px !important;
-      border-top: 1px solid rgba(15, 23, 42, 0.14) !important;
-    }
-    .sc-svg-frame {
-      margin: 40px 0 !important;
-      padding: 30px !important;
-    }
-    .sc-callout {
-      margin-top: 40px !important;
-      padding: 22px 26px !important;
+    .s6-era-desc {
+      font-size: 0.81rem;
+      line-height: 1.54;
+      color: #475569;
     }
 
-    /* === PDF / PRINT: 100% PURE WHITE BACKGROUND & GENEROUS MULTI-PAGE PAGINATION === */
-    @page {
-      size: A4 portrait;
-      margin: 18mm 16mm;
-    }
-    @media print {
-      html, body {
-        background: #ffffff !important;
-        background-image: none !important;
-        color: #0f172a !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
-      #sc-left-nav, .sc-action-btns, .sc-nav-toggle, .sc-top-bar {
-        display: none !important;
-      }
-      body.sc-nav-open, body.sc-nav-folded, body {
-        padding-left: 0 !important;
-        margin: 0 !important;
-        background: #ffffff !important;
-      }
-      main, .sc-prd-page {
-        opacity: 1 !important;
-        max-width: 100% !important;
-        width: 100% !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        background: #ffffff !important;
-      }
-      .sc-svg-frame {
-        background: #f8fafc !important;
-        border: 1.5px solid #cbd5e1 !important;
-        margin: 28px 0 !important;
-      }
-      .sc-callout {
-        background: #f8fafc !important;
-      }
-      .sc-phrase-pill {
-        background: #f1f5f9 !important;
-      }
-      /* 각 대섹션(.sc-sec)과 짝수/홀수 프로젝트 단위로 넉넉하게 새 페이지 시작 */
-      .sc-sec {
-        padding: 28px 0 !important;
-        border-bottom: none !important;
-        page-break-after: always !important;
-        break-after: page !important;
-      }
-      .sc-sec:last-of-type {
-        page-break-after: auto !important;
-        break-after: auto !important;
-      }
-      .sc-page-break {
-        page-break-before: always !important;
-        break-before: page !important;
-        margin-top: 0 !important;
-        padding-top: 16px !important;
-        border-top: none !important;
-      }
-      .sc-grid-2, .sc-grid-3, .sc-grid-4, .sc-grid-5 {
-        grid-template-columns: repeat(2, 1fr) !important;
-        column-gap: 32px !important;
-        row-gap: 28px !important;
-        margin-top: 22px !important;
-      }
-      .sc-card-line, .sc-card-emerald, .sc-svg-frame, .sc-callout, .sc-table tr {
-        break-inside: avoid !important;
-        page-break-inside: avoid !important;
-      }
-      h1, h2, h3, h4, .sc-kicker {
-        break-after: avoid !important;
-        page-break-after: avoid !important;
-      }
-    }
-  </style>
-  <style id="sc-quantum-v6-css">
-    /* === V6 EXECUTIVE QUANTUM VISUAL UPGRADE === */
-    .sc-v6-banner {
-      background: linear-gradient(135deg, #090d16 0%, #0f172a 55%, #064e3b 100%);
-      border-radius: 16px;
-      padding: clamp(28px, 4vw, 44px);
-      color: #ffffff;
-      margin: 24px 0 40px 0;
-      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.18);
-      border: 1px solid rgba(74, 222, 128, 0.28);
-      position: relative;
-      overflow: hidden;
-    }
-    .sc-v6-banner-tag {
-      display: inline-block;
-      background: rgba(74, 222, 128, 0.15);
-      color: #4ade80;
-      border: 1px solid rgba(74, 222, 128, 0.4);
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-      text-transform: uppercase;
-    }
-    .sc-v6-banner h2 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(1.55rem, 2.5vw, 2.15rem);
-      font-weight: 700;
-      color: #ffffff !important;
-      margin: 0 0 14px 0 !important;
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-    }
-    .sc-v6-banner p {
-      font-family: 'Inter', sans-serif;
-      font-size: 1.05rem;
-      color: #e2e8f0 !important;
-      line-height: 1.75;
-      margin: 0 0 24px 0;
-      max-width: 92%;
-    }
-    .sc-v6-kpi-grid {
+    /* Channel Governance Cards */
+    .s6-chan-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
     }
     @media (max-width: 900px) {
-      .sc-v6-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .s6-chan-grid { grid-template-columns: 1fr; }
     }
-    .sc-v6-kpi-box {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 10px;
-      padding: 14px 16px;
+    .s6-chan-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #168765;
+      border-radius: 13px;
+      padding: 20px 22px;
     }
-    .sc-v6-kpi-num {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: #4ade80;
-      line-height: 1.15;
-      margin-bottom: 4px;
-    }
-    .sc-v6-kpi-lbl {
-      font-family: 'Inter', sans-serif;
-      font-size: 0.85rem;
-      color: #cbd5e1;
-      line-height: 1.4;
-    }
-    .sc-formula-card {
-      background: #0f172a;
-      color: #f8fafc;
-      border-radius: 12px;
-      padding: 22px 26px;
-      border-left: 4px solid #10b981;
-      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
-    }
-    .sc-formula-math {
-      font-family: 'Space Grotesk', monospace;
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: #38bdf8;
-      background: rgba(255, 255, 255, 0.06);
-      padding: 8px 12px;
-      border-radius: 6px;
-      margin: 10px 0 12px 0;
-      display: inline-block;
-    }
-    .sc-tier-header {
-      background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-      padding: 18px 26px;
-      border-radius: 12px;
-      margin: 16px 0 28px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-left: 6px solid #10b981;
-    }
-    .sc-tier-header.tier-2 { border-left-color: #3b82f6; }
-    .sc-tier-header.tier-3 { border-left-color: #14b8a6; }
-    .sc-tier-header.tier-4 { border-left-color: #a855f7; }
-    .sc-proj-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #0f172a;
-      color: #4ade80;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 6px;
-      margin-bottom: 8px;
-      letter-spacing: 0.05em;
-    }
-    @media print {
-      .sc-v6-banner, .sc-formula-card, .sc-tier-header {
-        background: #f8fafc !important;
-        color: #0f172a !important;
-        border: 1.5px solid #94a3b8 !important;
-        box-shadow: none !important;
-      }
-      .sc-v6-banner h2, .sc-v6-banner p, .sc-v6-kpi-num, .sc-v6-kpi-lbl, .sc-formula-math {
-        color: #0f172a !important;
-      }
-    }
+    .s6-chan-box.navy { border-left-color: #0f172a; }
   </style>
 </head>
 <body class="sc-nav-open">
-  <main class="sc-prd-page">
-    <div class="sc-top-bar">
+  <main class="sc-monograph">
+    <div class="s6-top-bar">
       <p class="sc-route">sistar company - *sc - sistar crm</p>
     </div>
 
-    <section class="sc-sec">
-      <div><span class="sc-kicker">AUTONOMOUS REVENUE OPERATIONS &bull; DATA FEEDING &amp; MULTI-AGENT CRM</span></div>
-      <h1 class="sc-hero-singleline">SISTAR CRM: From Manual Sales to 24/7 Autonomous Data Feeding</h1>
-
-      <div class="sc-key-phrases">
-        <span class="sc-phrase-pill">&ldquo;Marketing Era Is Over; Only Data Feeding Remains&rdquo;</span>
-        <span class="sc-phrase-pill">Overnight Data Factory (10 PM&ndash;8 AM)</span>
-        <span class="sc-phrase-pill">Ms. Scarlet 24/7 AI Closer</span>
-        <span class="sc-phrase-pill">Entangled with Qubit ERP &amp; c.a.n.</span>
-      </div>
-
-      <div class="sc-v6-banner">
-        <div class="sc-v6-banner-tag">QUANTUM REVENUE ENGINE &bull; ZERO-TOUCH LEAD TO CONTRACT</div>
-        <h2>Let Your AI Work for B2B Outreach, Negotiation, and Simultaneous Closing</h2>
-        <p>Traditional CRM systems are passive graveyards where human sales reps manually type notes. <strong>SISTAR CRM</strong> is an active, quantum-entangled <strong>Data Feeding &amp; Autonomous Conversion Engine</strong> powered by <strong>*SC AI Centers International</strong>. It harvests global B2B/D2C buyer intent overnight, enriches leads via our <strong>Company RAG Solution</strong>, and deploys <strong>Ms. Scarlet</strong> and specialized AI agents to negotiate and close deals at $t=0$.</p>
-        <div class="sc-v6-kpi-grid">
-          <div class="sc-v6-kpi-box">
-            <div class="sc-v6-kpi-num notranslate">10 PM &ndash; 8 AM</div>
-            <div class="sc-v6-kpi-lbl">Unmanned Nightly Lead Scraping &amp; RAG Intelligence Enrichment</div>
-          </div>
-          <div class="sc-v6-kpi-box">
-            <div class="sc-v6-kpi-num notranslate">6 Languages</div>
-            <div class="sc-v6-kpi-lbl">Simultaneous Autonomous Outreach &amp; Negotiation (EN/KR/ID/VN/CN/JP)</div>
-          </div>
-          <div class="sc-v6-kpi-box">
-            <div class="sc-v6-kpi-num notranslate">100% Synced</div>
-            <div class="sc-v6-kpi-lbl">Entangled with c.a.n. ActionNote, Qubit ERP &amp; Vet CDSS</div>
-          </div>
-          <div class="sc-v6-kpi-box">
-            <div class="sc-v6-kpi-num notranslate">$0 Ad Waste</div>
-            <div class="sc-v6-kpi-lbl">Precision Data-Feeding Replaces Expensive Blind Ad Spend</div>
-          </div>
+    <!-- HERO SPLIT -->
+    <header class="sc-editorial-split" style="margin-top:8px;">
+      <div>
+        <div class="s6-eyebrow notranslate" translate="no">*SC MONOGRAPH 09 &bull; TRANSACTION-LINKED PARTNER &amp; CLINIC CRM</div>
+        <h1 class="s6-h1">
+          <span class="notranslate">SISTAR CRM</span><br>
+          <span class="s6-accent">Where Clinic Counters, Cold-Chain Pallets &amp; Reorder Ledgers Sync Automatically.</span>
+        </h1>
+        <p class="s6-lead">
+          Conventional B2B CRMs function as passive address books requiring sales reps to type call notes manually—disconnected from actual warehouse lot expiry, cold-chain transit logs, or clinic prescription velocity. <strong>SISTAR CRM</strong> is wired directly into physical barcode/QR terminals, <strong>Petcentric Pro</strong> clinic EMRs, and <strong>Qubit ERP</strong>, turning real sell-through telemetry into automated replenishment and margin-protected account governance.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a href="../12_sistar-heritage/index.html" class="s6-btn-primary">Next: 25+ Yr SISTAR Heritage &rarr;</a>
+          <a href="https://scarlet-ai.sistarcompany.com/" class="s6-btn-outline">Explore Scarlet-AI Clearing</a>
         </div>
       </div>
 
-      <h2 class="sc-h2">1. The 4-Stage Autonomous SISTAR CRM Pipeline</h2>
-      <p class="sc-lead">SISTAR CRM connects directly with our <strong>15 Founder Projects</strong> so that every customer interaction across any vertical enriches the entire Signal Star Universe:</p>
-
-      <div class="sc-grid-2">
-        <div class="sc-card-line">
-          <div class="sc-num-label">STAGE 01 &bull; OVERNIGHT DATA FACTORY</div>
-          <h3 class="sc-h3">Automated B2B Lead Harvesting &amp; Intent Scraping</h3>
-          <p class="sc-p">Using <em>Browse AI</em>, <em>Apify</em>, and custom crawlers, our Data Factory scrapes veterinary clinics, regional wholesalers, e-commerce marketplaces, and trade registries nightly—extracting verified decision-maker contacts, SKU gaps, and pricing signals into centralized Google Workspace &amp; Vector DB tables.</p>
+      <figure class="sc-photo-card">
+        <div class="sc-photo-frame wide">
+          <img src="./storage/st06-gen-02-clinic-pos-counter.jpg" alt="Veterinary Clinic and B2B Pharmacy Counter with Dual-Screen POS, QR Stand, and Cordless Scanner" />
         </div>
-
-        <div class="sc-card-line">
-          <div class="sc-num-label">STAGE 02 &bull; COMPANY RAG ENRICHMENT</div>
-          <h3 class="sc-h3">Hyper-Personalized Proposal Package Generation</h3>
-          <p class="sc-p">Before any human wakes up, <strong>Project 02 (Company RAG Solution)</strong> cross-references scraped leads against our 20+ years of product catalogs, clinical data, and tariff tables—auto-generating tailored B2B proposal packages, volume-tiered pricing matrices, and ROI simulations.</p>
-        </div>
-
-        <div class="sc-card-emerald">
-          <div class="sc-num-label">STAGE 03 &bull; AGENT BUILDER &amp; MS. SCARLET</div>
-          <h3 class="sc-h3">24/7 Omnichannel Conversational Closing</h3>
-          <p class="sc-p"><strong>Project 03 (Agent Builder &amp; AI Secretary)</strong> dispatches hyper-personalized outreach across WhatsApp, Email, Instagram, and LinkedIn. Inbound inquiries are handled instantly by <em>Ms. Scarlet</em>, who negotiates volume discounts, aggregates <em>Buy4Me</em> group-buy intents, and locks in advance payments.</p>
-        </div>
-
-        <div class="sc-card-emerald">
-          <div class="sc-num-label">STAGE 04 &bull; QUANTUM ENTANGLEMENT SYNC</div>
-          <h3 class="sc-h3">Instant $t=0$ Trigger into Qubit ERP &amp; c.a.n.</h3>
-          <p class="sc-p">The moment a buyer or clinic confirms an order in SISTAR CRM, quantum entanglement triggers <strong>Project 01 (Qubit ERP)</strong> for invoicing/logistics, <strong>Project 04 (c.a.n.)</strong> for executive visibility, <strong>Project 09/11</strong> for ODM/import dispatch, and <strong>Project 15 (Marketing Package)</strong> for retention loops.</p>
-        </div>
-      </div>
-
-      
-  <div class="sc-pipeline-strip" aria-label="SISTAR CRM: From Manual Sales to 24/7 Autonomous Data Feeding execution pipeline">
-    <div class="sc-pipeline-step"><span class="sc-step-num">01 / CAPTURE</span><p class="sc-p">Partner and customer intent enters the shared relationship record.</p></div>
-    <div class="sc-pipeline-step"><span class="sc-step-num">02 / ENRICH</span><p class="sc-p">Company RAG and Qubit ERP resolve context and next actions.</p></div>
-    <div class="sc-pipeline-step"><span class="sc-step-num">03 / ENGAGE</span><p class="sc-p">AI agents prepare follow-up while people focus on decisions.</p></div>
-    <div class="sc-pipeline-step"><span class="sc-step-num">04 / LEARN</span><p class="sc-p">Deal outcomes and service history improve future routing.</p></div>
-  </div>
-  <div class="sc-compare-grid" aria-label="Legacy and *SC approach for SISTAR CRM: From Manual Sales to 24/7 Autonomous Data Feeding">
-    <div class="sc-compare-legacy"><h3>Legacy workflow</h3><p class="sc-p">Sequential sourcing, fragmented data, and settlement delays make every new market or project carry duplicated friction.</p></div>
-    <div class="sc-compare-quantum"><h3>*SC coordinated execution</h3><p class="sc-p">For SISTAR CRM: From Manual Sales to 24/7 Autonomous Data Feeding, the Qubit Algorithm&trade; and AI Intelligence-Core align demand, domain execution, and multi-party value realization through shared infrastructure.</p></div>
-  </div>
-<figure class="sc-svg-frame">
-        <svg viewBox="0 0 960 360" class="notranslate" translate="no" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SISTAR CRM 4-Stage Autonomous Pipeline from Nightly Scraping to t=0 Closing">
-  <defs><linearGradient id="sc-audit-01-sc-09-sistar-crm-index-html-1-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient><filter id="sc-audit-01-sc-09-sistar-crm-index-html-1-shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#020617" flood-opacity="0.28"/></filter><marker id="sc-audit-01-sc-09-sistar-crm-index-html-1-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#168765"/></marker></defs>
-          <rect width="960" height="320" rx="12" fill="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-bg)"/><g aria-hidden="true" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.12"><path d="M80 48V338 M200 48V338 M320 48V338 M440 48V338 M560 48V338 M680 48V338 M800 48V338 M920 48V338 M24 100H936 M24 160H936 M24 220H936 M24 280H936"/></g>
-          <text x="32" y="34" fill="#4ade80" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">ARCHITECTURAL DIAGRAM 01 • SISTAR CRM 24/7 AUTONOMOUS DATA-FEEDING &amp; CONVERSION PIPELINE</text>
-          <g font-family="Inter, sans-serif" text-anchor="middle">
-            <rect x="28" y="54" width="214" height="196" rx="8" fill="#1e293b" stroke="#4ade80" stroke-width="1.5" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="135" y="80" fill="#4ade80" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">STAGE 01 • 10 PM – 4 AM</text>
-            <text x="135" y="104" fill="#ffffff" font-size="11" font-weight="600">Overnight Data Factory</text>
-            <text x="135" y="128" fill="#cbd5e1" font-size="9.5">Browse AI • Apify • Crawlers</text>
-            <text x="135" y="148" fill="#94a3b8" font-size="9.5">Vet Clinics &amp; B2B Wholesalers</text>
-            <text x="135" y="168" fill="#94a3b8" font-size="9.5">SKU Gaps &amp; Price Signals</text>
-            <rect x="44" y="198" width="182" height="34" rx="5" fill="#064e3b" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="135" y="219" fill="#4ade80" font-size="10" font-weight="700">Verified Decision-Maker DB</text>
-
-            <rect x="256" y="54" width="214" height="196" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="363" y="80" fill="#38bdf8" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">STAGE 02 • 4 AM – 8 AM</text>
-            <text x="363" y="104" fill="#ffffff" font-size="11" font-weight="600">Company RAG Enrichment</text>
-            <text x="363" y="128" fill="#cbd5e1" font-size="9.5">20+ Yrs Catalogs &amp; Tariffs</text>
-            <text x="363" y="148" fill="#94a3b8" font-size="9.5">Volume-Tiered Pricing Matrix</text>
-            <text x="363" y="168" fill="#94a3b8" font-size="9.5">Custom B2B ROI Simulation</text>
-            <rect x="272" y="198" width="182" height="34" rx="5" fill="#0f172a" stroke="#38bdf8" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="363" y="219" fill="#38bdf8" font-size="10" font-weight="700">Tailored Proposal JSON</text>
-
-            <rect x="484" y="54" width="214" height="196" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1.6" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="591" y="80" fill="#34d399" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">STAGE 03 • 24/7 CLOSING</text>
-            <text x="591" y="104" fill="#ffffff" font-size="11" font-weight="600">Ms. Scarlet &amp; Agents</text>
-            <text x="591" y="128" fill="#a7f3d0" font-size="9.5">WhatsApp • Email • LinkedIn</text>
-            <text x="591" y="148" fill="#e2e8f0" font-size="9.5">6-Language Live Negotiation</text>
-            <text x="591" y="168" fill="#e2e8f0" font-size="9.5">Buy4Me Group-Buy Aggregation</text>
-            <rect x="500" y="198" width="182" height="34" rx="5" fill="#0f172a" stroke="#34d399" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="591" y="219" fill="#fde047" font-size="10" font-weight="700">50% Advance Deposit Lock</text>
-
-            <rect x="712" y="54" width="220" height="196" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.5" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="822" y="80" fill="#d8b4fe" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">STAGE 04 • t = 0 SYNC</text>
-            <text x="822" y="104" fill="#ffffff" font-size="11" font-weight="600">Entangled Fulfillment</text>
-            <text x="822" y="128" fill="#cbd5e1" font-size="9.5">FP-01 Qubit ERP Invoicing</text>
-            <text x="822" y="148" fill="#cbd5e1" font-size="9.5">FP-04 c.a.n. CEO Alert</text>
-            <text x="822" y="168" fill="#cbd5e1" font-size="9.5">FP-09/11 ODM &amp; Import Dispatch</text>
-            <rect x="728" y="198" width="188" height="34" rx="5" fill="#0f172a" stroke="#a855f7" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-            <text x="822" y="219" fill="#d8b4fe" font-size="10" font-weight="700">FP-15 Retention Loop</text>
-          </g>
-          <rect x="28" y="264" width="904" height="38" rx="6" fill="rgba(16,185,129,0.12)" stroke="#10b981" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-shadow)" />
-          <text x="480" y="288" fill="#4ade80" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">"THE MARKETING ERA IS OVER; ONLY PRECISION AI DATA FEEDING REMAINS" — NEAR-$0 CAC B2B &amp; D2C CONVERSION</text>
-        <path d="M24 350 C250 342 710 342 936 350" fill="none" stroke="#168765" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#sc-audit-01-sc-09-sistar-crm-index-html-1-arrow)" opacity="0.75" aria-label="Feedback loop"/>
-</svg>
+        <figcaption class="sc-photo-figcap">
+          <strong>Point-of-Care Telemetry Capture:</strong> Clinic pharmacy POS, QRIS payment stands, and barcode scanners capture real dispense velocity without manual spreadsheet entry.
+        </figcaption>
       </figure>
+    </header>
+
+    <!-- INFOGRAPHIC 01 (notranslate): 4-STEP CLOSED-LOOP CRM REORDER PIPELINE -->
+    <section class="sc-infographic notranslate" translate="no" aria-label="SISTAR CRM Four-Stage Reorder Pipeline">
+      <div class="sc-info-header">
+        <div>
+          <div class="sc-info-eyebrow">INFOGRAPHIC 01 // CLOSED-LOOP TELEMETRY-TO-RESTOCK PIPELINE</div>
+          <h2 class="sc-info-title">From Counter Scan &amp; Cold-Chain Logger to Automated Container Replenishment</h2>
+        </div>
+        <span style="font-family:'Space Grotesk',monospace;font-size:0.74rem;color:#168765;font-weight:700;">QUBIT ERP + MS. SCARLET SYNC</span>
+      </div>
+
+      <div class="sc-info-flow">
+        <div class="sc-flow-node">
+          <div class="sc-flow-step">01 &bull; CAPTURE</div>
+          <div class="sc-flow-head">POS, EMR &amp; QRIS Scan</div>
+          <div class="sc-flow-desc">Hospital dispenses, provincial B2B orders, and 6-marketplace checkouts log SKU velocity by account tier.</div>
+        </div>
+        <div class="sc-flow-node">
+          <div class="sc-flow-step">02 &bull; TRACE</div>
+          <div class="sc-flow-head">FEFO Lot &amp; Thermal Audit</div>
+          <div class="sc-flow-desc">Tracks batch expiration (First-Expired, First-Out) and +2&deg;C–8&deg;C cold-chain data-logger compliance across 5 hubs.</div>
+        </div>
+        <div class="sc-flow-node">
+          <div class="sc-flow-step">03 &bull; REWARD</div>
+          <div class="sc-flow-head">70% PG Reorder Wallet</div>
+          <div class="sc-flow-desc">Automatically credits 70% of saved gateway spread and RPF rebates into each partner's next-order balance.</div>
+        </div>
+        <div class="sc-flow-node">
+          <div class="sc-flow-step">04 &bull; RESTOCK</div>
+          <div class="sc-flow-head">Pre-Emptive B2B Dispatch</div>
+          <div class="sc-flow-desc"><em>Ms. Scarlet</em> sends pre-filled replenishment quotes and aggregates regional demand into fresh Korean FCL runs.</div>
+        </div>
+      </div>
     </section>
 
-    <section class="sc-sec">
-      <div><span class="sc-kicker">CROSS-PROJECT ENTANGLEMENT &bull; PARTNER &amp; INVESTOR VALUE CAPTURE</span></div>
-      <h2 class="sc-h2">2. Multi-Node Bell-State Entanglement &amp; Unit Economics</h2>
-      <p class="sc-lead">Every lead harvested and closed inside SISTAR CRM compounds across the 15 Founder Projects—turning a single customer acquisition event into multi-vertical lifetime value:</p>
+    <!-- SECTION 01: COLD-CHAIN LOT TRACEABILITY & HARDWARE TELEMETRY -->
+    <section class="s6-sec">
+      <span class="s6-kicker">01 // LOT-LEVEL TRACEABILITY &amp; PROACTIVE REPLENISHMENT</span>
+      <h2 class="s6-h2">Protecting Biological Potency &amp; Preventing Stock-Outs Across 8 Corridors</h2>
 
-      <figure class="sc-svg-frame">
-        <svg viewBox="0 0 960 360" class="notranslate" translate="no" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SISTAR CRM Bell-State Entanglement Across 15 Founder Projects">
-  <defs><linearGradient id="sc-audit-01-sc-09-sistar-crm-index-html-2-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient><filter id="sc-audit-01-sc-09-sistar-crm-index-html-2-shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#020617" flood-opacity="0.28"/></filter><marker id="sc-audit-01-sc-09-sistar-crm-index-html-2-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#168765"/></marker></defs>
-          <rect width="960" height="320" rx="12" fill="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-bg)"/><g aria-hidden="true" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.12"><path d="M80 48V338 M200 48V338 M320 48V338 M440 48V338 M560 48V338 M680 48V338 M800 48V338 M920 48V338 M24 100H936 M24 160H936 M24 220H936 M24 280H936"/></g>
-          <text x="32" y="34" fill="#38bdf8" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">ARCHITECTURAL DIAGRAM 02 • SISTAR CRM BELL-STATE ENTANGLEMENT MATRIX (ONE LEAD → FIVE REVENUE STREAMS)</text>
-          <g font-family="Inter, sans-serif" text-anchor="middle">
-            <rect x="34" y="60" width="240" height="224" rx="10" fill="#064e3b" stroke="#4ade80" stroke-width="1.8" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="154" y="96" fill="#4ade80" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">SISTAR CRM CORE</text>
-            <text x="154" y="122" fill="#ffffff" font-size="11">1 Verified Clinic or</text>
-            <text x="154" y="140" fill="#ffffff" font-size="11">B2B Distributor Onboarded</text>
-            <text x="154" y="168" fill="#fde047" font-size="10.5" font-weight="700">|Φ+⟩_AB = 1/√2(|00⟩ + |11⟩)</text>
-            <text x="154" y="196" fill="#a7f3d0" font-size="10">Zero Human Cold-Calling</text>
-            <text x="154" y="216" fill="#a7f3d0" font-size="10">Zero Paid-Ad Platform Tax</text>
-            <text x="154" y="246" fill="#4ade80" font-size="11" font-weight="700">CAC → Near $0</text>
+      <div class="sc-editorial-split reverse">
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st06-gen-03-pallet-datalogger.jpg" alt="Healthcare Export Pallet Equipped with Electronic Cold-Chain Temperature Logger and Handheld Scanner" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>Hardware-Linked Batch Governance:</strong> Serialized thermal barcode labels and electronic GPS/temperature loggers tie every pallet directly to the receiving clinic or dealer record.
+          </figcaption>
+        </figure>
 
-            <rect x="314" y="60" width="612" height="224" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="620" y="86" fill="#38bdf8" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700">5 SIMULTANEOUS DOWNSTREAM REVENUE &amp; DATA OUTCOMES AT t = 0</text>
-
-            <rect x="334" y="102" width="276" height="50" rx="6" fill="#0f172a" stroke="#4ade80" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="472" y="123" fill="#4ade80" font-size="10.5" font-weight="700">1. Scarlet Vet CDSS &amp; SaaS (FP-08)</text>
-            <text x="472" y="140" fill="#cbd5e1" font-size="9.5">Recurring Clinic Software &amp; Rx Capture</text>
-
-            <rect x="630" y="102" width="276" height="50" rx="6" fill="#0f172a" stroke="#38bdf8" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="768" y="123" fill="#38bdf8" font-size="10.5" font-weight="700">2. Auto Formulator &amp; Vet ODM (FP-07/09)</text>
-            <text x="768" y="140" fill="#cbd5e1" font-size="9.5">Co-Branded Sachet &amp; Hospital Supply</text>
-
-            <rect x="334" y="162" width="276" height="50" rx="6" fill="#0f172a" stroke="#34d399" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="472" y="183" fill="#34d399" font-size="10.5" font-weight="700">3. Direct B2B Container Trade (FP-11/13)</text>
-            <text x="472" y="200" fill="#cbd5e1" font-size="9.5">K-SURE BNPL &amp; 4-Way Qubit Offsetting</text>
-
-            <rect x="630" y="162" width="276" height="50" rx="6" fill="#0f172a" stroke="#a855f7" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="768" y="183" fill="#d8b4fe" font-size="10.5" font-weight="700">4. Daily 1 VIP Storefront Clone (FP-14)</text>
-            <text x="768" y="200" fill="#cbd5e1" font-size="9.5">Turnkey Partner Brand Portal &amp; Royalty</text>
-
-            <rect x="334" y="222" width="572" height="44" rx="6" fill="#064e3b" stroke="#fde047" filter="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-shadow)" />
-            <text x="620" y="242" fill="#fde047" font-size="10.5" font-weight="700">5. Qubit ERP &amp; Company RAG Feedback Loop (FP-01 &amp; FP-02)</text>
-            <text x="620" y="258" fill="#e2e8f0" font-size="9.5">Every Transaction Enriches Vector Memory &amp; Increases LTV/CAC Ratio Exponentially</text>
-          </g>
-        <path d="M24 350 C250 342 710 342 936 350" fill="none" stroke="#168765" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#sc-audit-01-sc-09-sistar-crm-index-html-2-arrow)" opacity="0.75" aria-label="Feedback loop"/>
-</svg>
-      </figure>
-
-      <div class="sc-grid-2">
-        <div class="sc-card-emerald">
-          <div class="sc-num-label">FOR GLOBAL BRAND &amp; CLINIC PARTNERS</div>
-          <h3 class="sc-h3">Plug Into a Live 6-Language B2B Conversion Pipeline</h3>
-          <p class="sc-p">Partner manufacturers and veterinary brands onboarded into *SC immediately access SISTAR CRM&rsquo;s overnight lead-harvesting factory and <em>Ms. Scarlet</em> 24/7 closing swarm—acquiring verified wholesale buyers across 8 countries without hiring an export sales team.</p>
+        <div>
+          <p>
+            In veterinary diagnostics, vaccines, and medicated dermatology, customer retention depends on physical reliability: products must arrive within validated temperature bounds and replenish before clinic shelves run dry.
+          </p>
+          <p>
+            <strong>SISTAR CRM</strong> links every B2B account—across <strong>SISTAR Korea Co., Ltd.</strong>, <a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener noreferrer" class="sc-pt-link notranslate">PT. SISTAR Indonesia</a>, and <strong>SISTAR Vietnam Inc.</strong>—to serialized batch numbers, 16-item COA certificates, and FEFO shelf-life timers. When a hospital's <em>OPTIBIO&trade;</em> diagnostic cartridge stock or <em>SISTAR MedIX</em> therapeutic inventory crosses its reorder threshold, the system prepares a one-tap restock draft complete with accumulated cashback credits.
+          </p>
         </div>
-        <div class="sc-card-line">
-          <div class="sc-num-label">FOR VENTURE &amp; INSTITUTIONAL INVESTORS</div>
-          <h3 class="sc-h3">Zero-CAC Scalability &amp; Compounding Data Moat</h3>
-          <p class="sc-p">While conventional SaaS and e-commerce startups burn 40&ndash;60% of raised capital on paid digital ads and SDR payroll, SISTAR CRM replaces customer acquisition spend with automated overnight data feeding—driving industry-leading unit economics.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 02: 3-CHANNEL ACCOUNT SEGREGATION & PRACTICAL WAREHOUSE HARDWARE -->
+    <section class="s6-sec">
+      <span class="s6-kicker">02 // STRICT 3-CHANNEL B2B ACCOUNT &amp; PRICE GOVERNANCE</span>
+      <h2 class="s6-h2">Zero Channel Cannibalization Between Veterinary Hospitals, Pet Retailers &amp; Commercial Farms</h2>
+      <p class="s6-lead">
+        A common failure among healthcare distributors is allowing hospital-exclusive therapeutics to leak onto discount consumer marketplaces. <strong>SISTAR CRM</strong> enforces hard permissioning at the account-ID and SKU-catalog level:
+      </p>
+
+      <!-- INFOGRAPHIC 02 (notranslate): 3-CHANNEL ACCOUNT PERMISSIONING MATRIX -->
+      <div class="sc-infographic notranslate" translate="no" aria-label="Three-Channel CRM Account Governance Matrix">
+        <div class="sc-info-header">
+          <div>
+            <div class="sc-info-eyebrow">INFOGRAPHIC 02 // ACCOUNT TIER &amp; CATALOG RING-FENCING</div>
+            <h3 class="sc-info-title">How SISTAR CRM Isolates Clinical Pricing from Mass-Retail Channels</h3>
+          </div>
+          <span style="font-family:'Space Grotesk',monospace;font-size:0.74rem;color:#64748b;">AUTOMATED SKU PERMISSIONING</span>
         </div>
+
+        <div class="s6-chan-grid">
+          <div class="s6-chan-box">
+            <div style="font-family:'Space Grotesk',monospace;font-size:0.72rem;font-weight:700;color:#168765;">ACCOUNT TIER A &bull; LICENSED CLINICS</div>
+            <h4 style="font-family:'Space Grotesk',sans-serif;font-size:1.05rem;margin:6px 0 8px;color:#0f172a;">Veterinary Hospitals &amp; Labs</h4>
+            <p style="font-size:0.84rem;color:#475569;line-height:1.58;margin:0 !important;">
+              Verified veterinary license required. Unlocks 38 <em>SISTAR MedIX</em> SKUs, <em>CHD Medics</em> Rx diets, and 19 POCT / <em>OPTIBIO&trade;</em> assays with target 45%–65% protected clinic margins.
+            </p>
+          </div>
+
+          <div class="s6-chan-box navy">
+            <div style="font-family:'Space Grotesk',monospace;font-size:0.72rem;font-weight:700;color:#0f172a;">ACCOUNT TIER B &bull; PET RETAIL &amp; O2O</div>
+            <h4 style="font-family:'Space Grotesk',sans-serif;font-size:1.05rem;margin:6px 0 8px;color:#0f172a;">Pet Shops, Salons &amp; Provincial Dealers</h4>
+            <p style="font-size:0.84rem;color:#475569;line-height:1.58;margin:0 !important;">
+              Authorized SRP wholesale access to <em>sisPet</em> (<em>DAZZLE</em>, <em>CA KOREA</em> 28 SKUs, <em>Scarlett the Cat</em>, <em>FOREVER-YOUNG Dog</em>), <em>Iruka</em> grooming, and Rp 1,320 micro-sachets.
+            </p>
+          </div>
+
+          <div class="s6-chan-box">
+            <div style="font-family:'Space Grotesk',monospace;font-size:0.72rem;font-weight:700;color:#168765;">ACCOUNT TIER C &bull; AG, AQUA &amp; BIO</div>
+            <h4 style="font-family:'Space Grotesk',sans-serif;font-size:1.05rem;margin:6px 0 8px;color:#0f172a;">Commercial Livestock, Mills &amp; Co-Ops</h4>
+            <p style="font-size:0.84rem;color:#475569;line-height:1.58;margin:0 !important;">
+              Container-scale B2B procurement for <em>Sispharm</em> biologics, USDA/AOAC mycotoxin-histamine food-safety kits, and <em>CosmoSeed Inc.</em> Yield-Lock verified bio-inputs.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sc-photo-grid-2">
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st06-real-04-thermal-barcode-labels.jpg" alt="Serialized Thermal Barcode and QR Dispatch Labeling System" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>Anti-Diversion Serialization:</strong> Lot-coded barcode and QR labels safeguard territorial dealership rights and prevent unauthorized online price dumping.
+          </figcaption>
+        </figure>
+        <figure class="sc-photo-card">
+          <div class="sc-photo-frame">
+            <img src="./storage/st06-real-05-coldroom-racking.jpg" alt="Organized Cold-Storage Racking for Healthcare Inventory" loading="lazy" />
+          </div>
+          <figcaption class="sc-photo-figcap">
+            <strong>5-Hub FEFO Synchronization:</strong> Multi-hub stock visibility supports target 98% order readiness across major urban and archipelago corridors.
+          </figcaption>
+        </figure>
       </div>
     </section>
   </main>
