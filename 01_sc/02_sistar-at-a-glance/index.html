@@ -22,7 +22,7 @@
       var base = "/common_assets/";
       if (location.protocol === "file:") {
         var i = p.toLowerCase().indexOf("/sc_web/");
-        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "./common_assets/";
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
       }
       document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.4\">");
       document.write("<script src=\"" + base + "nav_new.js?v=2.4\" defer><\/script><script src=\"" + base + "sc_translator.js?v=5.0\" defer><\/script>");
@@ -103,6 +103,7 @@
       margin-bottom: 14px;
     }
   </style>
+  <link rel="canonical" href="https://sistarcompany.com/01_sc/02_sistar-at-a-glance/" />
 </head>
 <body class="sc-nav-open">
   <main class="sc-monograph">
