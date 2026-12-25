@@ -806,5 +806,28 @@
       </div>
     </section>
   </main>
+
+  <!-- SC_CALM_LIGHTBOX_START -->
+  <style>
+    .sc-calm-zoom { cursor: zoom-in; }
+    .sc-calm-zoom img { transition: transform 0.2s ease; }
+    .sc-calm-zoom:hover img { transform: scale(1.012); }
+    #sc-calm-lb { position:fixed; inset:0; background:rgba(15,23,42,0.88); display:none; align-items:center; justify-content:center; z-index:9999; padding:24px; cursor:zoom-out; }
+    #sc-calm-lb.open { display:flex; }
+    #sc-calm-lb img { max-width:min(1420px,95vw); max-height:90vh; border-radius:12px; background:#fff; box-shadow:0 24px 60px rgba(0,0,0,0.45); }
+  </style>
+  <div id="sc-calm-lb" onclick="this.classList.remove('open')">
+    <img id="sc-calm-lb-img" src="" alt="Enlarged Architecture Diagram" />
+  </div>
+  <script>
+    window.openCalmZoom = function(src) {
+      var b = document.getElementById("sc-calm-lb"), i = document.getElementById("sc-calm-lb-img");
+      if (b && i) { i.src = src; b.classList.add("open"); }
+    };
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") { var b = document.getElementById("sc-calm-lb"); if (b) b.classList.remove("open"); }
+    });
+  </script>
+  <!-- SC_CALM_LIGHTBOX_END -->
 </body>
 </html>
