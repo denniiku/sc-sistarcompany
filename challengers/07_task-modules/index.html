@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>*sc | task module — challengers - vibe working - task module</title>
+  <meta name="description" content="SISTAR Challengers Task Modules: Digital Command Center, 4 Task Domains, Key Activities Across 10 Departments, and Vibe-Working Playbooks." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "SISTAR Challengers Task Module",
+    "description": "SISTAR Challengers Task Modules: Digital Command Center, 4 Task Domains, Key Activities Across 10 Departments, and Vibe-Working Playbooks.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "sistar company (*sc)",
+      "url": "https://sistarcompany.com"
+    }
+  }
+  </script>
+  <style>html,body{background:linear-gradient(to right,#f0acf7,#acf7f0,#f7f0ac);margin:0;padding:0;}body.sc-nav-open{padding-left:236px;}body.sc-nav-folded{padding-left:64px;}@media(max-width:768px){body.sc-nav-open,body.sc-nav-folded{padding-left:0!important;}}</style>
+  <script>
+    (function() {
+      var p = location.pathname.replace(/\\/g, "/");
+      var base = "/common_assets/";
+      if (location.protocol === "file:") {
+        var i = p.toLowerCase().indexOf("/sc_web/");
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
+      }
+      document.write("<link rel=\"stylesheet\" href=\"" + base + "common_new.css?v=2.3\">");
+      document.write("<script src=\"" + base + "nav_new.js?v=2.3\" defer><\/script><script src=\"" + base + "sc_translator.js\" defer><\/script>");
+    })();
+  </script>
+  <style>
+    .sc-ed-page {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: min(1360px, 95%);
+      padding: clamp(40px, 5vh, 72px) clamp(24px, 4.5vw, 76px) 120px;
+      font-family: "Inter", sans-serif;
+      color: #1e293b;
+    }
+    /* Strict Flush-Left Zero-Indentation Alignment */
+    main h1, main h2, main h3, main h4,
+    main p, main .sc-lead, main .sc-p,
+    main .sc-route, main .sc-block,
+    main .sc-item-line, main .sc-item-green {
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+      text-indent: 0 !important;
+      text-align: left !important;
+    }
+    .sc-route {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #475569;
+      letter-spacing: 0.04em;
+      margin: 0 0 18px 0;
+      text-transform: lowercase;
+    }
+    .sc-block {
+      padding: clamp(42px, 5.5vh, 64px) 0;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.14);
+    }
+    .sc-block:last-of-type {
+      border-bottom: none;
+    }
+    .sc-tag {
+      display: inline-block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #0f5132;
+      background: rgba(22, 135, 101, 0.14);
+      padding: 5px 11px;
+      border-radius: 4px;
+      margin: 0 0 14px 0;
+    }
+    .sc-hero-h1 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.5rem, 4.6vw, 3.8rem);
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.03em;
+      line-height: 1.06;
+      margin: 0 0 20px 0;
+    }
+    .sc-h2 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      margin: 0 0 16px 0;
+    }
+    .sc-h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.16rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 0 0 8px 0;
+      line-height: 1.32;
+    }
+    .sc-lead {
+      font-size: clamp(1.08rem, 1.35vw, 1.2rem);
+      line-height: 1.72;
+      color: #1e293b;
+      margin: 0 0 26px 0;
+      max-width: 100%;
+    }
+    .sc-p {
+      font-size: 0.99rem;
+      line-height: 1.76;
+      color: #334155;
+      margin: 0 0 14px 0;
+    }
+    .sc-p:last-child { margin-bottom: 0; }
+    .sc-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 24px; }
+    .sc-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 24px; }
+    .sc-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 24px; }
+    .sc-grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; margin-top: 24px; }
+    @media (max-width: 1100px) {
+      .sc-grid-5 { grid-template-columns: repeat(3, 1fr); }
+      .sc-grid-4 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .sc-grid-2, .sc-grid-3, .sc-grid-4, .sc-grid-5 { grid-template-columns: 1fr; }
+    }
+    .sc-item-line {
+      padding-top: 18px !important;
+      border-top: 2px solid rgba(15, 23, 42, 0.22) !important;
+    }
+    .sc-item-green {
+      padding-top: 18px !important;
+      border-top: 3px solid #168765 !important;
+    }
+    .sc-num {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: #168765;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .sc-stat-big {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.1rem, 3.4vw, 2.85rem);
+      font-weight: 700;
+      color: #168765;
+      line-height: 1.05;
+      margin-bottom: 8px;
+    }
+    .sc-callout {
+      margin-top: 26px;
+      margin-left: 0 !important;
+      padding: 14px 20px 14px 18px !important;
+      border-left: 4px solid #168765;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.03rem;
+      font-weight: 600;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    .sc-list {
+      margin: 10px 0 0 0 !important;
+      padding-left: 1.25rem !important;
+      line-height: 1.8;
+      color: #334155;
+      font-size: 0.98rem;
+    }
+    .sc-list li { margin-bottom: 6px; }
+  </style>
+  <link rel="canonical" href="https://sistarcompany.com/challengers/07_task-modules/" />
+</head>
+<body class="sc-nav-open">
+  <main class="sc-ed-page sc-monograph">
+    <p class="sc-route">sistar company - challengers - task modules</p>
+
+    <!-- HERO & FOUNDATION -->
+    <section class="sc-block">
+      <div><span class="sc-tag">IDEAS &bull; WORK &bull; FEEDBACK</span></div>
+      <h1 class="sc-hero-h1">SISTAR Challengers — Task Modules</h1>
+      <p class="sc-lead">Pioneering the future of work through flexible partnerships, AI-powered innovation, and global collaboration. Our model breaks away from traditional employment structures, creating transparent, results-driven partnerships where personal growth is directly linked to shared achievements.</p>
+
+      <div class="sc-grid-4">
+        <div class="sc-item-green">
+          <div class="sc-num">01</div>
+          <h3 class="sc-h3">Project Assignment</h3>
+          <p class="sc-p">Intentional alignment matching your specialized expertise with high-impact ventures.</p>
+        </div>
+        <div class="sc-item-green">
+          <div class="sc-num">02</div>
+          <h3 class="sc-h3">Collaborative Planning</h3>
+          <p class="sc-p">Co-designing project milestones, deliverables, and operational workflows.</p>
+        </div>
+        <div class="sc-item-green">
+          <div class="sc-num">03</div>
+          <h3 class="sc-h3">Group Classification</h3>
+          <p class="sc-p">Fair weight allocation reflecting task complexity, time commitment, and responsibility.</p>
+        </div>
+        <div class="sc-item-green">
+          <div class="sc-num">04</div>
+          <h3 class="sc-h3">Transparent Agreement</h3>
+          <p class="sc-p">Clear terms and budget-sharing simulations agreed upon before execution begins.</p>
+        </div>
+      </div>
+
+      <h2 class="sc-h2" style="margin-top:42px;">Your Digital Command Center &amp; Radical Flexibility</h2>
+      <div class="sc-grid-3">
+        <div class="sc-item-line">
+          <h3 class="sc-h3">Google Workspace &amp; SISTAR Web/App</h3>
+          <p class="sc-p">A unified online workspace serving as your single source of truth — providing task allocations, project dashboards, real-time tracking, and centralized communication.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">Radical Flexibility (Results Over Hours)</h3>
+          <p class="sc-p">No binding office hours, no physical attendance requirements, no micromanagement. Own your schedule and measure success by the value you create.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">Openness, Psychological Safety &amp; AI Core</h3>
+          <p class="sc-p">Mistakes are viewed as crucial learning opportunities. Supported by custom AI Gems, GPTs, and straightforward expense/cross-functional support systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 1: TASK MODULES BY DOMAIN (4 DOMAINS) -->
+    <section class="sc-block">
+      <div><span class="sc-tag">CHAPTER 1 &bull; TASK MODULES BY DOMAIN</span></div>
+      <h2 class="sc-h2">Four Specialized Execution Domains</h2>
+      <p class="sc-lead">SISTAR Challengers are deployed across four specialized domains, each with distinct projects, tools, and strategic impact.</p>
+
+      <div class="sc-grid-2">
+        <div class="sc-item-green">
+          <div class="sc-num">Domain 01</div>
+          <h3 class="sc-h3">Project Management &amp; Strategic Operations</h3>
+          <ul class="sc-list">
+            <li><strong>Comprehensive Proposal Packages:</strong> Craft detailed B2B proposals combining market analysis, strategic positioning, and value propositions.</li>
+            <li><strong>Real-Time Project Dashboards:</strong> Manage sophisticated tracking systems in Google Sheets for instant stakeholder visibility.</li>
+            <li><strong>Investment Relations (IR PitchDecks):</strong> Develop compelling IR materials showcasing growth potential and competitive advantages.</li>
+          </ul>
+        </div>
+        <div class="sc-item-green">
+          <div class="sc-num">Domain 02</div>
+          <h3 class="sc-h3">Content, Media &amp; Marketing Innovation</h3>
+          <ul class="sc-list">
+            <li><strong>The SIGNAL STAR Post:</strong> Design and implement fully automated content workflows using Zapier and Make to distribute thought leadership at scale.</li>
+            <li><strong>Hong Gil Dong Project AI:</strong> Use artificial intelligence for original story and character generation, bridging traditional storytelling with modern AI capabilities.</li>
+          </ul>
+        </div>
+        <div class="sc-item-green">
+          <div class="sc-num">Domain 03</div>
+          <h3 class="sc-h3">IT, AI &amp; Platform Development</h3>
+          <ul class="sc-list">
+            <li><strong>Practical Web Tools:</strong> Build effective web applications using platforms like Google AppSheet to solve real business problems.</li>
+            <li><strong>Rapid Prototyping:</strong> Engage in "vibe coding" with YouWare to quickly turn innovative ideas into functional demonstrations.</li>
+            <li><strong>Master Control Program (MCP):</strong> Contribute to SISTAR's proprietary MCP — the foundational core of our AI infrastructure.</li>
+          </ul>
+        </div>
+        <div class="sc-item-green">
+          <div class="sc-num">Domain 04</div>
+          <h3 class="sc-h3">Business Development &amp; Global Expansion</h3>
+          <ul class="sc-list">
+            <li><strong>Deep Research Initiatives:</strong> Lead comprehensive market analysis to surface emerging opportunities and map competitive landscapes.</li>
+            <li><strong>Franchise Development:</strong> Identify and onboard partners for innovative franchise models like Iruka.</li>
+            <li><strong>Forever Young Campaign &amp; Int'l Operations:</strong> Develop go-to-market strategy for pet lifetime care and coordinate global teams with local Area Managers.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: KEY ACTIVITIES BY DEPARTMENT (ALL 10 DEPARTMENTS) -->
+    <section class="sc-block">
+      <div><span class="sc-tag">CHAPTER 2 &bull; KEY ACTIVITIES BY DEPARTMENT</span></div>
+      <h2 class="sc-h2">Core Responsibilities Across 10 Departments</h2>
+      <p class="sc-lead">A comprehensive organizational reference of core responsibilities across every SISTAR department.</p>
+
+      <div class="sc-grid-2">
+        <div class="sc-item-line">
+          <h3 class="sc-h3">1. Administration (Adm)</h3>
+          <p class="sc-p"><strong>People Operations:</strong> Recruitment, sourcing, onboarding, compensation design, employee relations, and HRIS payroll management.<br/><strong>Development &amp; Compliance:</strong> Training programs, labor law compliance, performance management, and health/safety standards.<br/><strong>Strategic Planning:</strong> Workforce/succession planning, high-performance culture, and knowledge transfer.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">2. Finance (F'ce)</h3>
+          <p class="sc-p"><strong>Core Financial Operations:</strong> Accounting, bookkeeping, AP/AR, FP&amp;A forecasting, treasury/cash flow, and financial reporting.<br/><strong>Strategy, Controls &amp; Analysis:</strong> Tax planning, capital budgeting, payroll compliance, risk management, internal auditing, investor relations, and COGS/P&amp;L margin analysis.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">3. Business Development (Dvmp.)</h3>
+          <p class="sc-p"><strong>5-Stage Growth Engine:</strong> 1. Market Research &rarr; 2. Lead Generation &rarr; 3. Partnership Development (JVs, alliances) &rarr; 4. Pipeline Management &rarr; 5. Pitching &amp; Closing, plus ongoing account management and KPI forecasting.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">4. Branding</h3>
+          <p class="sc-p"><strong>Strategy Foundation:</strong> Brand purpose, values, target audience, and positioning.<br/><strong>Visual &amp; Verbal Identity:</strong> Logos, color palettes, typography, tagline, and brand guidelines.<br/><strong>Implementation &amp; Experience:</strong> Cohesive digital presence, storytelling, and customer interaction standards.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">5. Marketing</h3>
+          <p class="sc-p"><strong>Research &amp; Strategy Layer:</strong> Market Research &amp; Marketing Strategy/Planning.<br/><strong>Content &amp; Digital Layer:</strong> Content Creation, SEO/SEM, and Digital Marketing.<br/><strong>Social &amp; Campaign Layer:</strong> Social Media, Email Marketing, PR &amp; Outreach, Campaign Management, Analytics, and Brand Management.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">6. Commercial / Sales Forces</h3>
+          <p class="sc-p"><strong>5-Stage Revenue Pipeline:</strong> 1. Prospecting &rarr; 2. Discovery (product-market fit) &rarr; 3. Presentation &rarr; 4. Proposal (quotes, scope, pricing) &rarr; 5. Closing, followed by upselling, cross-selling, and quota forecasting.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">7. Online Marketing</h3>
+          <p class="sc-p"><strong>Search &amp; Content:</strong> SEO (Google/Naver), PPC campaigns, blogs, videos, infographics, and Instagram/LinkedIn/YouTube management.<br/><strong>Email &amp; Optimization:</strong> Lead nurturing automation, influencer/affiliate partnerships, Conversion Rate Optimization (CRO), Online PR, and Google Analytics.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">8. CS &amp; Supply Chain</h3>
+          <p class="sc-p"><strong>End-to-End Logistics:</strong> 1. Procurement (supplier vetting, PO workflows) &rarr; 2. Inbound Operations (FIFO/LIFO inventory, real-time tracking) &rarr; 3. Fulfillment (picking, packing, outbound delivery) &rarr; 4. Operations &amp; Analysis (warehousing, reverse logistics, freight auditing).</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">9. Regulatory Affairs (RA)</h3>
+          <p class="sc-p"><strong>Compliance Guardian:</strong> Regulatory Strategy &amp; Submissions (FDA, EMA technical dossiers), Compliance &amp; Labeling review, Agency Communication &amp; License Renewals, and Clinical Trials &amp; Pharmacovigilance adverse event reporting.</p>
+        </div>
+        <div class="sc-item-line">
+          <h3 class="sc-h3">10. Information Technology (IT)</h3>
+          <p class="sc-p"><strong>Digital Infrastructure:</strong> Help Desk &amp; Network (routers, firewalls, connectivity), Security &amp; Infrastructure (cybersecurity policy, AWS/Azure/GCP cloud management, disaster recovery), and Data &amp; Applications (databases, software lifecycle, IT governance).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: VIBE-WORKING, WORKSPACE TASK SPACES & PLAYBOOKS -->
+    <section class="sc-block">
+      <div><span class="sc-tag">CHAPTER 3 &bull; VIBE-WORKING &amp; PLAYBOOKS</span></div>
+      <h2 class="sc-h2">Vibe-Working Environment &amp; Workflow Refinement Guides</h2>
+      <p class="sc-lead">SISTAR's Vibe-Working philosophy optimizes for focus, creativity, and sustainable high performance — supported by structured Google Workspace Task Spaces and living SOP playbooks.</p>
+
+      <div class="sc-grid-3">
+        <div class="sc-item-green">
+          <h3 class="sc-h3">Your Space, Your Rules</h3>
+          <p class="sc-p">Design your physical and digital environment to match your peak performance state. SISTAR provides the tools; you provide the energy.</p>
+        </div>
+        <div class="sc-item-green">
+          <h3 class="sc-h3">Async-First Culture</h3>
+          <p class="sc-p">Deep work is protected. We communicate intentionally and value focused execution over constant availability — progress over presence.</p>
+        </div>
+        <div class="sc-item-green">
+          <h3 class="sc-h3">Rhythm &amp; Flow</h3>
+          <p class="sc-p">Structure your day around your natural energy cycles. Regular check-ins keep alignment without disrupting your creative momentum.</p>
+        </div>
+      </div>
+
+      <h3 class="sc-h3" style="font-size:1.35rem; margin-top:38px;">Four Living Workflow Refinement Playbooks</h3>
+      <div class="sc-grid-4">
+        <div class="sc-item-line">
+          <div class="sc-num">01</div>
+          <h4 class="sc-h3">Onboarding Playbooks</h4>
+          <p class="sc-p">Step-by-step guides that get new Challengers productive within days — covering tools, protocols, and project initialization.</p>
+        </div>
+        <div class="sc-item-line">
+          <div class="sc-num">02</div>
+          <h4 class="sc-h3">Task SOPs</h4>
+          <p class="sc-p">Standard Operating Procedures for recurring tasks ensuring consistency, quality, and speed across all departments.</p>
+        </div>
+        <div class="sc-item-line">
+          <div class="sc-num">03</div>
+          <h4 class="sc-h3">Automation Recipes</h4>
+          <p class="sc-p">Pre-built Zapier and Make automation workflows that eliminate manual repetition and free time for strategic work.</p>
+        </div>
+        <div class="sc-item-line">
+          <div class="sc-num">04</div>
+          <h4 class="sc-h3">AI Prompt Libraries</h4>
+          <p class="sc-p">Curated prompt collections for every SISTAR AI Gem and GPT — refined through real project use for consistent excellence.</p>
+        </div>
+      </div>
+      <div class="sc-callout">Connect. Collaborate. Create. — Innovate to push boundaries, Collaborate to build lasting value, and Thrive with sustainable success and autonomy.</div>
+    </section>
+  </main>
+</body>
+</html>
