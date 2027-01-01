@@ -156,9 +156,9 @@
     .sc-fs-grid {
       display: grid !important;
       grid-template-columns: repeat(4, max-content);
-      column-gap: 40px !important;
-      row-gap: 14px !important;
-      align-items: center !important;
+      column-gap: 44px !important;
+      row-gap: 16px !important;
+      align-items: start !important;
       justify-items: start !important;
       margin: 0 !important;
       padding: 0 0 0 24px !important;
@@ -173,16 +173,39 @@
     .sc-fs-items .sc-fs-link {
       margin: 0 !important;
       padding: 2px 0 !important;
-      line-height: 1.45 !important;
+      line-height: 1.4 !important;
+      align-items: flex-start !important;
+    }
+    .sc-fs-link .sc-fs-arrow {
+      margin-top: 0.28em !important;
+    }
+    .sc-bwm-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
     }
     .sc-bwm {
       display: inline;
       font-weight: 700;
       letter-spacing: -0.01em;
+      line-height: 1.32;
       transition: opacity 0.15s ease;
     }
     .sc-fs-link:hover .sc-bwm {
       opacity: 0.82;
+    }
+    .sc-bwm-slogan {
+      display: block;
+      font-family: 'Inter', 'Space Grotesk', sans-serif;
+      font-size: 0.80rem;
+      font-weight: 500;
+      color: #64748B;
+      line-height: 1.28;
+      margin-top: 2px;
+      letter-spacing: 0.005em;
+    }
+    .sc-bwm-slogan:empty {
+      display: none !important;
     }
     .sc-c-orange  { color: #FF7A00; }
     .sc-c-sky     { color: #0095E8; }
@@ -210,26 +233,26 @@
       <h2 class="sc-fs-h2"><span class="sc-fs-sq notranslate">&#9643;</span><span>sistar family sites</span></h2>
       <div class="sc-fs-grid">
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://intelligence.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky-si">intelligence</span></span></a>
+          <a class="sc-fs-link" href="https://intelligence.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky-si">intelligence</span></span><span class="sc-bwm-slogan">ai, international</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky-med">med</span><span class="sc-c-ix">ix</span></span></a>
-          <a class="sc-fs-link" href="https://chd-medics.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-chd">chd</span> <span class="sc-c-teal">medics</span></span></a>
+          <a class="sc-fs-link" href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky-med">med</span><span class="sc-c-ix">ix</span></span><span class="sc-bwm-slogan">vet exclusive</span></span></a>
+          <a class="sc-fs-link" href="https://chd-medics.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-chd">chd</span> <span class="sc-c-teal">medics</span></span><span class="sc-bwm-slogan">veterinary exclusive</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sis</span><span class="sc-c-sky">pet</span> <span class="sc-c-sub">inc.</span></span></a>
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/dazzle" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-emerald">dazzle</span> <span class="sc-c-sub">petfood</span></span></a>
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/ca-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-navy">ca-korea</span> <span class="sc-c-sub">petfood</span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-orange">sis</span><span class="sc-c-sky">pet</span> <span class="sc-c-sub">inc.</span></span><span class="sc-bwm-slogan">pet healthcare</span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/dazzle" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-emerald">dazzle</span> <span class="sc-c-sub">petfood</span></span><span class="sc-bwm-slogan"></span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/ca-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-navy">ca-korea</span> <span class="sc-c-sub">petfood</span></span><span class="sc-bwm-slogan"></span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/scarlettthecat/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-scarlet">scarlett the cat</span></span></a>
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/foreveryoungdog/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-forest">forever-young dog</span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/scarlettthecat/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-scarlet">scarlett the cat</span></span><span class="sc-bwm-slogan"></span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/foreveryoungdog/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-forest">forever-young dog</span></span><span class="sc-bwm-slogan"></span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">cosmo</span><span class="sc-c-sky">seed</span> <span class="sc-c-sub">inc.</span></span></a>
+          <a class="sc-fs-link" href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-orange">cosmo</span><span class="sc-c-sky">seed</span> <span class="sc-c-sub">inc.</span></span><span class="sc-bwm-slogan">sistar farming agent</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://bioherbs.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky">bioherbs</span></span></a>
+          <a class="sc-fs-link" href="https://bioherbs.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm-stack notranslate" translate="no"><span class="sc-bwm"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky">bioherbs</span></span><span class="sc-bwm-slogan">your bio-botanical solution</span></span></a>
         </div>
       </div>
     </section>
