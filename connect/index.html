@@ -151,6 +151,52 @@
       border-bottom: 1px solid rgba(15, 23, 42, 0.13) !important;
     }
     /* SC_PROPOSAL_BELOW_FAMILY_END */
+  
+    /* SC_CONNECT_BRAND_COLORS_START */
+    .sc-fs-grid {
+      display: grid !important;
+      grid-template-columns: repeat(4, max-content);
+      column-gap: 40px !important;
+      row-gap: 14px !important;
+      align-items: center !important;
+      justify-items: start !important;
+      margin: 0 !important;
+      padding: 0 0 0 24px !important;
+    }
+    @media (max-width: 1080px) {
+      .sc-fs-grid { grid-template-columns: repeat(2, max-content) !important; column-gap: 32px !important; }
+    }
+    @media (max-width: 580px) {
+      .sc-fs-grid { grid-template-columns: 1fr !important; }
+    }
+    .sc-fs-grid .sc-fs-link,
+    .sc-fs-items .sc-fs-link {
+      margin: 0 !important;
+      padding: 2px 0 !important;
+      line-height: 1.45 !important;
+    }
+    .sc-bwm {
+      display: inline;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      transition: opacity 0.15s ease;
+    }
+    .sc-fs-link:hover .sc-bwm {
+      opacity: 0.82;
+    }
+    .sc-c-orange  { color: #FF7A00; }
+    .sc-c-sky     { color: #0095E8; }
+    .sc-c-sky-si  { color: #24A8E8; }
+    .sc-c-sky-med { color: #25B0F0; }
+    .sc-c-ix      { color: #1D4ED8; }
+    .sc-c-chd     { color: #22262A; }
+    .sc-c-teal    { color: #0FA397; }
+    .sc-c-scarlet { color: #7A1C24; }
+    .sc-c-forest  { color: #166534; }
+    .sc-c-emerald { color: #0F6E4B; }
+    .sc-c-navy    { color: #1E40AF; }
+    .sc-c-sub     { color: #64748B; font-weight: 600; }
+    /* SC_CONNECT_BRAND_COLORS_END */
   </style>
   <link rel="canonical" href="https://sistarcompany.com/connect/" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"connect | *SC (SISTAR Company)","headline":"connect | *SC (SISTAR Company)","url":"https://sistarcompany.com/connect/","isPartOf":{"@type":"Organization","name":"*SC (SISTAR Company)","url":"https://sistarcompany.com/"}}</script>
@@ -164,26 +210,26 @@
       <h2 class="sc-fs-h2"><span class="sc-fs-sq notranslate">&#9643;</span><span>sistar family sites</span></h2>
       <div class="sc-fs-grid">
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://intelligence.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar intelligence</span></a>
+          <a class="sc-fs-link" href="https://intelligence.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky-si">intelligence</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar medix</span></a>
-          <a class="sc-fs-link" href="https://chd-medics.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>chd medics</span></a>
+          <a class="sc-fs-link" href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky-med">med</span><span class="sc-c-ix">ix</span></span></a>
+          <a class="sc-fs-link" href="https://chd-medics.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-chd">chd</span> <span class="sc-c-teal">medics</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sispet inc.</span></a>
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/dazzle" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>dazzle petfood</span></a>
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/ca-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>ca-korea petfood</span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sis</span><span class="sc-c-sky">pet</span> <span class="sc-c-sub">inc.</span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/dazzle" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-emerald">dazzle</span> <span class="sc-c-sub">petfood</span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/ca-korea/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-navy">ca-korea</span> <span class="sc-c-sub">petfood</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/scarlettthecat/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="notranslate">scarlett the cat</span></a>
-          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/foreveryoungdog/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="notranslate">forever-young dog</span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/scarlettthecat/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-scarlet">scarlett the cat</span></span></a>
+          <a class="sc-fs-link" href="https://sispet.sistarcompany.com/foreveryoungdog/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-forest">forever-young dog</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>cosmoseed inc.</span></a>
+          <a class="sc-fs-link" href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">cosmo</span><span class="sc-c-sky">seed</span> <span class="sc-c-sub">inc.</span></span></a>
         </div>
         <div class="sc-fs-row">
-          <a class="sc-fs-link" href="https://bioherbs.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar bioherbs</span></a>
+          <a class="sc-fs-link" href="https://bioherbs.sistarcompany.com/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="sc-bwm notranslate" translate="no"><span class="sc-c-orange">sistar</span> <span class="sc-c-sky">bioherbs</span></span></a>
         </div>
       </div>
     </section>
@@ -200,11 +246,13 @@
 
     <section class="sc-fs-sec">
       <h2 class="sc-fs-h2"><span class="sc-fs-sq notranslate">&#9643;</span><span>sistar intelligences/ apps</span></h2>
-      <div class="sc-fs-items">
-        <a class="sc-fs-link" href="https://intelligence.sistarcompany.com/delights.html" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar intelligence: sovereign ai &amp; delights</span></a>
-        <a class="sc-fs-link" href="https://bioherbs.sistarcompany.com/materials/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar bioherbs: raw materials db</span></a>
-      </div>
       <div class="sc-fs-grid">
+        <div class="sc-fs-row">
+          <a class="sc-fs-link" href="https://intelligence.sistarcompany.com/delights.html" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar intelligence: sovereign ai &amp; delights</span></a>
+        </div>
+        <div class="sc-fs-row">
+          <a class="sc-fs-link" href="https://bioherbs.sistarcompany.com/materials/" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span>sistar bioherbs: raw materials db</span></a>
+        </div>
         <div class="sc-fs-row">
           <a class="sc-fs-link" href="https://cosmoseed.sistarcompany.com/technology.html" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="notranslate">sisfarm the agentic (cosmoseed inc.)</span></a>
           <a class="sc-fs-link" href="https://cosmoseed.sistarcompany.com/solutions.html#verify" target="_blank" rel="noopener noreferrer"><span class="sc-fs-arrow notranslate">&#9656;</span><span class="notranslate">sisfarm verify (yield-lock qr)</span></a>
