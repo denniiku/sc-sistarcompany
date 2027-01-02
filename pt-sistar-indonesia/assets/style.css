@@ -65,24 +65,22 @@ main { overflow-x: hidden; }
   box-shadow: 0 3px 14px rgba(11, 31, 58, 0.07);
 }
 .utility-bar {
-  background: #E8FBF2;
-  color: #CBD5E1;
+  background: #E8FBF2; color: #475569;
   font-size: 12px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
+  border-bottom: 1px solid rgba(15, 118, 110, 0.22);
 }
 .lang-btn {
   padding: 2px 6px;
   font-family: 'IBM Plex Mono', monospace;
   font-size: 10.5px;
-  font-weight: 500;
-  color: #94A3B8;
+  font-weight: 500; color: #475569;
   border: 1px solid transparent;
   border-radius: 2px;
   background: transparent;
   cursor: pointer;
   transition: color 0.15s, border-color 0.15s, background-color 0.15s;
 }
-.lang-btn:hover { color: #FFFFFF; }
+.lang-btn:hover { color: #1E293B; }
 .lang-btn.active {
   color: #FFFFFF;
   background: var(--teal-clinical);
@@ -156,7 +154,7 @@ main { overflow-x: hidden; }
   justify-content: center;
   gap: 8px;
   padding: 11px 20px;
-  background: #E8FBF2;
+  background: #0F766E;
   color: #FFFFFF;
   font-size: 13px;
   font-weight: 600;
@@ -300,8 +298,7 @@ main { overflow-x: hidden; }
   font-family: 'IBM Plex Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
-  background: var(--forest-phyto);
-  color: #FFFFFF;
+  background: var(--forest-phyto); color: #1E293B;
   letter-spacing: 0.04em;
 }
 .dept-card {
@@ -440,15 +437,14 @@ body { top: 0px !important; position: static !important; }
   padding: 10.5px 18px;
   font-family: 'IBM Plex Mono', monospace;
   font-size: 12.5px;
-  font-weight: 600;
-  color: #FEF3C7 !important;
-  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600; color: #92400E !important;
+  background: #FFFFFF;
   border: 1px solid rgba(245, 158, 11, 0.55);
   border-radius: 5px;
   text-decoration: none !important;
   transition: all 0.16s ease;
 }
-.btn-sci-outline:hover { background: rgba(245, 158, 11, 0.18); color: #FFFFFF !important; }
+.btn-sci-outline:hover { background: #FEF3C7; color: #1E293B !important; }
 .sci-spec-table { width: 100%; border-collapse: collapse; text-align: left; background: #FFFFFF; }
 .sci-spec-table th {
   background: #ECFDF5;

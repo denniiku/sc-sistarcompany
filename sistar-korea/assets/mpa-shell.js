@@ -499,174 +499,60 @@
 
 /* === SC_CLEAN_WORDMARK_AND_DAYLIGHT_HOOK_START === */
 (function() {
-  var REST_NAME = "korea co. ltd.";
-  var SLOGAN    = "ai, international";
-  var HERO_GRAD = "linear-gradient(135deg, #DFF7FB 0%, #EFFBFF 54%, #FFFFFF 100%)";
-  var CARD_SOFT = "#F2FBFE";
-  var BORDER_C  = "#BAE6FD";
-  var ACCENT_D  = "#0E7490";
-
-  function buildBrandMarkup() {
-    return '<span class="sc-clean-wm notranslate" translate="no"><span class="wm-orange">sistar</span> <span class="wm-sky">' + REST_NAME + '</span></span>' +
-           '<span class="sc-clean-slogan notranslate" translate="no">' + SLOGAN + '</span>';
+  function buildWm() {
+    return '<span class="sc-clean-wm notranslate" translate="no"><span class="wm-orange">sistar</span> <span class="wm-sky">korea co. ltd.</span></span>' +
+           '<span class="sc-clean-slogan notranslate" translate="no">ai, international</span>';
   }
-
-  function parseRgb(str) {
-    if (!str) return null;
-    var m = str.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?\)/);
-    if (!m) return null;
-    if (m[4] !== undefined && parseFloat(m[4]) < 0.35) return null;
-    return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
-  }
-
-  function isDarkRgb(rgb) {
-    if (!rgb) return false;
-    var lum = (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
-    return lum < 0.28;
-  }
-
-  function isLightRgb(rgb) {
-    if (!rgb) return false;
-    var lum = (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
-    return lum > 0.72;
-  }
-
-  function applyCleanCorpBranding() {
-    // 1) Header Tier 1: strip any leading emoji/symbol before *sc - sistar company
+  function applyLogo() {
     var hSlot = document.getElementById("sc-mpa-header");
     if (hSlot) {
-      var t1Links = hSlot.querySelectorAll('a[href*="sistarcompany.com"]');
-      for (var i = 0; i < t1Links.length; i++) {
-        var tl = t1Links[i];
-        if (tl.textContent && /sistar\s*company/i.test(tl.textContent) && !tl.classList.contains("sc-clean-brand-link")) {
-          var svgs = tl.querySelectorAll("svg, img, .mark, .ico");
-          for (var s = 0; s < svgs.length; s++) svgs[s].remove();
-          var cleanedT1 = tl.textContent.replace(/^[\uD800-\uDBFF][\uDC00-\uDFFF]\s*|^[▲🔺🔸🔹▫️•■●◆]+\s*/g, "").trim();
-          if (cleanedT1) tl.textContent = cleanedT1;
-        }
-      }
-
-      // 2) Header Tier 2: locate brand home link (index.html) outside nav menu list
       var wrap = hSlot.querySelector(".mpa-sticky-wrap") || hSlot;
       var tier2 = wrap.children.length > 1 ? wrap.children[1] : wrap;
-      var candidates = tier2.querySelectorAll('a[href="index.html"], a[href="./index.html"], a[href="./"], a.mpa-brand, a[class*="brand"]');
-      var brandAnchor = null;
-      for (var j = 0; j < candidates.length; j++) {
-        var c = candidates[j];
-        if (c.closest(".mpa-dropdown, .mpa-mega, .mpa-submenu, ul, [class*='dropdown']")) continue;
-        brandAnchor = c;
+      var cands = tier2.querySelectorAll('a[href="index.html"], a[href="./index.html"], a.mpa-brand, a[class*="brand"]');
+      for (var i = 0; i < cands.length; i++) {
+        var c = cands[i];
+        if (c.closest(".mpa-dropdown, .mpa-mega, .mpa-submenu, ul")) continue;
+        if (c.getAttribute("data-clean-wm") !== "1") {
+          c.classList.add("sc-clean-brand-link");
+          c.innerHTML = buildWm();
+          c.setAttribute("data-clean-wm", "1");
+          var p = c.parentElement;
+          if (p && p !== tier2 && p.tagName !== "NAV") {
+            for (var k = 0; k < p.children.length; k++) {
+              var sib = p.children[k];
+              if (sib !== c && sib.tagName !== "NAV" && !sib.querySelector("nav, ul, button")) sib.style.display = "none";
+            }
+          }
+        }
         break;
       }
-      if (brandAnchor && brandAnchor.getAttribute("data-clean-wm") !== "1") {
-        brandAnchor.classList.add("sc-clean-brand-link");
-        brandAnchor.innerHTML = buildBrandMarkup();
-        brandAnchor.setAttribute("data-clean-wm", "1");
-        // Hide any adjacent sibling badge/icon inside the left brand group (but never hide <nav> or menu buttons!)
-        var p = brandAnchor.parentElement;
-        if (p && p !== tier2 && p.tagName !== "NAV") {
-          for (var k = 0; k < p.children.length; k++) {
-            var sib = p.children[k];
-            if (sib !== brandAnchor && sib.tagName !== "NAV" && !sib.querySelector("nav, ul, button")) {
-              sib.style.display = "none";
-            }
-          }
-        }
-      }
-    }
-
-    // 3) Footer Brand Column: apply matching clean two-tone wordmark + gray slogan
-    var fSlot = document.getElementById("sc-mpa-footer") || document.querySelector("body > footer");
-    if (fSlot) {
-      var fBrand = fSlot.querySelector('a.mpa-brand, a[class*="brand"], .ftr-brand, .mpa-ftr-brand');
-      if (fBrand && fBrand.getAttribute("data-clean-wm") !== "1") {
-        if (fBrand.tagName === "A") {
-          fBrand.classList.add("sc-clean-brand-link");
-          fBrand.innerHTML = buildBrandMarkup();
-        } else {
-          fBrand.innerHTML = '<a href="index.html" class="sc-clean-brand-link">' + buildBrandMarkup() + '</a>';
-        }
-        fBrand.setAttribute("data-clean-wm", "1");
-      }
-    }
-
-    // 4) Harmonize any remaining dark hero/section/card containers in <main> to fresh daylight tones
-    var mainEl = document.querySelector("main") || document.body;
-    if (mainEl && !document.body.classList.contains("present-mode")) {
-      var blocks = mainEl.querySelectorAll("header, section, article, aside, div, th, tr, footer");
-      for (var b = 0; b < blocks.length; b++) {
-        var el = blocks[b];
-        if (el.closest("svg, .deck-slide, #sc-mpa-header, #sc-mpa-footer")) continue;
-        if (el.tagName === "A" || el.tagName === "BUTTON") continue;
-        // Skip small inline pill badges
-        if (el.offsetWidth > 0 && el.offsetWidth < 220 && el.offsetHeight < 48) continue;
-
-        var cs = window.getComputedStyle(el);
-        var bgRgb = parseRgb(cs.backgroundColor);
-        var bgImg = cs.backgroundImage || "";
-        var hasDarkGrad = bgImg !== "none" && /rgb\(\s*(?:5|7|8|9|11|15|17|22|23|30)\s*,\s*(?:15|21|23|28|31|38|41|43|55)/.test(bgImg);
-
-        if (isDarkRgb(bgRgb) || hasDarkGrad) {
-          var isHeroOrSection = (el.tagName === "SECTION" || el.tagName === "HEADER" || el.offsetWidth > 680);
-          el.style.setProperty("background", isHeroOrSection ? HERO_GRAD : CARD_SOFT, "important");
-          el.style.setProperty("border-color", BORDER_C, "important");
-          el.style.setProperty("color", "#0F172A", "important");
-
-          var kids = el.querySelectorAll("*");
-          for (var d = 0; d < kids.length; d++) {
-            var kd = kids[d];
-            if (kd.closest("svg")) continue;
-            if (kd.classList.contains("wm-orange") || kd.classList.contains("wm-sky")) continue;
-            var kcs = window.getComputedStyle(kd);
-            var kBg = parseRgb(kcs.backgroundColor);
-            // Keep white text on vibrant medium-blue/cyan CTA buttons
-            if ((kd.tagName === "A" || kd.tagName === "BUTTON") && kBg && !isDarkRgb(kBg) && !isLightRgb(kBg)) {
-              continue;
-            }
-            if (isDarkRgb(kBg)) {
-              kd.style.setProperty("background", "#FFFFFF", "important");
-              kd.style.setProperty("border-color", BORDER_C, "important");
-            }
-            var kFg = parseRgb(kcs.color);
-            if (isLightRgb(kFg)) {
-              var isHeading = /^H[1-6]$/.test(kd.tagName) || kd.tagName === "STRONG" || kd.tagName === "TH";
-              kd.style.setProperty("color", isHeading ? "#0F172A" : "#334155", "important");
-            }
-          }
-        }
-      }
-    }
-
-    // Recalibrate fixed header spacer height after two-line brand + slogan renders
-    if (hSlot) {
       var hdr = hSlot.querySelector(".mpa-sticky-wrap");
       if (hdr) {
-        var h = Math.ceil(hdr.getBoundingClientRect().height || hdr.offsetHeight || 90);
+        var h = Math.ceil(hdr.getBoundingClientRect().height || 90);
         hSlot.style.height = h + "px";
         hSlot.style.minHeight = h + "px";
       }
     }
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", applyCleanCorpBranding);
-  } else {
-    applyCleanCorpBranding();
-  }
-  window.addEventListener("load", applyCleanCorpBranding);
-
-  // Observe #sc-mpa-header in case En | Kr language toggle re-renders header markup
-  var obsTarget = document.documentElement || document.body;
-  if (window.MutationObserver && obsTarget) {
-    var _applying = false;
-    var mo = new MutationObserver(function() {
-      if (_applying) return;
-      var h = document.getElementById("sc-mpa-header");
-      if (h && !h.querySelector('[data-clean-wm="1"]')) {
-        _applying = true;
-        try { applyCleanCorpBranding(); } finally { _applying = false; }
+    var fSlot = document.getElementById("sc-mpa-footer") || document.querySelector("body > footer");
+    if (fSlot) {
+      var fb = fSlot.querySelector('a.mpa-brand, a[class*="brand"], .ftr-brand, .mpa-ftr-brand');
+      if (fb && fb.getAttribute("data-clean-wm") !== "1") {
+        if (fb.tagName === "A") { fb.classList.add("sc-clean-brand-link"); fb.innerHTML = buildWm(); }
+        else { fb.innerHTML = '<a href="index.html" class="sc-clean-brand-link">' + buildWm() + '</a>'; }
+        fb.setAttribute("data-clean-wm", "1");
       }
-    });
-    mo.observe(obsTarget, { childList: true, subtree: true });
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", applyLogo);
+  else applyLogo();
+  window.addEventListener("load", applyLogo);
+  if (window.MutationObserver && document.documentElement) {
+    var lock = false;
+    new MutationObserver(function() {
+      if (lock) return;
+      var h = document.getElementById("sc-mpa-header");
+      if (h && !h.querySelector('[data-clean-wm="1"]')) { lock = true; try { applyLogo(); } finally { lock = false; } }
+    }).observe(document.documentElement, { childList: true, subtree: true });
   }
 })();
 /* === SC_CLEAN_WORDMARK_AND_DAYLIGHT_HOOK_END === */
