@@ -285,3 +285,171 @@
     renderSharedChrome();
   }
 })();
+
+/* === SC_PSI_CLEAN_BRAND_AND_DAYLIGHT_START === */
+(function() {
+  var HERO_GRAD = "linear-gradient(135deg, #DCFCE7 0%, #ECFDF5 54%, #FFFFFF 100%)";
+  var CARD_SOFT = "#F0FDF7";
+  var BORDER_C  = "#A7F3D0";
+
+  function getPsiBrandHtml() {
+    return '<span class="sc-clean-wm notranslate" translate="no"><span class="wm-sky">pt.</span> <span class="wm-orange">sistar</span> <span class="wm-sky">indonesia</span></span>' +
+           '<span class="sc-clean-slogan notranslate" translate="no">hub s.e.a. networks</span>';
+  }
+
+  function parseRgb(str) {
+    if (!str) return null;
+    var m = str.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?\)/);
+    if (!m) return null;
+    if (m[4] !== undefined && parseFloat(m[4]) < 0.35) return null;
+    return [parseInt(m[1], 10), parseInt(m[2], 10), parseInt(m[3], 10)];
+  }
+
+  function isDarkRgb(rgb) {
+    if (!rgb) return false;
+    var lum = (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
+    return lum < 0.30;
+  }
+
+  function isLightRgb(rgb) {
+    if (!rgb) return false;
+    var lum = (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255;
+    return lum > 0.70;
+  }
+
+  function applyPsiBrandingAndDaylight() {
+    // 1) Clean Top Header Brand Anchor (remove leading marks/icons/emojis, apply two-tone + gray slogan)
+    var hdr = document.querySelector("header, .sc-header, #sc-mpa-header, #portal-header");
+    if (hdr) {
+      // Strip any leading triangles/emojis on parent *sc - sistar company utility link
+      var utilLinks = hdr.querySelectorAll('a[href*="sistarcompany.com"]');
+      for (var u = 0; u < utilLinks.length; u++) {
+        var ul = utilLinks[u];
+        if (!ul.classList.contains("sc-clean-brand-link") && ul.children.length === 0) {
+          var cleanTxt = (ul.textContent || "").replace(/^[\uD800-\uDBFF][\uDC00-\uDFFF]\s*|^[▲🔺🔸🔹▫️•■●◆]+\s*/g, "").trim();
+          if (cleanTxt) ul.textContent = cleanTxt;
+        }
+      }
+
+      // Locate primary home brand link in Tier 2 (excluding 'Beranda / Home' menu item inside nav ul/links)
+      var brandCandidates = hdr.querySelectorAll('a.sc-brand, a[class*="brand"], a[class*="logo"], a[href="index.html"], a[href="./index.html"], a[href="./"]');
+      var brandEl = null;
+      for (var i = 0; i < brandCandidates.length; i++) {
+        var c = brandCandidates[i];
+        if (c.closest("ul, .sc-nav-links, .sc-dropdown-menu, [class*='dropdown']")) continue;
+        // Skip utility bar link pointing externally
+        var href = (c.getAttribute("href") || "").toLowerCase();
+        if (href.indexOf("http") === 0 && href.indexOf("pt-sistar-indonesia") === -1) continue;
+        // Skip 'Beranda' menu link if it sits inside <nav> alongside profil.html
+        if (c.parentElement && c.parentElement.querySelector('a[href*="profil.html"]') && !/brand|logo/i.test(c.className)) continue;
+        brandEl = c;
+        break;
+      }
+
+      if (brandEl && brandEl.getAttribute("data-psi-clean") !== "1") {
+        brandEl.classList.add("sc-clean-brand-link");
+        brandEl.innerHTML = getPsiBrandHtml();
+        brandEl.setAttribute("data-psi-clean", "1");
+
+        var par = brandEl.parentElement;
+        if (par && par.tagName !== "HEADER" && par.tagName !== "NAV" && !par.querySelector('a[href*="profil.html"]')) {
+          for (var s = 0; s < par.children.length; s++) {
+            var sib = par.children[s];
+            if (sib !== brandEl && sib.tagName !== "NAV" && !sib.querySelector("nav, ul, button, a[href*='profil']")) {
+              sib.style.display = "none";
+            }
+          }
+        }
+      }
+    }
+
+    // 2) Clean Footer Brand Wordmark
+    var ftr = document.querySelector("footer, .sc-footer, #sc-mpa-footer");
+    if (ftr) {
+      var fBrand = ftr.querySelector('a.sc-brand, a[class*="brand"], a[class*="logo"], .sc-footer-brand, .ftr-brand');
+      if (fBrand && fBrand.getAttribute("data-psi-clean") !== "1") {
+        if (fBrand.tagName === "A") {
+          fBrand.classList.add("sc-clean-brand-link");
+          fBrand.innerHTML = getPsiBrandHtml();
+        } else {
+          fBrand.innerHTML = '<a href="index.html" class="sc-clean-brand-link">' + getPsiBrandHtml() + '</a>';
+        }
+        fBrand.setAttribute("data-psi-clean", "1");
+      }
+    }
+
+    // 3) Harmonize any remaining dark emerald/slate sections, hero banners, or cards in <main>
+    var mainRoot = document.querySelector("main") || document.body;
+    if (mainRoot && !document.body.classList.contains("present-mode")) {
+      var nodes = mainRoot.querySelectorAll("header, section, article, aside, div, th, tr");
+      for (var n = 0; n < nodes.length; n++) {
+        var el = nodes[n];
+        if (el.closest("svg, .deck-slide, footer, .sc-footer")) continue;
+        if (hdr && hdr.contains(el)) continue;
+        if (el.tagName === "A" || el.tagName === "BUTTON") continue;
+        // Preserve small inline status/category pills
+        if (el.offsetWidth > 0 && el.offsetWidth < 230 && el.offsetHeight < 50) continue;
+        // Preserve image-caption overlay ribbons inside <figure> if small
+        if (el.closest("figure") && el.offsetHeight > 0 && el.offsetHeight < 70) continue;
+
+        var cs = window.getComputedStyle(el);
+        var bgRgb = parseRgb(cs.backgroundColor);
+        var bgImg = cs.backgroundImage || "";
+        var hasDarkGrad = bgImg !== "none" && /rgb\(\s*(?:3|5|7|8|9|11|13|15|19|22|30)\s*,\s*(?:15|21|23|27|31|38|41|55|61|86)/.test(bgImg);
+
+        if (isDarkRgb(bgRgb) || hasDarkGrad) {
+          var isWide = (el.tagName === "SECTION" || el.tagName === "HEADER" || el.offsetWidth > 680);
+          el.style.setProperty("background", isWide ? HERO_GRAD : CARD_SOFT, "important");
+          el.style.setProperty("border-color", BORDER_C, "important");
+          el.style.setProperty("color", "#0F172A", "important");
+
+          var desc = el.querySelectorAll("*");
+          for (var d = 0; d < desc.length; d++) {
+            var kd = desc[d];
+            if (kd.closest("svg")) continue;
+            if (kd.classList.contains("wm-orange") || kd.classList.contains("wm-sky")) continue;
+            var kcs = window.getComputedStyle(kd);
+            var kBg = parseRgb(kcs.backgroundColor);
+
+            // Preserve crisp white text on medium-emerald/gold CTA buttons
+            if ((kd.tagName === "A" || kd.tagName === "BUTTON") && kBg && !isDarkRgb(kBg) && !isLightRgb(kBg)) {
+              continue;
+            }
+            if (isDarkRgb(kBg)) {
+              kd.style.setProperty("background", "#FFFFFF", "important");
+              kd.style.setProperty("border-color", BORDER_C, "important");
+            }
+            var kFg = parseRgb(kcs.color);
+            if (isLightRgb(kFg)) {
+              var isHead = /^H[1-6]$/.test(kd.tagName) || kd.tagName === "STRONG" || kd.tagName === "TH";
+              kd.style.setProperty("color", isHead ? "#0F172A" : "#334155", "important");
+            }
+          }
+        }
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", applyPsiBrandingAndDaylight);
+  } else {
+    applyPsiBrandingAndDaylight();
+  }
+  window.addEventListener("load", applyPsiBrandingAndDaylight);
+
+  // Re-apply cleanly if header is mounted/updated asynchronously
+  var rootObs = document.documentElement || document.body;
+  if (window.MutationObserver && rootObs) {
+    var _busy = false;
+    var obs = new MutationObserver(function() {
+      if (_busy) return;
+      var h = document.querySelector("header, .sc-header, #sc-mpa-header");
+      if (h && !h.querySelector('[data-psi-clean="1"]')) {
+        _busy = true;
+        try { applyPsiBrandingAndDaylight(); } finally { _busy = false; }
+      }
+    });
+    obs.observe(rootObs, { childList: true, subtree: true });
+  }
+})();
+/* === SC_PSI_CLEAN_BRAND_AND_DAYLIGHT_END === */
