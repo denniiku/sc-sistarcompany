@@ -3,7 +3,7 @@
   var SITE_CONFIG = {
     sk: {
       theme: "theme-sk",
-      companyName: "SISTAR Korea Co., Ltd.",
+      companyName: "SISTAR Company KR",
       slug: "sistar-korea",
       badge: "SC.KR \u2022 AI TRADE OS",
       defaultLang: "en",
@@ -30,7 +30,7 @@
           subs: [
             { hash: "#corporate-identity", code: "ABT-01", title: "*SC Korea Base Mandate", titleAlt: "*SC 한국 본사 미션 및 정체성", desc: "One Spark, Infinite Galaxifying", descAlt: "비제조 AI 무역 오케스트레이션" },
             { hash: "#milestones", code: "ABT-02", title: "2001–2026 Milestones", titleAlt: "2001–2026 주요 연혁·마일스톤", desc: "25-yr heritage to AI trade rebirth", descAlt: "해외 거점 개척부터 AI 전환까지" },
-            { hash: "#governance-split", code: "ABT-03", title: "Dual-Entity Governance", titleAlt: "한국 내 양대 법인 역할 분리", desc: "SISTAR Korea vs. SISTAR BH Korea", descAlt: "무역 전담 vs 제조 전담 투명 분리" },
+            { hash: "#governance-split", code: "ABT-03", title: "Dual-Entity Governance", titleAlt: "한국 내 양대 법인 역할 분리", desc: "SISTAR Company KR vs. SISTAR BH Korea", descAlt: "무역 전담 vs 제조 전담 투명 분리" },
             { hash: "#leadership-alliances", code: "ABT-04", title: "Global Leadership & Hubs", titleAlt: "글로벌 리더십 및 얼라이언스", desc: "20+ yrs lived overseas BD mastery", descAlt: "20년+ 해외 현장 BD 및 IATA/IADA" }
           ]
         },
@@ -250,7 +250,7 @@
     return '<header class="mpa-sticky-wrap">' +
       '<div class="mpa-t1">' +
         '<div class="mpa-t1-inner">' +
-          '<a href="https://sistarcompany.com/" class="mpa-parent-link notranslate">*sc- sistar company</a>' +
+          '<a href="https://sistarcompany.com/" class="mpa-parent-link notranslate">*sc - sistar company</a>' +
           '<div class="mpa-lang-switch notranslate">' +
             '<button type="button" class="mpa-lang-btn' + (!isAlt ? ' is-active' : '') + '" data-mpa-lang="' + cfg.defaultLang + '">' + cfg.langLabels.primary + '</button>' +
             '<span class="mpa-lang-sep">|</span>' +
@@ -293,7 +293,7 @@
           '<div class="mpa-ftr-brand">' + cfg.companyName + '</div>' +
           '<div><a class="mpa-ftr-link mpa-ftr-mono" href="https://sistarcompany.com/' + cfg.slug + '/">sistarcompany.com/' + cfg.slug + '</a></div>' +
           '<div class="mpa-ftr-parent-box">' +
-            '<div style="color:#f8fafc;font-weight:600;">*sc- sistar company</div>' +
+            '<div style="color:#f8fafc;font-weight:600;">*sc - sistar company</div>' +
             '<div style="padding-left:10px;"><a class="mpa-ftr-link mpa-ftr-mono" href="https://sistarcompany.com/">sistarcompany.com</a></div>' +
           '</div>' +
         '</div>' +
@@ -304,7 +304,7 @@
         '<div>' +
           '<div class="mpa-ftr-heading">' + hGroup + '</div>' +
           '<ul class="mpa-ftr-list">' +
-            '<li><a class="mpa-ftr-link" href="https://sistarcompany.com/sistar-korea/">SISTAR Korea Co., Ltd.</a></li>' +
+            '<li><a class="mpa-ftr-link" href="https://sistarcompany.com/sistar-company-kr/">SISTAR Company KR</a></li>' +
             '<li><a class="mpa-ftr-link" href="https://sistarcompany.com/sistar-bh-korea/">SISTAR BH Korea Co., Ltd.</a></li>' +
             '<li><a class="mpa-ftr-link" href="https://sistarcompany.com/pt-sistar-indonesia/">PT SISTAR Indonesia</a></li>' +
             '<li><a class="mpa-ftr-link" href="https://sistar.com.vn/" target="_blank" rel="noopener">SISTAR Vietnam Inc.</a></li>' +

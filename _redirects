@@ -1,0 +1,4 @@
+/sistar-korea /sistar-company-kr/ 301
+/sistar-korea/* /sistar-company-kr/:splat 301
+/sc-korea /sistar-company-kr/ 301
+/sc-korea/* /sistar-company-kr/:splat 301
