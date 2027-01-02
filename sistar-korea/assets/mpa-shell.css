@@ -550,3 +550,242 @@ html, body {
   z-index: 9999 !important;
   margin: 0 !important;
 }
+
+/* === SC_CORP_DAYLIGHT_THEME_START === */
+body.theme-sk {
+  --t1-bg: #E3F7FB !important;
+  --t1-border: #BAE6FD !important;
+  --ftr-bg: #E0F5FB !important;
+  --accent: #0891B2 !important;
+  --accent-deep: #0E7490 !important;
+  --accent-soft: #ECFEFF !important;
+}
+body.theme-sbh {
+  --t1-bg: #E2F1FE !important;
+  --t1-border: #BFDBFE !important;
+  --ftr-bg: #DFEEFD !important;
+  --accent: #0284C7 !important;
+  --accent-deep: #0369A1 !important;
+  --accent-soft: #F0F9FF !important;
+}
+
+html, body {
+  background-color: #FAFDFF !important;
+  color: #0F172A !important;
+}
+
+/* Fixed 2-Tier Header: Bright, Fresh, Airy Daylight Tone */
+#sc-mpa-header {
+  background: linear-gradient(90deg, #DDF6FA 0%, #ECFEFF 52%, #E2F4FD 100%) !important;
+}
+.mpa-sticky-wrap {
+  background: #FFFFFF !important;
+  box-shadow: 0 6px 24px rgba(14, 116, 144, 0.07) !important;
+  border-bottom: 1px solid #BAE6FD !important;
+}
+
+/* Tier 1 Utility Strip */
+.mpa-sticky-wrap > div:first-child,
+.mpa-t1,
+[class*="t1-bar"],
+[class*="topbar"] {
+  background: linear-gradient(90deg, #DDF6FA 0%, #ECFEFF 52%, #E2F4FD 100%) !important;
+  color: #334155 !important;
+  border-bottom: 1px solid #BAE6FD !important;
+}
+.mpa-sticky-wrap > div:first-child a,
+.mpa-sticky-wrap > div:first-child span,
+.mpa-t1 a,
+.mpa-t1 span {
+  color: #1E293B !important;
+}
+.mpa-sticky-wrap > div:first-child a:hover,
+.mpa-t1 a:hover {
+  color: #0891B2 !important;
+}
+
+/* Language Toggle Pills (En | Kr) on Light Header */
+.mpa-sticky-wrap button,
+.mpa-lang-btn,
+[data-mpa-lang] {
+  color: #475569 !important;
+  background: rgba(255, 255, 255, 0.72) !important;
+  border-color: #BAE6FD !important;
+}
+.mpa-sticky-wrap button.active,
+.mpa-lang-btn.active,
+[data-mpa-lang].active {
+  background: #0891B2 !important;
+  color: #FFFFFF !important;
+  border-color: #0891B2 !important;
+  font-weight: 700 !important;
+}
+
+/* Tier 2 Main Navigation Bar */
+.mpa-sticky-wrap > div:nth-child(2),
+.mpa-sticky-wrap nav,
+.mpa-t2,
+[class*="t2-bar"] {
+  background: rgba(255, 255, 255, 0.97) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  color: #0F172A !important;
+  border-bottom: none !important;
+}
+
+/* Clean Lowercase Two-Tone Wordmark + Gray Slogan (Zero Leading Marks/Icons) */
+.sc-clean-brand-link {
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  gap: 2px !important;
+  padding: 2px 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+.sc-clean-brand-link::before,
+.sc-clean-brand-link::after {
+  display: none !important;
+  content: none !important;
+}
+.sc-clean-wm {
+  font-family: 'Space Grotesk', 'Inter', sans-serif !important;
+  font-size: 1.32rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.16 !important;
+  text-transform: lowercase !important;
+  white-space: nowrap !important;
+}
+.sc-clean-wm .wm-orange {
+  color: #FF7A00 !important;
+}
+.sc-clean-wm .wm-sky {
+  color: #24A8E8 !important;
+}
+.sc-clean-slogan {
+  font-family: 'Inter', 'IBM Plex Sans', sans-serif !important;
+  font-size: 0.79rem !important;
+  font-weight: 500 !important;
+  color: #64748B !important;
+  letter-spacing: 0.005em !important;
+  line-height: 1.22 !important;
+  text-transform: lowercase !important;
+  white-space: nowrap !important;
+}
+
+/* Hide any legacy logo boxes, marks, SVGs, or clutter pills beside the brand link */
+.mpa-brand-mark,
+.mpa-logo-box,
+.brand-mark,
+.brand-icon,
+.mpa-cert-pill,
+.t2-badge {
+  display: none !important;
+}
+
+/* Tier 2 Menu Links & Mega/Sub Dropdowns */
+.mpa-sticky-wrap nav a:not(.sc-clean-brand-link),
+.mpa-t2 a:not(.sc-clean-brand-link),
+.mpa-nav-link,
+.mpa-menu-item > a,
+.mpa-menu-item > button {
+  color: #1E293B !important;
+  background: transparent !important;
+}
+.mpa-sticky-wrap nav a:not(.sc-clean-brand-link):hover,
+.mpa-sticky-wrap nav a.active:not(.sc-clean-brand-link),
+.mpa-t2 a:not(.sc-clean-brand-link):hover,
+.mpa-t2 a.active:not(.sc-clean-brand-link),
+.mpa-nav-link:hover,
+.mpa-nav-link.active {
+  color: #0891B2 !important;
+}
+
+/* Dropdown / Mega-Menu Panels -> Fresh Crisp White & Soft Sky Tint */
+.mpa-dropdown,
+.mpa-mega,
+.mpa-submenu,
+[class*="mega-panel"],
+[class*="dropdown-panel"],
+[class*="sub-box"] {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #BAE6FD !important;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.09) !important;
+}
+.mpa-dropdown a,
+.mpa-mega a,
+.mpa-submenu a,
+[class*="mega-panel"] a,
+[class*="dropdown-panel"] a {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #E2E8F0 !important;
+}
+.mpa-dropdown a:hover,
+.mpa-mega a:hover,
+.mpa-submenu a:hover,
+[class*="mega-panel"] a:hover,
+[class*="dropdown-panel"] a:hover {
+  background: #F2FBFE !important;
+  border-color: #BAE6FD !important;
+  color: #0E7490 !important;
+}
+.mpa-dropdown p, .mpa-mega p, .mpa-submenu p,
+.mpa-dropdown span:not(.wm-orange):not(.wm-sky),
+.mpa-mega span:not(.wm-orange):not(.wm-sky) {
+  color: #475569 !important;
+}
+
+/* Footer -> Fresh, Airy, Light Same-Family Gradient */
+#sc-mpa-footer,
+#sc-mpa-footer footer,
+.mpa-footer,
+body > footer {
+  background: linear-gradient(180deg, #E3F7FB 0%, #D4EFF8 100%) !important;
+  color: #334155 !important;
+  border-top: 1px solid #BAE6FD !important;
+}
+#sc-mpa-footer h2, #sc-mpa-footer h3, #sc-mpa-footer h4, #sc-mpa-footer h5,
+#sc-mpa-footer strong, .mpa-footer h3, .mpa-footer h4 {
+  color: #0F172A !important;
+}
+#sc-mpa-footer p, #sc-mpa-footer li, #sc-mpa-footer div, #sc-mpa-footer span:not(.wm-orange):not(.wm-sky):not(.sc-clean-slogan) {
+  color: #334155 !important;
+}
+#sc-mpa-footer a:not(.sc-clean-brand-link) {
+  color: #1E293B !important;
+}
+#sc-mpa-footer a:not(.sc-clean-brand-link):hover {
+  color: #0891B2 !important;
+}
+#sc-mpa-footer [class*="cta"],
+#sc-mpa-footer a[href*="proposal.sistarcompany.com"] {
+  background: #FFFFFF !important;
+  color: #0E7490 !important;
+  border: 1px solid #BAE6FD !important;
+}
+
+/* Lightened Main Sections & Table Headers Contrast Safeguard */
+.sc-daylight-band {
+  background: linear-gradient(135deg, #DFF7FB 0%, #EFFBFF 54%, #FFFFFF 100%) !important;
+  color: #0F172A !important;
+  border-color: #BAE6FD !important;
+}
+.sc-daylight-band :is(h1, h2, h3, h4, h5, h6, strong) {
+  color: #0F172A !important;
+}
+.sc-daylight-band :is(p, li, td, dd, span):not(.wm-orange):not(.wm-sky) {
+  color: #334155 !important;
+}
+main table thead tr,
+main table thead th {
+  background: #F2FBFE !important;
+  color: #0F172A !important;
+  border-bottom: 2px solid #BAE6FD !important;
+}
+/* === SC_CORP_DAYLIGHT_THEME_END === */
