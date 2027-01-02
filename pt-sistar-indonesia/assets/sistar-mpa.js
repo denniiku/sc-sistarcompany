@@ -130,8 +130,8 @@
             '</div>' +
             '<div class="sc-topbar-right">' +
               '<a class="sc-global-link" href="https://sistarcompany.com/" target="_blank" rel="noopener">' +
-                '<span class="lang-id">SISTAR Company Global (*SC) ↗</span>' +
-                '<span class="lang-en">SISTAR Company Global (*SC) ↗</span>' +
+                '<span class="lang-id">SISTAR Company Global (*SC)</span>' +
+                '<span class="lang-en">SISTAR Company Global (*SC)</span>' +
               '</a>' +
               '<div class="sc-lang-switch" role="group" aria-label="Language Switcher">' +
                 '<button type="button" class="sc-lang-btn" data-set-lang="id">Ind</button>' +
@@ -160,7 +160,7 @@
                 '<div class="sc-dropdown-menu">' +
                   '<div class="sc-dropdown-top">' +
                     '<strong><span class="lang-id">Kategorisasi Bisnis PT. SISTAR Indonesia</span><span class="lang-en">PT. SISTAR Indonesia Business Divisions</span></strong>' +
-                    '<a href="ekosistem.html"><span class="lang-id">Lihat Semua Ekosistem →</span><span class="lang-en">Full Ecosystem Overview →</span></a>' +
+                    '<a href="ekosistem.html"><span class="lang-id">Lihat Semua Ekosistem</span><span class="lang-en">Full Ecosystem Overview</span></a>' +
                   '</div>' +
                   '<div class="sc-dropdown-grid">' +
                     '<a href="bisnis-digital.html" class="sc-drop-card highlight-ai">' +
@@ -234,7 +234,7 @@
                   '<li><a href="profil.html"><span class="lang-id">Profil, Warisan 20+ Tahun &amp; Visi AI</span><span class="lang-en">20+ Year Heritage &amp; AI Vision</span></a></li>' +
                   '<li><a href="logistik-cdob.html"><span class="lang-id">Infrastruktur Logistik &amp; CDOB</span><span class="lang-en">CDOB Cold-Chain &amp; Customs</span></a></li>' +
                   '<li><a href="kemitraan.html"><span class="lang-id">Kemitraan Global B2B</span><span class="lang-en">Global B2B Market-Entry</span></a></li>' +
-                  '<li><a href="https://sistarcompany.com/" target="_blank" rel="noopener"><span class="lang-id">sistarcompany.com (*SC HQ) ↗</span><span class="lang-en">sistarcompany.com (*SC HQ) ↗</span></a></li>' +
+                  '<li><a href="https://sistarcompany.com/" target="_blank" rel="noopener"><span class="lang-id">sistarcompany.com (*SC HQ)</span><span class="lang-en">sistarcompany.com (*SC HQ)</span></a></li>' +
                 '</ul>' +
               '</div>' +
               '<div>' +
